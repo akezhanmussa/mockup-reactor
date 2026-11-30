@@ -1,0 +1,26 @@
+[SUBJECT]
+Hero unboxing shot of a square white matte gift box, open, lid detached and leaning upright against the back-left edge of the box at a slight rearward angle — the lid's top face carries a full-bleed glossy printed image of a warm brick-built family scene (LEGO minifigures in a dark cosy brick kitchen pulling a plate of warm baursaks and festive dishes from an open dark graphite brick-built warming drawer under a built-in oven, Christmas tree with star, dark moody brick-stud background) with the white HOFMANN logo (letterforms copied exactly from the logo reference image: extra-wide, heavy, geometric) spanning the lower portion of the glossy lid print, never covered by anything. Inside the open box sits a precisely moulded white thermoformed insert with a centred rectangular cut-out in which the small dark graphite LEGO-brick-built warming drawer from the model reference rests level and fully seated (not floating), drawer pulled half OPEN toward camera showing tiny white plates and cups inside with a warm glow, so it is obvious the drawer slides out. NO base, NO foundation under the model, exactly as in the model reference image. No hands, no people, no additional text anywhere in the scene.
+
+[COMPOSITION]
+45° camera-right elevated three-quarter view, approximately 30° above horizon, product centred in frame with lid leaning behind-left creating a natural V-shape composition. Box and insert occupy the lower two-thirds; the glossy lid face reads clearly and fully. Generous surrounding field of white seamless paper allows the white box to breathe without cropping any edge. Brick model anchored at lower-centre intersection, lid graphic panel filling upper-left quadrant.
+
+[LIGHTING]
+Primary: large softbox at 45° camera-left, high and broad, soft even illumination across the white box faces and white insert. Secondary: bounced fill at 45° camera-right, 1.5 stops under key. Tertiary: under-camera fill reflector lifting the interior of the open box. 5500K daylight neutral. Contact shadow only at base of box on seamless paper, soft falloff, no hard-edged shadows on white surfaces. A faint warm amber bounce from the lid print adds a micro warm accent inside the cool neutral scene.
+
+[LENS & CAMERA]
+85mm, f/8, deep focus — lid graphic, box walls, insert and brick model all tack-sharp. Sharp focus priority on the HOFMANN logo on the lid and on the brick model.
+
+[MATERIALS & TEXTURE]
+White box: smooth matte coated paperboard. Lid top: high-gloss UV-coated print with faint specular highlight. Insert: thermoformed matte white plastic, precise cut-out, clean radii. Brick model: matte black and dark bluish grey ABS bricks, smooth tile drawer front, white tiny dishes, visible LEGO stud micro-texture.
+
+[COLOR PALETTE]
+Pure optical white (box, insert, background), deep matte black and dark grey (brick model), warm amber accents. The glossy lid print is a controlled colour island of dark warm browns, amber, small points of green and gold.
+
+[BRAND INTEGRATION]
+The real HOFMANN logo in white across the lower band of the glossy lid print, legible against the dark brick scene. Premium gifting, warmth, family, precision craft; Apple/Muji unboxing language.
+
+[TYPOGRAPHY]
+"HOFMANN" — exactly the referenced logo letterforms, white, full width of the lower quarter of the lid print, printed on the lid surface.
+
+[AVOID]
+no AI artifacts, no warped or garbled text, no fake words, no plastic or waxy look, no cartoonish rendering, no melted geometry, no doubled subjects, no oversaturated HDR, no harsh flash, no random brand logos, no watermarks, no clipart, no obviously composited backgrounds, no hands, no people, no human figures, no body parts, no text other than the HOFMANN logo on the lid print, no base plate, no foundation, no pedestal under the model, no floating model, nothing overlapping the HOFMANN logo.
