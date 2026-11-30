@@ -1,0 +1,60 @@
+[CONCEPT]
+Split-frame diptych: left half presents the real Hofmann appliance stack photographed with photorealistic studio precision; right half presents an exact miniature replica of the identical appliance stack constructed from classic colourful interlocking toy bricks with clearly visible circular studs — same proportions, same layout, mirrored composition. Surreal playful product concept — deliberately unreal on the right, hyper-real on the left, both treated with equal compositional gravity.
+
+[PRODUCT]
+Left side: Hofmann black built-in oven, matte-black glass door panel, brushed aluminium horizontal handle, two silver rotary control knobs on upper fascia, digital touch controls centre-top, stacked directly beneath a Hofmann black combination hob — two ceramic electric zones left side with white ring markings, two gas burners right side with cast-iron cross grates and black knobs along front edge, glossy black glass surface. Sharp photorealistic detail throughout.
+Right side: exact same stacked oven-and-hob configuration reproduced in miniature toy-brick form — primary-colour classic bricks (red, yellow, blue, white, green) with prominent circular plastic studs on every exposed surface, brick-built rotary knob approximations, brick-stepped handle representation, brick-pixel gas burner grates, same vertical stacking relationship as the real unit. Hyper-detailed toy-brick photorealism.
+
+[COMPOSITION]
+Perfectly symmetrical vertical split composition, centre dividing line razor-sharp. Left half: real appliance stack centred, slight three-quarter front angle at 15° to give depth. Right half: toy-brick replica in mirrored three-quarter front angle at 15°, same scale within frame, same vertical alignment. Both units occupy identical bounding boxes within their respective halves. Dramatic visual hierarchy — the mirroring makes the conceptual contrast land instantly. 50mm standard lens, frontal axis, slight elevation 10° above centre.
+
+[PHYSICS DEFIANCE]
+Both appliance stacks float slightly above their respective surfaces with only a soft contact shadow at base — no shelf, no counter, no support structure visible. The toy-brick version is structurally impossible at this fidelity but rendered with total photorealistic conviction as though a master builder constructed it at 1:4 scale.
+
+[LIGHTING]
+Left half: large softbox diffusion from 45° camera-left, bounced fill from camera-right panel, 5000K daylight neutral, controlled specular on glass door and chrome handle, sharp catchlight streak across aluminium bar, soft falloff with gradient transition into background, contact shadow only at base.
+Right half: matching large softbox diffusion from 45° camera-right (mirrored), bounced fill from camera-left, 5000K daylight neutral, sharp catchlights on individual stud surfaces creating micro-specular highlights across brick geometry, same shadow direction mirrored, contact shadow only at base. Both sides lit to identical exposure for visual unity.
+
+[BACKGROUND & ENVIRONMENT]
+Split background: left half deep charcoal-to-black seamless gradient (#1a1a1a to pure black), reinforcing the premium matte-black appliance palette. Right half clean light warm grey seamless gradient (#e8e4de to #f5f3f0), making the colourful bricks pop with maximum chroma contrast. The vertical centre split is a clean hard edge — no bleed between the two background tones. No props, no countertop, no kitchen environment.
+
+[MATERIALS & TEXTURES]
+Left: polished black tempered glass door, brushed aluminium handle with directional grain, matte black control panel fascia, glossy black ceramic hob surface, cast-iron gas grate texture, rubber-finish rotary knobs.
+Right: injection-moulded ABS plastic toy bricks — slightly glossy plastic sheen, visible stud geometry with circular rim and centre pip on every exposed top surface, brick seam lines, primary-colour paint accuracy, small brick-scale approximations of knobs and handles rendered in contrasting brick colours.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/8, tack-sharp focus across entire frame both left and right halves simultaneously, photorealistic CGI-render quality, zero motion blur, zero depth-of-field softness on either subject.
+
+[COLOR PALETTE]
+Left: deep matte black, brushed silver, dark charcoal — monochromatic premium restraint.
+Right: LEGO-classic primary palette — signal red, chrome yellow, cobalt blue, white, with brick-green accents — maximum chroma saturation against warm grey background.
+Centre split: hard vertical contrast boundary between charcoal-black and warm light grey.
+
+
+[BRAND INTEGRATION]
+Hofmann brand identity: precision, matte black, premium kitchen engineering. Right side subverts this with joyful toy-brick irreverence — the contrast is the concept. Colour palette on brick side deliberately maximally playful to amplify the real-versus-replica tension.
+
+[QUALITY MARKERS]
+Hyper-realistic CGI quality, magazine editorial standard, tack-sharp surface detail on both real glass and individual brick studs, dramatic lighting precision, perfect bilateral symmetry of composition, micro-detail on stud geometry fully resolved.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look on the real appliance side, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no cartoonish render, no half-committed surreal — brick side fully brick-rendered with photorealistic conviction,
+no cluttered composition, no random floating objects without intent,
+no warped product geometry, no melted product details,
+no blending or bleeding between the two background halves,
+no mismatched scale between left and right appliance stacks,
+no toy bricks on the real side, no realistic materials bleeding into the brick side,
+no text overlays of any kind, no labels, no comparison annotations.

@@ -1,0 +1,40 @@
+[SUBJECT]
+Hero shot of a finished interlocking toy building-brick model depicting a small studio apartment in open-front cutaway room format. Interior features a sofa corner with cushion details, a P-shaped kitchen comprising a U-shaped run plus a peninsula with two bar stools, clearly visible appliances including a tall graphite refrigerator, a built-in oven, a gas hob with four round burners and black cast-iron pan supports, and a range hood mounted above the hob. Light grey and graphite bricks throughout with recurring gold accent elements. A window section shows a snow scene outside. A tiny New Year tree with gold ornaments stands in the corner. Two minifigures are posed inside: an interior designer holding rolled-up plans and a chef figure. A printed tile plaque prominently reads HOFMANN in extra-wide heavy extended sans-serif capitals. Adult collector display set, all brick geometry crisp and locked.
+
+[COMPOSITION]
+Three-quarter elevated front angle at approximately 35° above horizontal, camera positioned 45° camera-left to reveal the open cutaway face and the full kitchen run simultaneously. Product placed at lower-center with rule-of-thirds bias toward left, the peninsula and bar stools anchoring the right third. Atmospheric depth behind the model fades into dark graphite seamless. No text overlay area required.
+
+[LIGHTING]
+Primary key: large softbox diffusion source at 45° camera-left, positioned high to rake across the brick studs and reveal micro-texture on every plate surface. Secondary fill: bounced fill from a large white reflector at 45° camera-right at half power, preventing crushed shadows in the kitchen interior. Accent: gridded spot aimed at the HOFMANN plaque tile and the gold ornaments on the New Year tree to draw the eye. Color temperature 5200K daylight neutral throughout. Shadow behavior: soft falloff with gradient transition on the backdrop, contact shadow only at base of the model, deep shadow side on far right rear of the structure to reinforce the dark graphite studio atmosphere.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/5.6, moderate depth of field keeping the full open-face interior sharp from sofa corner to refrigerator, with gentle background separation from the dark seamless. Sharp focus locked on the HOFMANN plaque tile and the gas hob burner ring detail.
+
+[MATERIALS & TEXTURE]
+ABS plastic brick surfaces showing authentic stud geometry, seam lines between plates, and slight specular highlight on each stud dome. Graphite and light grey plastic with matte-satin finish. Gold accent bricks and ornaments with warm metallic micro-reflection. Cast-iron pan support texture on the hob rendered in dark charcoal. Printed tile plaque with clean, high-contrast typography. Background: seamless dark graphite paper backdrop absorbing light cleanly with no texture bleed.
+
+[COLOR PALETTE]
+Dominant tones: deep graphite (#2B2B2B), cool light grey (#C8C8C8), warm antique gold (#C9A84C). Contrast directive: high luminance separation between the pale grey brick interior and the near-black backdrop, with gold accents providing tertiary warmth to prevent the palette reading cold.
+
+
+[BRAND INTEGRATION]
+Dark graphite studio environment echoes the graphite brick palette of the set itself. Gold accent lighting treatment aligns with the gold ornament and gold brick details to reinforce a premium, collector-tier brand mood.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade. Every brick stud individually resolved. Minifigure faces and accessories fully legible. HOFMANN plaque typography crisp with zero distortion.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

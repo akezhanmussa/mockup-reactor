@@ -1,0 +1,40 @@
+[SUBJECT]
+Hero shot of a finished interlocking toy building-brick model depicting a small studio apartment in open-front cutaway room format. P-shaped kitchen layout featuring a U-shaped run plus a peninsula with two bar stools. Built-in graphite-finish brick appliances: induction hob, oven, range hood, built-in coffee machine, and dishwasher. Light grey and graphite bricks throughout with recurring gold accent detailing. Small sofa corner with micro-scale cushions. Single window opening revealing a snow scene exterior. Tiny New Year tree with gold ornaments in corner. Two minifigures positioned inside — one in interior designer attire, one in chef whites. Printed tile plaque mounted on interior wall reading HOFMANN in extra-wide heavy extended sans-serif capitals, fully legible. Adult collector display set, complete build, no missing pieces.
+
+[COMPOSITION]
+Three-quarter top-down angle, approximately 55° from horizontal, camera positioned camera-left of the open front face to reveal full kitchen run, peninsula with bar stools, sofa corner, and New Year tree simultaneously. Model centered at rule-of-thirds intersection, slightly lower in frame. Remaining upper-right quadrant occupied by a tonally seamless continuation of the backdrop — a softly out-of-focus atmospheric gradient echoing the exterior snow palette — providing a natural area for post-production typography overlay without any flat color bands or empty rectangles. Full model visible, no cropping of corners or roof line.
+
+[LIGHTING]
+Primary: large softbox diffusion, 45° camera-left, positioned high to skim across the top-open cutaway and illuminate interior brick surfaces with gentle directional modelling. Secondary: bounced fill from 45° camera-right using a white V-flat, lifting shadow interior without flattening depth. Accent: gridded spot aimed at the HOFMANN tile plaque and New Year tree to draw collector's eye. Color temperature 5500K daylight neutral throughout. Shadow behavior: soft falloff with gradient transition on all vertical exterior brick faces; contact shadow only at base where model meets surface; deep shadow side on right exterior wall with selective fill to preserve three-dimensionality.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/8, deep depth of field ensuring every brick stud, printed tile character, and minifigure detail is tack-sharp from foreground peninsula bar stools to rear sofa corner. Sharp focus locked on the HOFMANN plaque and kitchen peninsula as primary focal plane; minifigures rendered with full facial print clarity.
+
+[MATERIALS & TEXTURE]
+Model rests on polished marble surface, pale warm grey with faint veining, producing a clean low-contrast reflection of the model's base without competing. Brick stud texture rendered in full micro-detail — each cylindrical stud catching the 5500K key light with a subtle specular highlight. Graphite appliance tiles showing a matte satin finish distinct from the slightly shinier light grey wall bricks. Gold accent pieces — tree ornaments, bar stool frames, decorative trim tiles — exhibiting a warm 22-carat brass-adjacent sheen. Backdrop: seamless paper in cool off-white transitioning imperceptibly to a barely-there blue-grey at upper edge, evoking winter overcast without becoming distracting.
+
+[COLOR PALETTE]
+Dominant tones: light grey (Pantone Cool Gray 3 C), graphite charcoal (Pantone 432 C), warm antique gold (Pantone 871 C metallic). Contrast directive: cool grey-white backdrop and marble surface anchor the composition; graphite appliances and sofa read as the deepest value anchors; gold accents provide high-contrast warmth drawing the eye through the scene in a Z-path from tree to plaque to peninsula.
+
+
+[BRAND INTEGRATION]
+Palette restrained and premium: cool greys, graphite, and gold align with a design-forward Scandinavian collector aesthetic. No extraneous color introduced. HOFMANN plaque treated as a brand hero element — lit for maximum legibility, occupying a privileged interior wall position visible in the three-quarter angle.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic brick texture, commercial-grade toy photography, collector display quality, zero motion blur, full stud-level micro-detail resolved.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on surfaces, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no misrendered HOFMANN lettering, no incorrect sans-serif weight, no condensed or distorted type on the plaque,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no clipart elements, no obviously composited backgrounds.

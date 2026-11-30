@@ -1,4 +1,4 @@
-# Batch 1: ideas 1–4 (generated 2026-11-30)
+# Batch 1: ideas 1–4 (generated 2026-11-30). SHELVED: rejected by seniors, see plans/2027-new-year/05-lego-pivot.md
 
 ![contact sheet](contact-sheet.jpg)
 

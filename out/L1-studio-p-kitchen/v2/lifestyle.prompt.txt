@@ -1,0 +1,47 @@
+[SCENE]
+Interior designer's working desk, late New Year's Eve, approximately 9 PM. A large raw oak drafting table dominates the frame, covered in rolled and flat architectural floor plans for a P-shaped kitchen layout, material sample swatches — slate grey cabinet laminate chips, brushed brass hardware samples, matte ceramic tile squares — alongside a half-empty mug of mulled wine with a cinnamon stick. The brick studio apartment LEGO architectural model with its P-shaped kitchen, grey cabinetry with gold accent trim, miniature island with bar stools, built-in Christmas tree minifigure, and "HOFMANN" branded base panel sits as the clear focal centerpiece on the desk surface. Through a large window behind the desk, soft blue-grey snowfall drifts against a darkened city skyline. Gold string lights strung across the window frame dissolve into warm circular bokeh at f/1.8.
+
+[PRODUCT PLACEMENT]
+The LEGO brick studio apartment model — P-shaped kitchen layout, grey and gold palette, "HOFMANN" label on base, chef minifigure inside — placed at center-left of the desk surface, angled at 35° three-quarter view to reveal kitchen interior depth. Surrounded by but clearly elevated above the paper plans and material swatches. Prominent, lit from upper-left, commanding visual weight.
+
+[HUMAN ELEMENT]
+A partner's hands enter frame from the right edge — both hands visible, fingers relaxed and natural, one hand cradling the chef minifigure in white hat and apron between thumb and forefinger, the other hand steadying the model's edge. Hands are warm-toned, unstyled, natural skin texture with faint knuckle detail. No face or body visible — hands only, intimate and purposeful.
+
+[ENVIRONMENT DETAILS]
+Raw oak desk surface with grain visible. Rolled architectural floor plans tied with a black rubber band, partially unrolled revealing P-shaped kitchen layout linework. Three material sample swatches — grey laminate, brushed brass strip, matte ceramic tile — fanned beside the model. A ceramic mug with mulled wine and cinnamon stick at far left, steam barely visible. A mechanical pencil resting diagonally across a plan sheet. Gold string lights softly strung along the window frame behind, dissolving to warm bokeh globes at shallow depth of field.
+
+[LIGHTING]
+Primary: 45° camera-left, large softbox diffusion, 3200K tungsten-warm desk lamp practical source motivated from upper left, casting gentle wraparound soft falloff with gradient transition across the model's interior. Secondary: ambient 7000K blue-hour window light from behind, cold and diffused, separating the model's silhouette with a three-quarter back rim. Gold string light bokeh contributes 2200K candlelight-warm specular scatter across the background plane. Shadow behavior: soft contact shadow only at model base, deep shadow side on right with selective fill from bounced fill off plan papers.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/1.8, shallow depth of field with sharp focus on the chef minifigure being placed and the model's kitchen interior, plans and mug falling into gentle foreground blur, string light bokeh fully dissolved in background.
+
+[ATMOSPHERE]
+Intimate, nostalgic, warmly celebratory. New Year's Eve quiet-before-midnight energy. Air quality: interior warmth contrasting cold blue snow beyond glass. A sense of creative partnership and domestic joy.
+
+[COLOR PALETTE]
+Warm amber-gold (3200K desk lamp glow) anchoring the desk surface and model accents. Cool slate blue (7000K window snowlight) as background counterpoint. Soft warm cream of paper plans as midtone. Contrast level: medium — luminous highlights on model's gold trim, deep but not crushed shadows in desk corners.
+
+
+[QUALITY MARKERS]
+Cinematic depth, hyper-realistic textures on paper grain and oak desk surface, natural hand skin detail with visible knuckle texture, precise LEGO brick surface rendering with no plastic sheen, gold string light bokeh rendered as soft warm organic globes not geometric artifacts.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no AI uncanny faces, no warped facial geometry, no asymmetric eyes,
+no extra teeth, no melted facial features, no warped fingers or hands,
+no plastic skin, no orange-tan skin, no over-smoothed retouching,
+no doll eyes, no misaligned facial features, no rubber-like skin texture,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

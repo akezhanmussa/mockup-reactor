@@ -1,0 +1,46 @@
+[SUBJECT]
+Hero shot of a miniature studio apartment interior built entirely from classic interlocking toy bricks — every individual brick, plate, and cylindrical stud fully visible with crisp seams between every course. The scene contains: a P-shaped kitchen zone with a U-shaped run of brick-built cabinetry plus a perpendicular peninsula counter with two brick-built bar stools; embedded in the cabinetry is a brick-built replica of a black glass built-in oven with two round silver-grey knob studs on its face panel; on the peninsula counter surface sits a brick-built replica of a black combination hob with two raised cast-iron gas burner crowns (built from dark grey and black round plates) and two smooth circular ceramic ring zones (built from flat black tiles); suspended from the brick ceiling above the peninsula hangs a brick-built black cylinder range hood — a tall round column of black bricks; flush in the end wall of the U-run stands a brick-built white built-in fridge column, tall and narrow, rendered in white and light-grey bricks. Opposite the kitchen: a small brick-built sofa corner with coral and lavender brick cushion blocks. One brick-built window opening in the far wall reveals a plain deep-violet-to-indigo evening sky gradient with no snow, no precipitation, no stars. In the corner near the sofa stands a small brick-built New Year tree — a stepped cone of green and sand bricks, no star topper text or ornament lettering. Zero logos, zero text, zero lettering anywhere on any surface. Warm pastel brick colour mix throughout structure: coral, mint green, sand, light blue, lavender — with matte black bricks reserved exclusively for the three appliances (oven face, hob surface, cylinder hood).
+
+[COMPOSITION]
+Three-quarter top-down angle, camera positioned high and 45° camera-left, looking down into the open-top diorama at roughly 55° declination. Full apartment footprint visible in frame. Kitchen peninsula occupies left-centre third; sofa corner lower-right third; window wall upper-right third; New Year tree lower-right near sofa. Rule-of-thirds placement: oven and hob at upper-left intersection point, cylinder hood hanging centrally above peninsula, fridge column at left edge. Scene fills 90% of frame with a narrow seamless light-grey paper backdrop margin.
+
+[LIGHTING]
+Primary: large softbox diffusion source positioned 45° camera-left overhead, simulating clean studio daylight at 5500K. Secondary: bounced fill panel 45° camera-right at 40% power to open shadow sides of brick walls and reveal stud texture. Tertiary: gridded spot from directly above the peninsula at 5500K to accent the black cylinder hood and hob surface. Shadow behaviour: soft falloff with gradient transition on all brick wall faces; contact shadow only at base of the entire diorama on the seamless surface; gentle wraparound from large diffused source preserving stud micro-relief across every brick course.
+
+[LENS & CAMERA]
+Shot on 50mm standard, aperture f/8, deep focus across the entire diorama so every brick course from foreground peninsula to background window wall is tack-sharp, sharp focus on the kitchen peninsula zone and all appliance details.
+
+[MATERIALS & TEXTURE]
+ABS plastic toy brick surfaces with matte sheen and micro-moulded stud cylinders on every exposed top face; seam lines between every brick course sharply defined; black appliance bricks rendered in matte black ABS with subtly smoother flat-tile faces for oven glass and hob ceramic zones; two round silver-grey stud-knobs on oven face; cast-iron gas burner crowns built from dark charcoal round plates with cross-grate details in dark grey; white and light-grey bricks on fridge column with flat smooth door-panel tiles; seamless light-grey paper backdrop beneath the model.
+
+[COLOR PALETTE]
+Dominant tones: warm coral (#E8836A), mint green (#A8D5B5), sand (#E8D5A3), light blue (#A8C8E8), lavender (#C8A8D5) across all structural bricks. Contrast: matte black (#1A1A1A) for all three appliances only. White (#F5F5F5) for fridge column. Deep violet-indigo (#2D1B4E to #1A0F2E) for evening sky visible through window opening. Warm pastel palette unified against the neutral light-grey seamless backdrop.
+
+
+[BRAND INTEGRATION]
+No brand colours, no logos, no markings. Appliance forms reference the silhouettes of a black glass built-in oven with two round knobs, a black mixed gas-and-ceramic hob with two cast-iron burners and two ceramic rings, a black cylinder island hood, and a white built-in fridge column — all rendered purely in brick geometry.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic brick texture rendering, every stud and seam individually resolved, commercial-grade miniature product photography, zero motion blur, zero depth-of-field falloff across the diorama.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no snow or precipitation in the window sky, no stars or moon in window sky,
+no smooth surfaces where brick texture should be, no missing stud details,
+no merged or fused brick seams, no bricks that look like painted foam or clay,
+no lettering or numerals on any brick surface or appliance face,
+no Lego or Duplo brand markings, no sticker decals, no printed tile graphics,
+no human figures, no hands, no animals.

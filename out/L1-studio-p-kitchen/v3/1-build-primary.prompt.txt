@@ -1,0 +1,38 @@
+[SUBJECT]
+Hero shot of a small studio apartment interior built entirely from classic interlocking toy bricks — every individual brick, plate, and stud granularly visible with mortar-gap seams between each brick unit, replicating the aesthetic of a large classic creative brick box build. The scene contains: a P-shaped kitchen composed of a U-shaped run plus a peninsula with two round brick bar stools; brick-built replica of a black glass built-in oven with two round silver knobs flush in a lower cabinet column; brick-built replica of a black combination hob with two cast-iron gas burner grates and two ceramic ring zones set into the countertop; a black cylindrical range hood brick replica hanging from the ceiling above the peninsula; a white built-in tall fridge column brick replica flush in the cabinetry run; a brick sofa corner with cushion plates in the living zone; a window opening showing a plain deep-evening sky gradient, no snow; a small brick New Year tree built from green and yellow bricks with a star brick on top. Zero logos, zero lettering, zero text, zero brand marks anywhere in the scene.
+
+[COMPOSITION]
+35mm natural wide interior perspective, slight 45° elevated three-quarter view from the living zone looking toward the kitchen peninsula, full scene legibility from sofa corner through kitchen run to window wall, rule-of-thirds placement with the peninsula and hanging cylinder hood as the central focal anchor, window at upper-right third, brick tree at lower-left foreground.
+
+[LIGHTING]
+Large softbox diffusion from 45° camera-left simulating interior ceiling bounce, supplemented by motivated practical light from the window at 7000K deep blue-hour evening sky glow. Interior ambient at 3200K tungsten-warm to separate the room from the cool window. Shadow behavior: gentle wraparound from large diffused source, soft falloff with gradient transition across brick stud surfaces, contact shadow only at base of furniture brick structures. Stud highlights catch the softbox with specular micro-glints on each ABS-brick dome.
+
+[LENS & CAMERA]
+Shot on 35mm natural, aperture f/8, deep focus across the full interior diorama, tack-sharp from foreground bar stools to background window wall, no selective blur, every brick stud in crisp focus throughout.
+
+[MATERIALS & TEXTURE]
+Classic interlocking toy brick plastic ABS surface: matte body with glossy stud dome tops, visible brick seam gaps between every unit, plate layers clearly differentiated in height, textured stud grid on all horizontal surfaces. Black appliance bricks: smooth matte black 1×2 and 2×4 plates assembled to form oven door, hob surface, cylindrical hood body, with silver-grey round tile pieces as knobs and burner grates. White brick column for fridge. Multicolour walls: red, yellow, blue, green, orange bricks in alternating coursed rows. Countertops: light grey smooth plate bricks. Bar stools: round brick cylinders in yellow and red.
+
+[COLOR PALETTE]
+Dominant tones: primary red, cobalt blue, sunflower yellow, grass green, bright orange across walls and furniture bricks. Accent: matte black for all appliance brick assemblies, white for fridge column bricks, light grey for countertop plates. Evening window: deep indigo-to-navy gradient at 7000K. Contrast: saturated multicolour brick field against clean black appliance masses.
+
+
+[BRAND INTEGRATION]
+No brand colors, no logos, no text, no markings. Pure brick-built world with black appliance silhouettes as the product hero anchors. Festive New Year mood via the small brick tree with star.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic brick material rendering, every stud dome individually resolved, every brick seam crisp, commercial-grade diorama photography, zero soft focus, zero motion blur, full-scene depth of field.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no snow outside the window, no lettering or text or logos anywhere on any brick surface or appliance face, no warped product label text, no garbled letters, no fake brand names, no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look, no over-staged feeling, no unrealistically clean environments, no clipart elements, no obviously composited backgrounds,
+no blurred bricks, no smooth featureless surfaces where brick texture should be visible, no missing stud details, no merged brick masses that lose individual unit definition.

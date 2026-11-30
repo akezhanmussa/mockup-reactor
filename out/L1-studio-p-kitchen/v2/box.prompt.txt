@@ -1,0 +1,43 @@
+[SUBJECT]
+Hero product shot of a premium building-brick retail box — tall rectangular box with matte graphite finish and brushed-gold accent trim along edges and corners. Box front panel displays a printed illustration of a fully built brick studio apartment with a P-shaped kitchen layout featuring a tall fridge unit on the far left, built-in oven below counter, and a four-burner gas hob on the peninsula return. Large "HOFMANN" wordmark in extra-wide heavy extended sans-serif capitals occupies the top-left of the box face; below it in small tracking-spaced type: "Studio Kitchen · New Year 2027 · 18+". No other brand logos anywhere on the box. Immediately beside the box stands the fully assembled brick model itself — an open-fronted diorama of the same studio kitchen scene with graphite-grey brick walls, warm oak-tone flooring bricks, gold-accent countertop trim, P-shaped kitchen peninsula with fridge, oven, and gas hob, two minifigures mid-scene. Box and model are positioned side by side on a shared surface, box slightly angled to reveal its front face and one narrow spine, model at matching scale.
+
+[COMPOSITION]
+Three-quarter front angle at 35° elevation, camera positioned 45° camera-right relative to the box face so both the box artwork and the assembled model read simultaneously. Box occupies left two-thirds of frame, built model occupies right third. Rule-of-thirds vertical line falls along the box-to-model boundary. Shallow atmospheric depth behind both subjects transitions into a tonally neutral deep-charcoal gradient that reads as a continuation of the graphite palette — no flat color band, the background is a softly lit dark surface with subtle reflected light from the product.
+
+[LIGHTING]
+Primary key: large softbox diffusion at 45° camera-left, positioned high at Rembrandt 45° high angle, 5500K daylight neutral. Secondary fill: bounced fill card camera-right at 50% key intensity, 5500K. Gold accent edge light: gridded spot at three-quarter back rim camera-right, 3200K tungsten to warm the gold trim and make it glow against the graphite. Shadow behavior: soft falloff with gradient transition beneath both box and model, contact shadow only at base anchoring subjects to the surface, deep shadow side on box spine with selective fill preserving matte texture.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/8, deep focus across both box face and assembled model simultaneously, tack-sharp focus on the HOFMANN wordmark typography and the gas hob brick detail of the model, slight natural lens compression flattening background.
+
+[MATERIALS & TEXTURE]
+Box surface: matte graphite paper-over-board with micro-texture grain catching the key light obliquely, zero specular glare on face. Gold accents: brushed metal foil trim with fine linear grain, warm specular highlight from the back rim gridded spot. Built model surface: ABS-like brick plastic with subtle stud texture, graphite-grey bricks, warm oak-tan floor tiles, gold counter trim. Foreground surface: polished marble with faint grey veining, soft reflection of box base and model base visible at low intensity.
+
+[COLOR PALETTE]
+Dominant tones: matte graphite #2B2B2B, warm brushed gold #C9A84C, cool white-grey marble #E8E8E8. Contrast directive: high contrast between the gold wordmark zone and the deep graphite box field; the assembled model introduces warm oak tan as a tertiary accent anchoring the scene to the box artwork's color story.
+
+[TYPOGRAPHY]
+The word HOFMANN must appear on the box face rendered in extra-wide heavy extended sans-serif capitals, high tracking, occupying the full top-left quadrant of the box front panel, gold foil letterpress treatment against the graphite ground. Directly below in small condensed regular weight: "Studio Kitchen · New Year 2027 · 18+" — all text integrated into the box surface as physical print, not overlaid digitally. Typography must be fully legible, zero warping, zero smearing, zero garbled characters.
+
+
+[BRAND INTEGRATION]
+Graphite and gold palette consistent throughout box, model, and surface. No competing logos. The HOFMANN wordmark is the sole brand identifier. Gold accent temperature 3200K rim light reinforces brand equity of the gold trim elements.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, collector toy editorial standard.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

@@ -1,0 +1,38 @@
+[SUBJECT]
+Hero shot of a finished interlocking toy building-brick model depicting a small studio apartment in open-front cutaway room format, constructed from light grey and graphite bricks with brushed gold accent pieces. Interior scene includes: a sofa corner unit in light grey, a P-shaped kitchen with a U-shaped run plus a peninsula topped by two bar stools, a tall graphite-coloured refrigerator with printed tile door panel, a built-in oven with printed control-panel tile, a gas hob with four individually moulded round burners and black cast-iron pan-support details, a range hood mounted above the hob, a window section with printed transparent-blue tile snowfall exterior scene, a miniature New Year tree with gold ornament studs. Two minifigures in scene: one holding a rolled printed plans tile (interior designer), one in chef whites standing at the peninsula. Printed tile plaque centred on the front facade reads HOFMANN in extra-wide heavy extended sans-serif capitals, black ink on white tile. Adult collector display set, sealed and complete.
+
+[COMPOSITION]
+Three-quarter top-down angle, approximately 55° tilt from horizontal, camera positioned 45° camera-right of the model's open face. Model centred in frame with slight right-of-centre rule-of-thirds placement. Full model fits within frame with a generous surround of white marble surface visible on all four sides. Open cutaway face directed toward camera to reveal full interior depth. Minifigures and HOFMANN plaque fully legible.
+
+[LIGHTING]
+Primary key: large softbox diffusion, 45° camera-left, positioned high to rake across the brick texture and reveal stud micro-detail. 5500K daylight neutral. Secondary fill: bounced fill from large white v-flat camera-right, reducing fill ratio to 3:1 key-to-fill. Tertiary accent: gridded spot aimed at the HOFMANN tile plaque and gold accent bricks to catch specular micro-glint. Shadow behaviour: soft falloff with gradient transition beneath the model, contact shadow only at base where model meets marble surface. No shadow spill onto backdrop.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/8, deep focus across entire model with tack-sharp rendering from front minifigures through rear window tile, sharp focus on HOFMANN plaque text, printed tile appliance details, and gold ornament studs on New Year tree.
+
+[MATERIALS & TEXTURE]
+Bright white polished marble surface with faint grey veining visible beneath model. ABS plastic brick surfaces showing characteristic stud geometry and fine mould-line micro-detail. Graphite bricks with subtle satin sheen. Gold accent pieces with warm specular highlight. Printed tile surfaces crisp and flat-colour accurate. Cast-iron pan supports on hob rendered in near-black matte. Transparent blue window tile with printed snowfall scene.
+
+[COLOR PALETTE]
+Dominant tones: light grey (Pantone Cool Gray 3), graphite charcoal (Pantone 432 C), warm brushed gold (Pantone 871 C). Accent: white marble surface. Contrast directive: high micro-contrast on brick stud geometry, low global contrast to preserve shadow detail in deep interior corners.
+
+
+[BRAND INTEGRATION]
+HOFMANN plaque tile must read cleanly: extra-wide heavy extended sans-serif capitals, black letterforms on white tile, centred on facade. Gold accent bricks reinforce premium collector positioning. Overall palette — grey, graphite, gold — consistent across all brick surfaces and plaque.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, every stud individually resolved, printed tile text fully legible, minifigure faces and accessories clearly identifiable.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no HOFMANN text distorted or misspelled, no illegible plaque lettering, no smeared sans-serif letterforms, no invented appliance brand text, no random sticker decals on bricks.

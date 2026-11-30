@@ -1,0 +1,53 @@
+[CONCEPT]
+Exploded-view mid-assembly diorama of a small studio apartment built entirely from classic interlocking toy bricks — every individual brick, plate, stud and seam clearly visible, layers and individual bricks floating apart above the baseplate in an instructional explosion diagram, revealing how the interior is assembled. Surreal / impossible physics — not documentary, not real architecture.
+
+[PRODUCT]
+The scene contains brick-built replicas of four specific appliances, all constructed from classic interlocking toy bricks with no real materials, no real surfaces, only coloured ABS plastic bricks: (1) built-in oven — black-brick rectangular cabinet flush in the kitchen run, two round grey-brick knobs on the front panel, horizontal silver-brick handle bar across the door; (2) mixed hob — black-brick flat surface set into the peninsula countertop, left side two circular white-brick rings representing ceramic zones, right side two raised grey-brick cast-iron gas burner grates with round burner crowns; (3) cylinder range hood — tall black-brick cylinder hanging from ceiling bricks above the peninsula, smooth cylindrical silhouette; (4) white-brick built-in fridge column — tall narrow white-brick column integrated into the kitchen run. Zero real-world surfaces — everything is brick. No logos, no text, no lettering, no brand markings anywhere on any surface.
+
+[COMPOSITION]
+Isometric three-quarter elevated view of a P-shaped kitchen layout: a U-shaped main run along two walls plus a peninsula projecting outward with two brick-built bar stools. The studio apartment also contains a brick-built sofa corner in the living area, a window opening in the wall with plain deep-blue-to-indigo evening sky visible through it — no snow, no snowflakes, clear sky. A small brick-built New Year tree stands in the corner — a simple triangular stepped brick tower in green bricks with coloured stud ornaments. The entire model is in mid-assembly exploded state: the baseplate sits at the bottom, horizontal layers of bricks float progressively higher with increasing separation gaps between each layer, individual bricks at the top ring hovering furthest apart, showing the assembly sequence. Dramatic visual hierarchy from assembled base to exploding crown.
+
+[PHYSICS DEFIANCE]
+Individual bricks, plates and layers float suspended in mid-air above the baseplate with no physical support — each layer separated by a visible gap, bricks at the upper levels drifting furthest apart, as if frozen mid-assembly by an invisible hand. Shadow of each floating brick falls softly downward onto the layer below, reinforcing the impossible levitation. The appliance bricks — oven, hob, hood, fridge — remain recognisable in their floating brick clusters.
+
+[LIGHTING]
+Top-down beauty dish primary key light from directly above, 5000K daylight neutral, casting short sharp-edged shadows directly below each floating brick layer to accentuate the vertical separation gaps. Secondary 45° camera-left large softbox diffusion fill to reveal stud texture and brick seam detail across all horizontal surfaces. Gridded spot from 45° camera-right providing rim separation on the far wall bricks. Contact shadow only at base under the baseplate. Every individual stud catches a sharp specular highlight from the top key. Color temperature 5000K throughout.
+
+[BACKGROUND & ENVIRONMENT]
+Clean white-to-very-pale-grey seamless paper backdrop behind and below the model, giving the image the feel of a product photography exploded diagram. The window in the brick wall reveals a plain deep-blue 7000K+ evening sky — flat gradient, no clouds, no snow, no stars, just a clear dusky indigo rectangle visible through the brick aperture.
+
+[MATERIALS & TEXTURES]
+Entire scene: classic ABS plastic interlocking toy bricks in bright multicolour palette — primary red, yellow, blue, white, green, black, orange, grey, lime green bricks mixed throughout the walls, floor plates, furniture and cabinetry. Brick seams between every unit clearly visible. Stud tops on every exposed upper surface catching light. Black bricks used for oven cabinet, hob surface, cylinder hood. White bricks for fridge column. Grey bricks for bar stools, knobs, burner grates. Green bricks for the New Year tree. No real-world materials — no wood, no glass, no metal, no fabric — only plastic toy brick surfaces throughout.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/8, tack-sharp focus throughout the entire floating brick assembly from baseplate to highest levitating brick, photorealistic CGI-render quality with physically accurate brick plastic sheen and stud micro-detail.
+
+[COLOR PALETTE]
+Bright classic toy-brick multicolour — primary red, cobalt blue, cadmium yellow, white, black, mid-grey, lime green as dominant palette. Deep indigo blue in the window sky as accent. Clean white backdrop as neutral ground.
+
+
+[BRAND INTEGRATION]
+Playful yet precise — the visual language of a classic creative brick box instruction sheet elevated to commercial editorial. Bright, optimistic, multicolour, technically detailed, celebratory New Year mood without sentimentality.
+
+[QUALITY MARKERS]
+Hyper-realistic CGI quality, every individual brick stud visible and sharp, every brick seam rendered with physical accuracy, floating layers cast accurate contact shadows on layers below, magazine editorial standard, tack-sharp surface detail across full depth of field, dramatically lit exploded-view precision.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look beyond accurate ABS toy brick sheen, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no warped product label text, no garbled letters, no fake brand names, no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no real-world materials mixed with bricks — no actual wood, metal, glass or fabric textures,
+no snow anywhere inside or outside the window,
+no half-committed exploded view — bricks must be clearly and fully floating apart,
+no cluttered random brick scatter without compositional intent,
+no warped appliance geometry — oven, hob, cylinder hood and fridge must remain clearly recognisable as brick-built replicas,
+no text, lettering, numbers or brand markings on any brick surface anywhere in the scene,
+no smooth walls — every surface must show individual brick and stud detail.

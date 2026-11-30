@@ -1,0 +1,40 @@
+[SUBJECT]
+Hero shot of a large clear polycarbonate storage tub with a snap-fit graphite-grey lid featuring a brushed gold accent trim along its edge, the tub packed to the brim with hundreds of classic interlocking toy bricks in saturated primary and secondary colours — red, yellow, blue, green, orange, white — visible through the transparent walls. Leaning against the front face of the tub at a slight angle is a slim perfect-bound build-guide booklet, its cover illustration depicting a miniature brick-built studio kitchen rendered in classic toy-brick style, featuring a matte black gas hob with cast-iron grates and a black built-in oven with a silver handle, the cover image clearly pictorial and illustrative with no readable text or logos anywhere on the booklet or tub.
+
+[COMPOSITION]
+35° elevated three-quarter front angle, product centred with slight right-of-centre weight, booklet occupying lower-left foreground leaning on the tub face, tub filling approximately 70% of frame height. Background atmosphere recedes into a softly lit deep charcoal-to-warm-grey gradient continuing naturally behind the subject — no flat colour bands — providing tonal breathing room in the upper-right corner for post-production overlay.
+
+[LIGHTING]
+Primary key: large softbox diffusion at 45° camera-left, positioned high to skim across the graphite lid and catch the gold accent trim with a specular highlight ribbon. Secondary fill: bounced fill from a white V-flat at 45° camera-right, 1.5-stop underexposed relative to key, lifting shadow detail inside the clear tub walls to reveal brick colour saturation. Rim accent: gridded spot at three-quarter back rim camera-right at 5500K daylight neutral to separate the lid edge from the background. Overall colour temperature 5000K daylight neutral. Shadow behaviour: soft falloff with gradient transition beneath the tub base, contact shadow only at base anchoring the product to surface, deep shadow side on the right with selective fill preserving graphite lid texture.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/8, deep enough depth of field to hold tack-sharp focus from booklet cover illustration through to the rear face of the tub, no focus falloff on product, micro-detail resolved across brick studs and lid surface texture.
+
+[MATERIALS & TEXTURE]
+Clear polycarbonate tub walls with subtle Fresnel edge refraction revealing brick colours within; graphite-grey lid in matte injection-moulded finish with a narrow brushed gold accent band catching a clean specular highlight; brick studs inside showing glossy ABS plastic micro-texture in saturated hues; booklet cover printed on coated matte card stock with a fine-grain surface, the cover illustration showing a top-quality brick-built kitchen scene with black gas hob and black oven rendered in toy-brick pixel-art style, no text legible anywhere; surface beneath product is honed dark slate with fine mineral grain.
+
+[COLOR PALETTE]
+Dominant tones: deep charcoal graphite (#2B2B2B), warm gold accent (#C9A84C), saturated primary brick multicolour visible through clear walls. Contrast directive: high contrast between the dark lid and the luminous multicolour brick mass beneath the clear walls; gold accent acts as the singular warm focal point against cool graphite and neutral background.
+
+
+[BRAND INTEGRATION]
+Palette and mood calibrated for a premium interior design audience: restrained graphite-and-gold exterior signals sophistication; the vivid brick colours visible through the clear tub provide joyful contrast befitting a New Year gift. No logos, no readable text anywhere in the scene.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, micro-texture resolved on every surface, zero digital artefacts.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

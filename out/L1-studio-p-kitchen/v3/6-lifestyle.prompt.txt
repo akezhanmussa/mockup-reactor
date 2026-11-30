@@ -1,0 +1,53 @@
+[FRAMING]
+Tight closeup, slightly elevated three-quarter angle looking down into the miniature model. The colourful classic-brick studio apartment model occupies 50–60% of the visible frame, sitting on a wide designer desk. An interior designer's hands enter from the upper-right edge, fingers precisely placing the final single colourful brick onto the top corner wall of the model. Hands are partial context — wrists and fingers only, anatomically correct, no full arms dominating frame.
+
+[PRODUCT]
+Highly detailed miniature studio apartment model constructed entirely from classic interlocking bricks in primary red, yellow, blue, green, and orange — identical to the reference image. P-shaped kitchen layout clearly visible inside the open-top model: brick oven with black door and chrome knobs built into a white tall-unit column, four-burner gas hob set into the peninsula countertop, cylindrical black extractor hood rising above the hob, white countertops, brick-pattern walls in multicolour staggered courses, terracotta-orange stud floor, small sofa visible in living zone. Model edges sharp and precise, individual stud details hyper-resolved, no melted geometry.
+
+[PERSON CONTEXT]
+Interior designer's hands only — from mid-palm to fingertips. Neutral-to-warm light skin tone. Fingers pinching one small colourful brick (red or yellow) above the uppermost wall course, in the act of placing it as the final piece. Nails clean, unpolished. Natural skin texture, visible knuckle detail, no smoothing.
+
+[INTERACTION]
+Hands placing last brick — deliberate, ritualistic, celebratory moment of completion. Fingers lightly gripping brick from above, brick hovering 2–3mm above its destination slot on the model's top wall edge. Unstaged, craft-focused gesture.
+
+[DESK CONTEXT]
+Large raw oak wood-grain designer desk surface visible around the model. Scattered kitchen floor plans (architectural drawings on unrolled trace paper), material sample swatches (small squares of stone, tile, laminate), a short pencil, and a set square partially visible at desk edges — all softly out of focus, supporting context only.
+
+[LIGHTING]
+Primary key: motivated practical warm window light from 45° camera-left, 3200K tungsten-mixed ambient, simulating late New Year's evening interior glow. Secondary: bounced fill from large softbox diffusion at frontal flat position, 3500K, very low intensity to preserve shadow drama. Background and mid-ground populated with gold string-light bokeh — out-of-focus circular orbs in amber and champagne gold tones (2200K practical light sources rendered as large soft bokeh circles), scattered across the background desk surface and beyond. No snow, no snowflakes, no winter exterior. Sharp catchlight on the brick being placed and on the cylindrical hood inside the model. Soft falloff with gradient transition on desk surface. Deep shadow side on far wall of model interior.
+
+[LENS & CAMERA]
+Shot on 100mm macro, aperture f/3.5, shallow depth of field — sharp focus plane locked on the final brick at fingertips and the top wall course of the model, gentle bokeh rolling off toward the desk plans and string-light background. Camera positioned at approximately 35° elevation above desk surface.
+
+[SKIN & DETAIL]
+Realistic skin texture on hands, natural pores, micro-imperfections on knuckles, no plasticity, no airbrush look, no orange-tan. Fingers anatomically correct — five fingers per hand, correct joint geometry, no extra digits.
+
+[COLOR PALETTE]
+Dominant: primary red, cobalt blue, cadmium yellow, grass green, burnt orange from model bricks. Desk: raw oak honey-brown. Ambient: deep amber 3200K warm shadow tones. Accent: champagne gold and amber bokeh orbs in background. Cool desaturated grey-white on countertops and hood as contrast anchor.
+
+
+[PRODUCT FIDELITY DIRECTIVE]
+Model remains identical to reference — same multicolour staggered brick walls, same P-shaped kitchen with brick oven, gas hob, cylindrical hood, white tall-unit column, terracotta stud floor, sofa in living zone. No design alterations, no colour simplification.
+
+[QUALITY MARKERS]
+Magazine-cover quality, hyper-detailed miniature photography, premium design editorial standard, tactile material rendering, no AI artifacts, photorealistic brick stud geometry.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no AI uncanny faces, no warped facial geometry, no asymmetric eyes,
+no extra teeth, no melted facial features, no warped fingers or hands,
+no plastic skin, no orange-tan skin, no over-smoothed retouching,
+no doll eyes, no misaligned facial features, no rubber-like skin texture,
+no snow, no snowflakes, no winter exterior scene, no text overlaid or embedded,
+no full face in frame, no person dominating over model,
+no toy-aisle aesthetic, no oversimplified brick geometry, no melted stud details,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no clipart elements, no obviously composited backgrounds.
