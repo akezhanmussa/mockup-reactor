@@ -1,0 +1,44 @@
+[SUBJECT]
+Hero product shot of a closed square gift box, 20×20 cm format, white matte paperboard construction with a clean lift-off lid. The entire top surface of the lid — edge to edge, full-bleed, zero margin — is covered by a single raised glossy sticker with subtle embossed volume and slight physical relief visible at the edges. The sticker artwork depicts a LEGO brick-movie family scene rendered in warm cinematic style: a glowing open oven emitting amber light and wisps of steam, a LEGO minifigure mother holding a baking tray, a smiling LEGO father with raised hands, a small LEGO child beside them, and a decorated green LEGO Christmas tree with warm orange fairy lights and a yellow star topper in the background — all set against a dark charcoal LEGO-stud wall. Across the full width of the lid, positioned near the bottom edge of the sticker, the word HOFMANN appears in white, ultra-wide extended sans-serif capitals, letter-spaced to span the complete width of the lid with no margin. All four sides of the box are clean matte white with no print, no texture, no markings. No hands, no people, no additional text anywhere.
+
+[COMPOSITION]
+Three-quarter elevated front angle, camera positioned slightly above and 45° to the right of the box, showing the full sticker-covered lid top and two clean white side panels. The box is centered in frame with equal breathing room on all sides. The sticker scene reads fully from edge to edge of the lid. Rule-of-thirds placement with the lid occupying the upper two-thirds of the frame.
+
+[LIGHTING]
+Large softbox diffusion from 45° camera-left as primary key, 5500K daylight neutral. Secondary bounced fill from camera-right at 6000K overcast tone to eliminate harsh shadows on white sides. Contact shadow only at base of box, soft falloff with gradient transition. The glossy sticker surface catches a subtle specular highlight from the key source, revealing its raised physical volume and gloss finish against the matte white box walls. No motivated practicals, no rim light.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/8, deep focus across entire box surface, tack-sharp from front edge of lid through back corners of box sides. Micro-detail resolved on sticker gloss surface, LEGO scene illustration, and matte paperboard grain.
+
+[MATERIALS & TEXTURE]
+White seamless paper backdrop, imperceptibly grading from pure white at horizon to off-white at base. Box walls: smooth matte white coated paperboard with faint surface tooth. Lid top: raised full-bleed glossy sticker with slight dome volume at center, high-gloss UV coating catching a clean specular, physical edge relief where sticker meets lid rim. HOFMANN lettering: white ink on glossy sticker, ultra-wide extended sans-serif capitals, optically tracked to fill full lid width.
+
+[COLOR PALETTE]
+Dominant tones: pure white (#FFFFFF) box body, warm amber-orange glow within the sticker oven scene (2800K practical light rendered in illustration), deep charcoal near-black LEGO wall in sticker background. Controlled contrast between the warm cinematic sticker artwork and the cold neutral white packaging.
+
+
+[BRAND INTEGRATION]
+Brand identity: clinical white, ultra-minimal, Japanese Apple-influenced. Typography HOFMANN in white extended sans-serif acts as the sole brand mark. Packaging communicates premium restraint — the sticker scene is the only visual richness, contained entirely within the lid surface.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, precision packaging photography, studio packshot quality, zero lens distortion, accurate box geometry.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no dull gradient zones, no flat solid color bands, no empty rectangular areas,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no hands, no people, no human figures outside the sticker illustration,
+no sticker border or white margin between sticker edge and lid rim,
+no text on box sides, no additional text beyond HOFMANN on the sticker,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no unrealistically clean environments, no composited backgrounds.
+
+[TYPOGRAPHY]
+The word HOFMANN rendered in white, ultra-wide extended sans-serif capitals, optically letter-spaced to span the complete width of the lid, positioned near the bottom edge of the full-bleed sticker, integrated into the sticker surface as printed white ink on gloss, no outline, no shadow, flush left edge to right edge of lid.

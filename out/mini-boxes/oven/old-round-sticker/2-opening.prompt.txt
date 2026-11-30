@@ -1,0 +1,45 @@
+[SUBJECT]
+Hero flat-lay unboxing shot of a pure white matte square gift box, open, its removable lid placed beside the base at a slight parallel offset. The lid surface features a centered circular raised glossy dome sticker depicting a miniature brick-built family kitchen scene with warm amber oven glow, and below the sticker the word HOFMANN embossed in white-on-white letterpress relief with subtle shadow catch. Inside the open box base sits a precisely fitted white moulded pulp insert with a single centered rectangular cut-out cradling a small black brick-built oven model — matte black interlocking plastic bricks, grey knob controls along the top, a transparent amber-glowing oven window emitting warm 2400K internal light. No hands, no people, no additional text elements anywhere in the frame.
+
+[COMPOSITION]
+Top-down flat-lay, camera positioned directly overhead at 90°, perfectly parallel to the white seamless surface. Box base occupies lower-centre of frame; lid placed upper-left at a clean parallel offset of approximately 4 cm, both objects aligned to a shared horizontal axis. Generous breathing room on all four sides — at least 35% of the total frame area is unoccupied seamless background, functioning as a natural continuation of the scene atmosphere rather than a flat void. The black oven model sits as a precise visual anchor within the white insert cut-out, its amber window glow providing the sole warm accent against the monochrome composition.
+
+[LIGHTING]
+Large overhead softbox diffusion, frontal flat with 45° camera-left supplementary bounce card providing gentle fill. 5500K daylight neutral. Soft falloff with gradient transition across the white matte box surfaces, preserving the white-on-white emboss legibility through micro shadow catch at 5°. The oven window emits a localised 2400K amber practical glow that reads as a self-contained warm accent. No specular hotspots on the matte box exterior. Shadow behaviour: contact shadow only at base of both box components, feathered to near-invisible within 8 mm.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/8, deep focus across the entire flat-lay plane, tack-sharp focus on the embossed HOFMANN letterpress text, the glossy sticker dome surface, and the brick texture of the oven model simultaneously. Zero tilt-shift distortion — perfectly rectilinear overhead geometry.
+
+[MATERIALS & TEXTURE]
+White matte coated rigid cardboard with micro-tooth surface texture catching light at low angles to reveal the white-on-white HOFMANN emboss. Circular sticker with high-gloss UV dome coating showing subtle convex specular highlight. White moulded pulp insert with fine pressed-fibre texture. Black ABS-style interlocking brick surfaces with visible stud geometry and tight brick seam lines. Transparent amber polycarbonate oven window panel.
+
+[COLOR PALETTE]
+Dominant tones: pure optical white (hex #F8F8F6), cool off-white seamless background (hex #F2F1EF), matte black (hex #1A1A1A). Single warm accent: amber oven glow (hex #E8820C) contained entirely within the oven window. No additional colour introduced.
+
+
+[BRAND INTEGRATION]
+Hofmann brand identity: restrained white-on-white embossed wordmark, premium matte packaging, monochrome palette broken only by the amber warmth of the oven — family warmth encoded as a single glowing detail within an otherwise pure minimal system.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed across all surfaces, photorealistic material rendering, commercial-grade packaging photography, micro-texture visible on pulp insert and matte cardboard, stud geometry on black bricks individually resolved.
+
+[TYPOGRAPHY]
+The word HOFMANN appears exclusively as white-on-white blind emboss letterpress on the box lid surface — no other text, no labels, no additional words anywhere in the image. Emboss reads through subtle directional shadow catch from the 45° camera-left fill, not through colour contrast.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on surfaces, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments that read as CGI,
+no hands, no people, no body parts, no shadows implying off-frame human presence,
+no coloured backgrounds, no props beyond the described objects,
+no second oven model, no duplicate box components.

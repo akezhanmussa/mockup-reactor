@@ -1,0 +1,44 @@
+[SUBJECT]
+Hero shot of a square 20×20 cm matte black rigid gift box with a lift-off lid, closed, resting flat. The entire top surface of the lid is covered edge-to-edge by a painterly illustration executed in gouache and oil, with clearly visible impasto brush strokes, layered paint texture, and gestural mark-making. The illustration depicts the Hofmann built-in oven — a dark graphite-panel built-in oven with a horizontal brushed-steel handle bar and a touch-control panel across the top — set into cabinetry inside a dim, cosy kitchen on New Year's Eve. On the counter beside the oven sits a wide ceramic platter of steaming beshbarmak — flat noodle sheets layered with braised lamb and onion broth — with visible wisps of steam painted in loose translucent strokes. The kitchen is lit by warm candlelight and soft garland string lights reflected on dark cabinet surfaces. In the lower-right corner of the lid, a small gold foil wordmark reads "HOFMANN" in extra-wide, heavy, uppercase sans-serif capitals — hot-stamped gold foil, crisp, no decorative elements surrounding it. No other text appears anywhere on the box or surface.
+
+[COMPOSITION]
+Three-quarter elevated angle, 15° above horizontal, box centered slightly left of frame on the rule-of-thirds intersection, lid illustration fully visible and parallel to camera plane, lid corner with gold wordmark in lower-right quadrant. The matte black box sides show a thin strip of depth. Dark negative space occupies the right third of frame, allowing the gold foil to breathe. No lid separation — box is firmly closed.
+
+[LIGHTING]
+Primary: 45° camera-right large softbox diffusion, 2800K tungsten-warm, raking gently across the lid surface to catch impasto paint texture and brush-stroke relief. Secondary: three-quarter back rim light at 3000K from camera-left, low intensity, grazing the box edge to separate matte black sides from the dark background. Subtle bounced fill from a white card under-camera, 4000K, one stop underexposed, lifting shadow detail in the illustration without flattening the texture. Shadow behavior: soft falloff with gradient transition beneath the box, deep shadow side on the left with selective fill, contact shadow only at base on the dark surface.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/5.6, moderate depth of field keeping the full lid illustration tack-sharp from edge to edge, slight micro-blur at the very base of the box sides. Sharp focus plane locked to the lid surface and gold foil wordmark.
+
+[MATERIALS & TEXTURE]
+Lid surface: layered gouache and oil paint with raised impasto strokes, visible bristle drag marks, semi-matte finish with subtle sheen where paint is thickest. Illustration palette: deep charcoal, burnt umber, dark teal cabinetry, amber candlelight glows, ivory steam wisps, muted warm ochre noodles, deep burgundy-brown braised meat. Gold foil wordmark: mirror-finish hot-stamp gold, sharp letterform edges, catching the rim light as a bright specular. Box body: ultra-matte black paperboard, no gloss, absorbs light cleanly. Surface beneath box: dark polished slate or lacquered dark walnut wood grain with faint reflection of the box underside.
+
+[COLOR PALETTE]
+Dominant tones: deep charcoal-black (#1a1a1a), dark warm umber-brown (#3b2314), amber-gold candlelight (#c8852a). Accent: hot-stamp gold foil on wordmark, ivory steam highlights. Overall palette is dark, warm, and moody — no cool tones above 3200K visible in the scene.
+
+
+[BRAND INTEGRATION]
+Hofmann brand identity: dark graphite and gold. The gold foil wordmark is the sole brand element. The illustration functions as a narrative brand canvas — the oven is recognizable as the Hofmann graphite built-in model with its distinctive horizontal steel handle and top touch-panel strip. Warm, celebratory, premium-domestic mood aligned with a New Year's gift positioning.
+
+[TYPOGRAPHY]
+The word "HOFMANN" rendered in extra-wide heavy sans-serif uppercase capitals as hot-stamped gold foil in the lower-right corner of the painted lid, small and precise, integrated into the painted surface as a physical foil element. No other words, numbers, or letterforms appear anywhere in the image.
+
+[QUALITY MARKERS]
+Tack-sharp on lid illustration and gold foil, hyper-detailed paint texture with visible bristle marks and impasto relief, photorealistic box materiality, commercial-grade luxury packaging photography.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no digital-illustration flatness — the lid painting must read as physical gouache and oil paint with tactile texture, not a printed graphic or screen-rendered illustration.

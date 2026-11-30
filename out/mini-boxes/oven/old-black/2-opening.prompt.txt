@@ -1,0 +1,50 @@
+[SCENE]
+Gift-unboxing moment on a dark slate surface, New Year's eve interior, late evening. The square matte black gift box sits open: its lid is propped or leaning beside the base at a slight angle, the lid's top face bearing a full-bleed cinematic photographic print of the brick-built oven model — the same amber-glowing interior visible in the print. The box base reveals a deep matte black foam insert with a precisely die-cut centred cavity cradling the tiny brick-built oven appliance model, all black ABS bricks with grey knob burners and a transparent amber oven window glowing faintly from within.
+
+[PRODUCT PLACEMENT]
+The matte black square gift box base centred in frame, lid leaning open behind-left, its printed lid face angled toward camera showing the cinematic brick-oven photograph. The miniature brick-built oven model sits nestled perfectly in the black foam cut-out at centre of the insert, elevated and prominent. Lid and base occupy the full compositional weight; surrounding surface is dark slate with minimal breathing room.
+
+[HUMAN ELEMENT]
+A single adult hand enters frame from the upper right, fingers slightly curved, reaching naturally into the open box toward the brick model — index finger and thumb extended in a gentle retrieval gesture. Natural skin tone, visible knuckle texture, no rings, no nail polish. Only the hand and partial wrist visible; no arm beyond mid-forearm.
+
+[ENVIRONMENT DETAILS]
+Dark textured slate surface beneath the box, same material as reference images. A faint suggestion of warm ambient glow from off-frame practical light source — candle or low lamp — casting a soft amber pool on the slate to the left. No additional objects. The interior of the box insert is a deep matte black with the foam cavity walls catching micro-shadows. The lid's printed photograph of the brick oven model is sharp and cinematic, the amber oven-window glow in the print echoing the real model's glow inside the box.
+
+[LIGHTING]
+45° camera-left motivated practical light, 2400K candlelight-amber quality, large softbox diffusion feathered to near-black on the right side. Deep shadow side with selective fill — right half of scene falls to near black. Contact shadow only at base of box on slate. The brick model's transparent amber oven window emits a faint self-lit warm glow at 2200K. Shadow on slate: soft falloff with gradient transition.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/2.8, shallow depth of field, focus plane on the brick model inside the box insert and the reaching hand fingertips. Lid print and slate background fall into gentle bokeh. Slight low three-quarter angle — camera positioned just above table height looking slightly down into the open box.
+
+[ATMOSPHERE]
+Intimate, celebratory, quietly luxurious. New Year's eve warmth — the feeling of a considered gift being received in dim evening light. Still air, no movement blur except the intentional shallow focus. Dark and editorial, not festive-bright.
+
+[COLOR PALETTE]
+Deep charcoal black and near-black slate as dominant tones. Warm amber-gold at 2200–2400K as the sole accent — emanating from the brick model's oven window glow and the side practical light pool. Desaturated cool grey on brick knobs and lid edges. Contrast: high, with crushed blacks and luminous amber highlights only.
+
+
+[QUALITY MARKERS]
+Cinematic depth, hyper-realistic material textures — matte board box surface, foam insert micro-texture, ABS brick stud detail, slate grain. Natural hand skin detail with visible pore and knuckle texture. The printed photograph on the lid reads as a photographic print, not a painted surface — slight surface sheen on the print differentiating it from the matte box stock.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no AI uncanny faces, no warped facial geometry, no asymmetric eyes,
+no extra teeth, no melted facial features, no warped fingers or hands,
+no plastic skin, no orange-tan skin, no over-smoothed retouching,
+no doll eyes, no misaligned facial features, no rubber-like skin texture,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no festive kitsch, no bright holiday colour palette, no confetti or tinsel,
+no second box, no duplicated brick models, no floating objects,
+no text overlaid on image, no typography rendered into scene beyond the printed lid photograph.

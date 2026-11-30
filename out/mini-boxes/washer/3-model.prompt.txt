@@ -1,0 +1,43 @@
+[SUBJECT]
+Hero shot of a minifigure-scale LEGO-compatible brick model approximately 5 cm tall, built exclusively from standard classic bricks, plates, and smooth tiles — no printed parts, no stickers, no custom or specialty pieces. The model replicates the Hofmann tall twin-drum washer-dryer tower: a narrow rectangular tower body constructed from stacked dark grey and black 1×2, 2×2, and 2×4 bricks, every stud and brick seam clearly visible on all faces. Two vertically stacked circular drum doors are represented by small black rubber tyres (standard LEGO tyre pieces) with transparent round clear 1×1 round plates at their centres suggesting porthole glass. The upper drum unit sits higher on the tower body, slightly smaller in proportion, the lower drum larger, faithfully echoing the real appliance's asymmetric twin-drum layout. The entire model stands on a small 4×4 black smooth baseplate. Beside it on the dark slate surface rests a small cream-white card approximately credit-card scale, bearing a printed photograph of the real Hofmann appliance — the card leans casually at a slight angle, its edges slightly soft from shallow depth of field.
+
+[COMPOSITION]
+Three-quarter front angle, slightly elevated 15° above eye-level to reveal stud tops on the brick model. Model occupies left-of-centre frame, cream card placed to its right at natural conversational distance. Tight close-up framing — model fills roughly 40% of frame height. Negative space above and behind model dissolves into dark atmospheric gradient, allowing the scene to breathe without flat color bands; background fades as natural dark studio falloff.
+
+[LIGHTING]
+45° camera-right soft side raking light from a single large softbox diffusion source. 3200K tungsten-balanced warm key light rakes across the brick surfaces, catching every stud edge and brick ridge with crisp micro-shadow. Deep shadow side camera-left with selective fill — shadow falls off sharply on the left face of the tower, emphasising the sculptural brick geometry. Contact shadow only at base where model meets slate. Cream card receives gentle warm spill from same key, keeping its surface readable without blowing out. Background receives no direct light — motivated practical dark studio ambient only.
+
+[LENS & CAMERA]
+Shot on 100mm macro, aperture f/4, shallow depth of field with tack-sharp focus on the front face of the brick tower and the two tyre-drum porthole details, cream card in slightly softer but legible focus, background fully dissolved into dark bokeh.
+
+[MATERIALS & TEXTURE]
+Dark slate surface — fine grain mineral texture catches raking light with subtle specular glints. Black ABS plastic brick surfaces show characteristic LEGO matte-sheen micro-texture on studs and side walls. Transparent clear round tile centres on tyre drums catch the warm key as tiny specular hot spots. Cream card stock has slight paper tooth visible under raking light. No reflective backdrop — slate absorbs light with muted diffuse response.
+
+[COLOR PALETTE]
+Dominant tones: deep charcoal-black (brick body), cool dark slate grey (surface), warm cream-ivory (card). Accent: tiny clear transparent glint on drum centres. Overall palette near-monochromatic dark with single warm 3200K key highlight raking across brick geometry for contrast.
+
+
+[BRAND INTEGRATION]
+No brand color imposition. Scene mood: dark, considered, collector-grade — premium toy photography meets industrial product documentation.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade. Every individual stud, brick seam, and tyre sidewall ridge rendered with macro clarity. No smoothing of brick geometry — ABS plastic micro-texture fully preserved.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no smoothed-over brick geometry, no missing studs, no merged brick seams,
+no custom LEGO parts, no printed tile graphics, no non-standard specialty pieces,
+no text anywhere in the scene except the photograph printed on the cream card.

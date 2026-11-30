@@ -1,0 +1,44 @@
+[SUBJECT]
+Hero shot of a square 20×20 cm matte black gift box with a flat lift-off lid, closed, photographed as a complete unit. The entire top surface of the lid is covered edge-to-edge by a hand-painted gouache and oil illustration with clearly visible, expressive brush strokes and painterly impasto texture — no bare box surface showing through. The illustration depicts the Hofmann twin-drum washer-dryer tower (tall matte-black monolithic appliance with two large circular drum porthole doors stacked vertically, upper drum with arc-shaped control panel display, lower drum larger and frameless) standing in a dark, cosy home interior corner: dim ambient light, warm brick or plaster wall behind, soft shadows. Draped over the top of the appliance are loosely folded chunky knit plaids in deep burgundy and forest green, and a cable-knit wool scarf in oatmeal-cream. A string of New Year garland lights is wound around the machine and the textiles, glowing warm amber-gold 2200K pinpoints with soft bokeh halos. The entire painted scene uses a dark warm palette — deep charcoal, burnt umber, burgundy, muted olive — with the garland glow as the sole luminous accent. In the lower-right corner of the lid, a small gold foil wordmark reads "HOFMANN" in extra-wide, heavy sans-serif capitals, debossed or foil-stamped, catching specular glint. No other text anywhere on the box.
+
+[COMPOSITION]
+45° camera-right elevated three-quarter view, slight downward tilt at approximately 20° to reveal the full painted lid surface while showing the matte black sides of the box. Product centered with slight left offset, occupying 70% of frame. The dark studio surface provides a natural tonal continuation into the lower frame — no hard horizon line, no flat bands. Rule-of-thirds placement: box lid face reads as the dominant visual plane.
+
+[LIGHTING]
+Primary: 45° camera-left gridded spot at 3200K tungsten, raking across the lid surface to emphasize impasto brush-stroke texture and reveal the dimensional quality of the painted illustration. Secondary: large softbox diffusion from 45° camera-right at 4000K providing gentle wraparound fill on the box sides. Tertiary: motivated practical light simulating garland glow — warm amber 2100K localized bounce on the upper-right lid area, echoing the painted lights within the illustration. Shadow behavior: soft falloff with gradient transition beneath box base, contact shadow only at base on the dark surface, deep shadow side on the left face of the box with selective fill.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/5.6, shallow-to-mid depth of field with tack-sharp focus on the full lid surface and gold foil wordmark, gentle falloff into the dark background. Studio surface rendered with enough detail to read material texture without competing with the product.
+
+[MATERIALS & TEXTURE]
+Lid surface: matte gouache and oil paint medium — visible bristle drag marks, layered impasto strokes, slight sheen variation between thick and thin paint passages. Box body: matte black paperboard with fine micro-texture. Gold foil wordmark: mirror-finish hot-stamp gold foil, narrow specular highlight. Studio surface: polished dark slate or brushed gunmetal — subtle reflection of box underside, no strong mirror doubling. Painted illustration micro-details: visible canvas-like tooth under paint, dry-brush edge transitions, soft wet-blended garland glow zones.
+
+[COLOR PALETTE]
+Dominant tones: deep charcoal (#1a1a1a), burnt umber (#5c2e0e), muted burgundy (#5a1a2a). Accent: warm amber-gold garland glow (#d4820a), oatmeal cream textile (#c8b89a), forest green plaid (#2a3d2e). Gold foil wordmark: 24-karat mirror gold. Overall contrast: high local contrast on brush-stroke texture, low global contrast — scene reads dark and intimate, not flat.
+
+
+[BRAND INTEGRATION]
+Hofmann brand palette: matte black as primary brand color, gold foil as premium accent. Dark warm atmosphere reinforces premium domestic positioning. Painterly illustration surface elevates the box from packaging to collectible art object.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic box form and materials, painterly illustration surface rendered with full tactile brush-stroke fidelity, commercial-grade studio lighting, no digital illustration flatness — the painting must read as physically applied pigment on a physical lid.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no digital-illustration flatness on the painted lid — brush strokes must read as physical impasto pigment,
+no bare unpainted lid surface, no white or grey box lid showing through the illustration,
+no symmetrical or centered garland glow that reads as a halo artifact,
+no text on the box sides or base.

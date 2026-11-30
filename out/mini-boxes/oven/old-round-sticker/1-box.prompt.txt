@@ -1,0 +1,30 @@
+[SUBJECT]
+Hero shot of a closed square 20×20 cm pure white matte gift box with a flat lift-off lid, seamless matte surface with zero sheen, centred precisely on the lid a raised thick glossy dome sticker with clearly visible physical volume and a soft feathered edge shadow beneath it — the sticker artwork depicts a LEGO brick-built Christmas family kitchen scene: a mother minifigure pulling a tray of food from a glowing brick oven, a smiling father minifigure and a small child minifigure watching nearby, a lit LEGO Christmas tree with warm amber lights in the background, dark charcoal LEGO stud-wall backdrop, rendered with cinematic warmth and depth exactly as in the reference image — directly below the sticker the word HOFMANN blind-embossed white-on-white into the matte lid surface in a thin clean geometric sans-serif typeface closely matching SF Pro Display Light, the embossed letterforms catching light only through subtle surface relief with no ink or color contrast whatsoever, no other text anywhere on the box.
+
+[COMPOSITION]
+Frontal elevated three-quarter angle at approximately 30° above horizontal, box centred in frame with generous breathing room on all four sides, lid face filling roughly 40% of frame area, sticker positioned at optical centre of lid, HOFMANN emboss sitting cleanly below sticker in the lower-centre zone of the lid, wide surrounding negative space rendered as continuous white-to-pale-warm-grey atmospheric gradient — not a flat band, but a softly lit seamless paper environment that fades naturally into the frame edges.
+
+[LIGHTING]
+Large softbox diffusion source positioned 45° camera-left and high, simulating overcast north-facing daylight window. 5500K daylight neutral. Secondary bounced fill panel 45° camera-right at half intensity to preserve detail in shadow side without killing depth. Top-down ambient skylight contribution at 6000K for overall envelope fill. Shadow behaviour: contact shadow only at base of box, extremely soft falloff with gradient transition, no hard edges anywhere. The glossy sticker surface catches a single elongated specular highlight from the key softbox, giving it visible physical lift above the matte lid. The blind emboss reads purely through micro-shadow within the relief at grazing light angle from the key source.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/8, deep focus across entire box with tack-sharp clarity from front edge to rear edge of lid, sharp focus on sticker surface and embossed letterforms, imperceptible depth-of-field falloff only at the very rear corners of the box base.
+
+[MATERIALS & TEXTURE]
+Lid surface: ultra-matte white paper-coated board with fine tooth texture, zero specular return, light absorption giving pure white tonality. Sticker: thick glossy resin dome, high-gloss varnish, visible edge thickness of approximately 2mm, soft penumbra shadow cast on lid surface beneath it. Box body: same matte white board, clean die-cut edges, precise lift-off lid fit visible as a hairline seam. Seamless backdrop: white seamless paper with gentle warm-to-neutral gradient, micro-texture visible at close range.
+
+[COLOR PALETTE]
+Dominant tones: pure optical white (hex #FFFFFF), warm off-white (hex #F7F5F2), very pale warm grey (hex #EBEBEA). The sticker artwork introduces the only colour in the entire frame: amber 2800K oven glow, warm ochre LEGO skin tones, deep charcoal brick wall, forest green Christmas tree, gold star — all contained within the sticker boundary. Contrast directive: maximum tonal restraint outside the sticker; the sticker's warm cinematic palette acts as the sole colour accent in a field of white.
+
+
+[BRAND INTEGRATION]
+Pure white matte palette throughout. Hofmann brand identity expressed solely through the blind-embossed wordmark — no colour, no logo badge, no additional graphic elements. The LEGO-style sticker artwork is the single expressive element; everything else is disciplined restraint.
+
+[TYPOGRAPHY]
+The word HOFMANN appears blind-embossed directly into the matte white lid surface below the sticker, white-on-white relief only, thin SF Pro Display Light-style sans-serif letterforms, no ink, no foil, no colour — letterforms readable only through the shadow cast by the emboss relief under raking key light, integrated into the lid surface as a continuation of the material itself.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, medium-format studio quality, micro-texture on matte surfaces fully resolved, sticker gloss and volume physically convincing, emboss relief subtlety preserved at full resolution.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image, no plastic look, no waxy surface, no cartoonish rendering, no extra fingers, no extra limbs, no melted geometry, no doubled subjects, no oversaturated HDR, no HDR halos, no oversharpened look, no flat fluorescent lighting, no harsh on-camera flash, no generic stock photography poses, no cliché compositions, no random unrelated brand logos, no watermarks, no signatures, no AI sheen, no doll-like rendering, no airbrush look, no flat solid color bands, no empty rectangular areas, no dull gradient zones, no warped product label text, no garbled letters, no fake brand names, no melted typography, no doubled labels, no fictional logos, no hands, no people, no human figures outside the sticker artwork, no coloured backgrounds, no props other than the box itself, no stale stock photography aesthetic, no synthetic stock-photo look, no over-staged feeling, no clipart elements, no obviously composited backgrounds, no visible seams between backdrop and surface, no coloured shadows, no blue-tinted shadows.

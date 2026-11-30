@@ -1,0 +1,43 @@
+[SUBJECT]
+Hero shot of a square 20×20 cm matte black gift box with a flat lift-off lid, closed, photographed as a complete object. The entire top face of the lid is printed with a full-bleed cinematic photograph of a tiny brick-built kitchen appliance model — black LEGO-style construction featuring a cylindrical tower element, flat cooktop base with circular hob discs, orange translucent flame cone accents, and gear-wheel knobs — rendered in dramatic low-key lighting with a warm amber-orange rim light catching the brick edges, the model centred in sharp focus against a near-black background with shallow depth of field softening the surroundings. In the lower-right corner of the printed lid image sits a small gold foil wordmark reading HOFMANN in extra-wide heavy sans-serif capitals, embossed or hot-stamped, catching specular light. The box body and lid sides are uniform deep matte black with no additional print or text.
+
+[COMPOSITION]
+Three-quarter front elevated angle, approximately 35° above horizontal, camera positioned 45° camera-right of the box centre. Box fills roughly 70% of the frame, placed on rule-of-thirds intersection left-of-centre. The printed lid face is fully visible and reads clearly. Dark surface extends naturally into background with no hard horizon line.
+
+[LIGHTING]
+Primary: gridded spot from 45° camera-left, 2800K tungsten-warm, hard direct strobe quality, raking across the matte black lid surface to reveal texture and the printed photograph with high contrast. Secondary: three-quarter back rim from camera-right at 3200K, narrow gobo-shaped beam creating a warm amber edge separation on the box corners and lid lip. Subtle bounced fill from a large softbox diffusion panel below and camera-left at 5000K daylight neutral, exposure held back two stops to preserve low-key mood. Shadow behaviour: deep shadow side with selective fill — contact shadow only at base on the dark surface, soft falloff with gradient transition on the back wall, zero fill on the far right face of the box.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/2.8, shallow depth of field with tack-sharp focus locked on the printed lid surface and HOFMANN gold foil wordmark, background surface receding into gentle bokeh, foreground corner of box base in soft focus.
+
+[MATERIALS & TEXTURE]
+Lid and box body: matte black paperboard with fine tactile grain visible under raking light, zero specular highlight on matte faces. Lid print surface: photographic gloss laminate inset, micro-reflections of the rim light visible in the printed image area. HOFMANN wordmark: gold foil hot-stamp, mirror-specular, catching the 2800K rim as a sharp gold flare. Surface beneath box: dark charcoal slate or brushed metal, deep and non-reflective, with faint contact shadow pooling at base.
+
+[COLOR PALETTE]
+Dominant tones: near-black (#0D0D0D), warm amber-gold (#C8860A), deep charcoal (#1A1A1A). Accent: the printed lid photograph introduces orange-amber translucent flame tones and cool dark teal in the model's background. Gold foil wordmark reads as bright specular gold against the matte black. Overall palette is low-key with single warm accent.
+
+
+[BRAND INTEGRATION]
+HOFMANN brand identity expressed through gold foil wordmark on matte black — premium, architectural, restrained. No secondary brand colours introduced. Mood: dark luxury, precision craft, cinematic drama consistent with the brick-built appliance model imagery printed on the lid.
+
+[TYPOGRAPHY]
+The word HOFMANN appears as gold foil hot-stamp in extra-wide heavy sans-serif capitals, approximately 8–10mm tall, positioned in the lower-right corner of the printed lid photograph, integrated into the scene as physical foil on the box lid surface. No other text anywhere in the image.
+
+[QUALITY MARKERS]
+Tack-sharp on lid print surface and gold foil wordmark, hyper-detailed brick texture visible in the printed photograph, photorealistic packaging render, commercial-grade luxury product photography, micro-texture on matte black paperboard visible under raking light.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

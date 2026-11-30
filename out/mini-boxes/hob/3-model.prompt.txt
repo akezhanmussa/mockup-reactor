@@ -1,0 +1,42 @@
+[SUBJECT]
+Hero shot of a minifigure-scale LEGO-compatible brick model approximately 5 cm tall, faithfully replicating the Hofmann combination hob and cylinder island range hood set. The hob base is a flat black LEGO plate, left half surfaced with two smooth black round tiles representing ceramic induction zones, right half featuring two stacked black rubber tyre pieces as gas burner grates with dark grey round tile burner caps centred inside each, four tiny translucent orange cone pieces placed upright at the burner rims to simulate live gas flames. Above the hob, a thin single dark grey LEGO technic-pin column rises and supports a tall cylindrical tower built entirely from stacked black round bricks and smooth black cylinder pieces, replicating the Hofmann island cylinder extractor hood. Every ABS stud, brick seam, and plate edge is crisply visible. No printed tiles, no stickers, no custom or moulded specialty parts — only classic bricks, plates, round bricks, tiles, tyres, and translucent cones. The complete model stands upright on a small 4×4 black LEGO base plate. Beside the model on the dark slate surface sits a small cream-white matte card printed with a product photograph of the real Hofmann hob and hood appliance.
+
+[COMPOSITION]
+35° elevated three-quarter front angle, slight camera-left lean, 85mm portrait framing. Model occupies left-centre of frame, cream reference card propped at slight angle occupying right third. Shallow foreground slate surface texture visible in lower quarter. Dark atmospheric background recedes naturally behind the model with no hard cutoff.
+
+[LIGHTING]
+45° camera-right side raking with large softbox diffusion as key light, 3200K tungsten-balanced, casting gentle directional warmth across the brick studs and amplifying the translucent orange cone glow. Subtle bounced fill from camera-left at 0.3 stop under key to preserve shadow depth without crushing black brick detail. Contact shadow only at base of model on slate. The translucent orange flame cones emit a faint practical orange ambient glow onto surrounding dark bricks. Deep shadow side with selective fill on background.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/4, shallow depth of field with tack-sharp focus on the hob burner zone and orange flame cones, gentle bokeh dissolving the rear column and hood top, cream card in mid-sharp focus at f/4 falloff. No motion blur.
+
+[MATERIALS & TEXTURE]
+Dark grey natural slate surface with fine grain texture and subtle specular micro-reflections. ABS plastic LEGO bricks showing characteristic stud geometry, mould parting lines, and logo-free stud tops. Black round bricks of the cylinder hood showing subtle cylindrical specular highlight from key light. Translucent orange cones with internal light scatter. Cream card with slight paper tooth visible. Matte black tyre rubber pieces absorbing light.
+
+[COLOR PALETTE]
+Dominant tones: deep matte black (bricks and slate), warm amber-orange (translucent flame cones), cool cream-white (reference card). Accent: dark charcoal grey (column and burner caps). Contrast directive: high tonal contrast between jet-black bricks and glowing orange cones against near-black background, cream card providing single bright anchor point.
+
+
+[BRAND INTEGRATION]
+No brand colours imposed on the LEGO model itself. Cream card carries a small printed image of the real Hofmann appliance — no legible text rendered on card beyond a faint photographic image of the black hob and cylinder hood.
+
+[QUALITY MARKERS]
+Tack-sharp on brick studs and orange flame cones, hyper-detailed ABS plastic texture, photorealistic brick geometry, commercial-grade macro still-life rendering, every stud individually resolved.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no custom LEGO parts, no printed tiles, no stickers on bricks,
+no non-LEGO elements mixed into the model, no smooth non-brick surfaces on the model itself,
+no oversized scale — model must read as clearly minifigure-scale 5 cm tall,
+no missing stud detail, no merged brick geometry, no invisible seams between bricks,
+no unlit or invisible translucent flame cones, no missing cylinder hood column.

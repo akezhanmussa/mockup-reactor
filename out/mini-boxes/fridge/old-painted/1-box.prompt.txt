@@ -1,0 +1,43 @@
+[SUBJECT]
+Hero shot of a square 20×20 cm matte black rigid gift box with a lift-off lid, closed, resting flat. The entire top face of the lid is covered edge-to-edge by a hand-painted gouache and oil illustration with clearly visible, expressive brush strokes — no bare black showing through the painting. The illustration depicts the Hofmann built-in white refrigerator-freezer (tall two-door built-in unit with glass shelves, crisper drawer, and separate freezer compartment below) with its door swung open, spilling a pool of warm amber interior light outward into a dark New Year Eve kitchen scene: festive ceramic dishes, a cluster of bright tangerines, and sprigs of greenery arranged on the shelves inside the fridge, the surrounding kitchen rendered in deep shadow with only the fridge light illuminating the scene. The painting style is rich, painterly, impasto-adjacent — thick gouache passages, visible dry-brush strokes, oil-glaze depth. In the lower-right corner of the lid, a small gold foil wordmark reading HOFMANN in extra-wide heavy sans-serif capitals, hot-stamped, catching specular glint. No other text anywhere on the box.
+
+[COMPOSITION]
+35° elevated three-quarter front angle, slight camera-right tilt to reveal lid face fully. Box centered with slight lower-third bias. The painted lid face occupies the dominant visual plane. Dark surface extends naturally around the box, no hard crop. Rule-of-thirds placement: box anchored center-left, shadow trails camera-right.
+
+[LIGHTING]
+Primary: 45° camera-left large softbox diffusion key light grazing across the lid surface to accentuate brush-stroke texture and impasto relief. 3200K tungsten-warm color temperature to harmonize with the warm amber palette of the painted scene. Secondary: gridded spot from 45° camera-right at reduced power, 2800K, providing a narrow rim that separates the matte black box sides from the dark background. Tertiary: under-camera fill bounced from a small silver card, 3400K, lifting shadow detail on the box base. Shadow behavior: soft falloff with gradient transition on the surface beneath the box, contact shadow only at base perimeter, deep shadow side on camera-right box face.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/5.6, moderate depth of field keeping the full lid face tack-sharp front to back, slight focus fall-off at rear box corners. Sharp focus locked on the painted illustration surface and gold foil wordmark.
+
+[MATERIALS & TEXTURE]
+Lid surface: matte gouache and oil paint texture with visible impasto ridges, dry-brush striations, and layered color passages — warm ochres, deep burgundies, near-black shadow tones, and a concentrated bloom of warm amber light at the fridge-door opening within the painting. Box sides and base: uniform matte black paperboard with fine grain, absorbing light cleanly. Gold foil wordmark: hot-stamp metallic, sharp-edged, reflecting the key light as a crisp specular highlight. Surface beneath box: polished dark walnut wood grain with faint reflection of the box underside, adding depth without distraction.
+
+[COLOR PALETTE]
+Dominant tones: near-black charcoal (#1a1a1a), deep warm burgundy-umber (#3d1c10), molten amber-gold (#c8760a). The gold foil wordmark introduces a fourth accent of bright metallic champagne. The painted illustration concentrates warm amber at center (fridge interior light) bleeding into deep shadow at edges, mirroring the overall dark-warm mood of the studio setup. High contrast between the luminous painted scene and the matte black box body.
+
+
+[BRAND INTEGRATION]
+HOFMANN brand identity: restrained luxury, matte-black primary packaging, gold foil accent typography in extra-wide heavy sans-serif capitals, dark warm color world. The painted illustration acts as a seasonal brand story — the fridge as a vessel of festive abundance.
+
+[TYPOGRAPHY]
+Gold foil wordmark "HOFMANN" in extra-wide heavy sans-serif capitals, hot-stamp finish, positioned in the lower-right corner of the lid illustration, small and precise, integrated into the painted scene as if stamped over the artwork. No other text in image.
+
+[QUALITY MARKERS]
+Tack-sharp across lid face, hyper-detailed brush-stroke texture visible, photorealistic box construction, commercial-grade luxury packaging photography, micro-detail on gold foil letterforms.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no clipart elements, no obviously composited backgrounds,
+no illustration that looks digital or vector — must read as hand-painted gouache and oil with physical paint texture.

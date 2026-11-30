@@ -1,0 +1,45 @@
+[SUBJECT]
+Hero unboxing shot of a square white matte gift box, open, lid detached and leaning upright against the back-left edge of the box at a slight rearward angle — the lid's top face carries a full-bleed glossy printed image of a warm brick-built family scene (LEGO minifigures gathered around a glowing brick-built oven, amber interior light, Christmas tree with star, dark moody brick-stud background) with the wide sans-serif white wordmark "HOFMANN" set in large tracking-wide capitals spanning the lower portion of the glossy lid print. Inside the open box sits a precisely moulded white thermoformed insert with a centred rectangular cut-out cradling a small black LEGO-brick-built oven model — matte black ABS stud surfaces, grey cylindrical dial elements across the top front panel, a transparent amber-tinted oven-door window glowing with warm internal amber light from an embedded LED element. No hands, no people, no additional text anywhere in the scene.
+
+[COMPOSITION]
+45° camera-right elevated three-quarter view, approximately 30° above horizon, product centred in frame with lid leaning behind-left creating a natural V-shape composition. Box and insert occupy the lower two-thirds; the glossy lid face reads clearly and fully. Generous surrounding field of white seamless paper allows the white box to breathe without cropping any edge. Rule-of-thirds placement: brick oven model anchored at lower-centre intersection, lid graphic panel filling upper-left quadrant.
+
+[LIGHTING]
+Primary: large softbox diffusion source at 45° camera-left, high and broad, wrapping soft even illumination across the white box faces and white insert. Secondary: bounced fill panel at 45° camera-right, 1.5-stop underexposed relative to key, eliminating harsh shadows while preserving gentle three-dimensional form. Tertiary: under-camera fill reflector adding subtle lift to the interior of the open box and the oven's glowing window. Colour temperature 5500K daylight neutral throughout. Shadow behaviour: contact shadow only at base of box on seamless paper, soft falloff with gradient transition — no hard-edged shadows anywhere on white surfaces. The amber oven-window glow reads as a self-motivated practical light at approximately 2200K, creating a micro warm accent inside the cool neutral scene.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/8, deep focus across entire product assembly — lid graphic, box walls, moulded insert, and brick oven all tack-sharp simultaneously. Minimal focus breathing; no selective background blur. Sharp focus priority on the HOFMANN wordmark on the lid and the amber oven window.
+
+[MATERIALS & TEXTURE]
+White box exterior: smooth matte coated paperboard, micro-subtle surface tooth visible at edges. Lid top: high-gloss UV-coated print surface with faint specular highlight from softbox confirming the glossy finish without obscuring the image. White moulded insert: thermoformed matte white plastic with precise geometric cut-out walls, clean radii. Brick oven: matte black ABS plastic with visible LEGO cylindrical stud micro-texture on top surface, grey smooth cylindrical dials, transparent amber polycarbonate door panel with internal amber glow.
+
+[COLOR PALETTE]
+Dominant tones: pure optical white (box, insert, seamless background), deep matte black (brick oven body), warm amber-orange (oven window glow, 2200K). Accent: the glossy lid print introduces dark warm browns, amber, and small points of green and gold from the Christmas scene — contained within the lid rectangle as a controlled colour island against the otherwise monochromatic white composition. High contrast between the dark glossy lid graphic and the surrounding white matte box.
+
+
+[BRAND INTEGRATION]
+HOFMANN wordmark rendered in wide-tracked white sans-serif capitals occupying the lower band of the glossy lid print, legible against the dark brick-scene image. Brand mood: premium gifting, warmth, family, precision craft. White-dominant palette references Apple/Muji unboxing language while the amber oven glow introduces emotional warmth.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade. Micro stud texture on LEGO bricks resolved. Gloss sheen on lid print surface resolved. Clean seamless paper gradient from pure white under box to very light warm grey at extreme edges.
+
+[TYPOGRAPHY]
+"HOFMANN" — wide-tracked white sans-serif capitals, full width of lower quarter of glossy lid print face, integrated into the printed scene on the lid surface, not floating in the scene space.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no hands, no people, no human figures anywhere in frame, no body parts,
+no additional text beyond HOFMANN wordmark on lid print.

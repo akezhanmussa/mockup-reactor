@@ -1,0 +1,45 @@
+[SUBJECT]
+Hero shot of a square 20×20 cm matte black gift box with a flat lift-off lid, closed, resting on a dark surface. The entire top face of the lid is covered edge-to-edge by a painterly illustration executed in gouache and oil, with clearly visible impasto brush strokes, layered pigment texture, and gestural mark-making — the illustration depicts a cosy New Year kitchen interior at night: the recognisable Hofmann gas-and-ceramic hob with its black cast-iron grates and control knobs rendered faithfully, the tall matte-black cylindrical Hofmann island hood rising above it, a wide-bellied kazan pot sitting on a gas burner with a vivid cobalt-blue gas flame glowing beneath it, wisps of steam rising, warm amber kitchen light catching copper and ceramic surfaces, dark ochre and deep burgundy shadows filling the background, a sense of intimate festive warmth. In the lower-right corner of the lid, a small gold foil wordmark reading "HOFMANN" in extra-wide heavy sans-serif capitals, hot-stamped, catching the studio light with a metallic glint. No other text anywhere on the box.
+
+[COMPOSITION]
+Three-quarter elevated angle, approximately 35° above horizontal, box centred slightly left of frame, lid illustration facing camera fully. The dark surface beneath the box occupies the lower third; the box fills roughly 65% of frame height. Shallow foreground shadow anchors the product. Rule-of-thirds: gold wordmark sits at lower-right intersection point of the lid face.
+
+[LIGHTING]
+Primary: 45° camera-right large softbox diffusion, 3200K tungsten-balanced, casting a gentle warm rake across the matte lid surface that reveals brush-stroke texture and impasto relief without bleaching the illustration. Secondary: gridded spot from 45° camera-left at 2800K providing a low-intensity warm fill that preserves shadow depth on the left face of the box. Accent: three-quarter back rim from camera-right rear, 5000K daylight neutral, thin and tight, separating the matte black box edges from the dark background. Shadow behaviour: soft falloff with gradient transition beneath the box; contact shadow only at base; deep shadow side on left face with selective fill preserving near-black tone.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/8, deep focus across the full lid surface ensuring every brush stroke and the gold foil wordmark are tack-sharp, gentle focus roll-off toward the far background only.
+
+[MATERIALS & TEXTURE]
+Lid surface: matte black paperboard with slight tooth catching raking light; oil-and-gouache illustration with raised impasto texture, visible bristle drag marks, layered translucent glazes over opaque passages. Gold foil wordmark: mirror-finish hot-stamp gold, sharp-edged letterforms, catching the 3200K key as a warm specular glint. Box body: matte black with clean straight edges, no gloss. Dark surface beneath: polished dark slate or brushed black metal, faint low-contrast reflection of the box base.
+
+[COLOR PALETTE]
+Dominant tones: near-black charcoal (#1a1a1a), deep burnt sienna and dark ochre within the illustration, cobalt-blue gas flame accent. Contrast directive: the cobalt flame and warm amber kitchen light within the painting read as the only saturated colour islands against an otherwise dark warm palette; gold foil wordmark provides the sole metallic highlight on the lid.
+
+
+[BRAND INTEGRATION]
+Hofmann brand palette: matte black, warm gold. Mood: premium, cosy, festive, artisan-crafted. The illustration painting style should feel like a limited-edition collector gift box from a high-end European kitchen brand.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic box and surface, painterly impasto texture on lid illustration rendered with full material fidelity, commercial-grade studio lighting.
+
+[TYPOGRAPHY]
+Gold foil wordmark "HOFMANN" — extra-wide heavy sans-serif capitals, hot-stamp gold foil finish, small and precise, positioned in the lower-right corner of the lid illustration, integrated into the painted scene as a printed-on-lid element, letterforms clean and fully legible, no distortion, no fictional substitution.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no digital illustration look — the lid painting must read as physical oil and gouache with tangible impasto texture not as a screen-printed graphic,
+no bright white backgrounds bleeding in, no light-coloured surfaces contradicting the dark warm palette.
