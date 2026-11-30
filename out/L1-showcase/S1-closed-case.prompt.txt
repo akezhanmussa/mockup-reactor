@@ -1,30 +1,30 @@
 [SUBJECT]
-Hero product shot of a closed transparent acrylic display case sitting on a solid graphite-coloured rectangular base. The clear acrylic lid bears white silk-screened lettering reading exactly "HOFMANN · Happy New Year 2027" along its front face. Inside the case: a fully brick-built classic-LEGO-style studio apartment diorama in P-shaped kitchen layout. Every single brick and cylindrical stud is individually visible and physically accurate. The diorama contains brick-built replicas of Hofmann appliances: (1) a dark grey glass built-in oven with fine horizontal ribbing across its door panel, a top touch-control strip, and a long horizontal chrome bar handle; (2) a black gas hob with cast-iron grate burners set into a black glass surface on the peninsula; (3) a black cylinder range hood — matte black tubular form — suspended above the peninsula cooktop; (4) a tall black twin-drum washer-dryer tower with two large stacked circular front-loading doors, the upper drum featuring a curved digital display arc. Also inside: a small brick-built New Year tree with tiny warm-coloured stud lights. Three classic minifigures — a mother, a father, and a child — stand together on a brick-built designer desk surface. No snow anywhere in the scene. The diorama walls, floor, and furniture are built from multicolour classic bricks in red, yellow, blue, green, and orange.
+Hero shot of a closed clear acrylic display case with a solid graphite-grey rectangular base, the flat transparent lid printed in crisp white sans-serif lettering reading exactly "HOFMANN · Happy New Year 2027". Inside the case sits a complete P-shaped studio apartment LEGO brick diorama: white brick walls with every stud and brick seam individually visible; reddish-brown brick floor tiles; a P-shaped kitchen run of dark grey brick cabinets topped with white brick countertops; a black brick gas hob with raised burner grates; a dark grey ribbed-panel brick oven built into the cabinetry replicating the Hofmann ribbed-glass oven door with a thin silver-grey horizontal handle brick; a tall black brick cylinder range hood rising from the island; a tall black brick twin-drum washer-dryer column with two circular porthole details standing against the back wall; a dark navy-blue brick sofa in the living zone; two solid red brick bar stools at the kitchen island; a small solid green brick Christmas tree (no snow, no ornaments, no star); three LEGO minifigures — a mother figure in an apron, a father figure in a casual shirt, and a child figure in a red sweater — positioned naturally across the diorama floor. The entire set rests on a warm raw walnut wood grain designer desk surface.
+
+[TYPOGRAPHY]
+The acrylic lid bears the exact white-printed text "HOFMANN · Happy New Year 2027" in a clean modern sans-serif, integrated as a physical print on the top face of the clear acrylic lid, readable from the front-three-quarter viewing angle, no additional text anywhere in the scene.
 
 [COMPOSITION]
-35° elevated three-quarter front angle, slight isometric-leaning view looking down into the open diorama through the transparent lid. The acrylic case is centred in frame with the graphite base occupying the lower third. The white "HOFMANN · Happy New Year 2027" text on the lid reads clearly in the foreground. The three minifigures are positioned in the right-centre of the diorama at the desk. Rule-of-thirds placement: the brick New Year tree anchors the left third, the appliance wall anchors the right third. The acrylic case edges catch subtle specular reflections.
+45° camera-right elevated three-quarter front angle at approximately 30° above horizontal, framing the full display case from front-left corner to back-right corner so the diorama interior is fully legible. The case is centred slightly left of frame with the walnut desk surface visible in the lower foreground. Rule-of-thirds placement with the typography on the lid falling on the upper horizontal third line. The background resolves into a shallow warm atmospheric blur — softly lit interior wall at 3200K tungsten — providing tonal depth without competing with the subject.
 
 [LIGHTING]
-45° camera-right large softbox diffusion as primary key light casting gentle illumination through the transparent acrylic lid onto the diorama interior. Motivated practical light at 3200K tungsten simulating warm evening interior light emanating from within the diorama — tiny warm stud-lights on the brick tree glow at approximately 2800K candlelight. Secondary bounced fill from camera-left at 5000K daylight neutral to preserve colour accuracy of the multicolour bricks. Contact shadow only at base where graphite plinth meets the surface. Soft falloff with gradient transition on the acrylic case sides. Overall scene colour temperature balanced to 3500K mixed warm.
+Primary key: large softbox diffusion at 45° camera-left, positioned high, casting gentle wraparound illumination across the clear acrylic lid and graphite base at 3200K tungsten. Secondary motivated practical light: warm amber under-cabinet glow emanating from inside the diorama itself at 2800K candlelight, simulating tiny built-in LED strips illuminating the white brick walls and white countertops from within. Three-quarter back rim at 45° camera-right, gridded spot, 5000K daylight neutral, creating a crisp specular edge on the acrylic panels and separating the case from the background. Shadow behaviour: soft falloff with gradient transition under the graphite base, contact shadow only at base touching the walnut desk.
 
 [LENS & CAMERA]
-Shot on 85mm portrait, aperture f/5.6, moderate depth of field keeping the full acrylic case tack-sharp front to back, sharp focus on the diorama interior and the white lid typography, very slight background fall-off behind the graphite base.
+Shot on 85mm portrait, aperture f/4, shallow depth of field rendering the background walnut desk surface and wall in gentle bokeh while keeping the full diorama interior and lid typography in tack-sharp focus. Sharp focus priority on the white printed lid text and the minifigures inside.
 
 [MATERIALS & TEXTURE]
-Transparent optical-grade acrylic lid with crisp edge chamfers and subtle specular highlight along the top rim. Graphite matte-anodised base with brushed metal micro-texture. Inside: classic ABS plastic brick surfaces with precise cylindrical stud geometry, each stud casting a micro shadow. Brick-built oven shows fine horizontal ribbing rendered in dark grey 1×2 tile bricks; chrome bar handle rendered as a silver-grey LEGO Technic bar element. Black cylinder range hood rendered as stacked black round bricks forming a smooth cylinder. Twin-drum washer-dryer tower built from black flat tiles and two large round black plate elements as drum doors. Minifigure plastic with painted face details.
+Clear acrylic panels: optically transparent with faint edge-glow from rim light, minimal surface scratches, crisp printed white typography on top face. Graphite base: matte dark charcoal ABS plastic with subtle surface grain. Diorama interior bricks: every stud circular nub and lateral brick seam rendered in sharp micro-detail — white ABS bricks for walls, reddish-brown bricks for floor, dark grey bricks for cabinets, white flat tiles for countertops, black bricks for hob and hood cylinder and washer-dryer column, navy-blue bricks for sofa, red bricks for bar stools, green bricks for tree. Walnut desk: raw oak / walnut wood grain with visible grain lines and warm honey tone.
 
 [COLOR PALETTE]
-Dominant tones: multicolour brick primaries (LEGO red #C4281B, LEGO yellow #F2CD37, LEGO blue #006CB7, LEGO green #237841, LEGO orange #FE8A18) inside the diorama contrasting against the cool graphite base (#3A3A3A) and the crystal-clear acrylic. Warm amber glow from the tree lights at 2800K punctuates the interior. White lid typography pops against the transparent acrylic.
+Dominant tones: warm amber 2800K glow from diorama interior, cool graphite charcoal of the base, clear optical acrylic. Accent tones: reddish-brown brick floor, navy blue sofa, solid red bar stools, solid green tree. Background: desaturated warm umber-grey at 3200K. High contrast between the bright white brick walls lit from within and the dark grey cabinetry.
 
 
 [BRAND INTEGRATION]
-Hofmann brand palette: graphite, matte black, chrome. The white "HOFMANN · Happy New Year 2027" text on the acrylic lid is the primary brand touchpoint. Appliance replicas inside the diorama faithfully reference Hofmann product design language — horizontal ribbing on oven, cylindrical hood, twin-drum tower silhouette.
-
-[TYPOGRAPHY]
-The acrylic lid displays the exact text "HOFMANN · Happy New Year 2027" silk-screened in clean white sans-serif capitals, integrated into the transparent lid surface as a physical print, legible and undistorted, reading left to right across the front face of the lid.
+Hofmann brand palette: dark graphite, clean white typography, premium appliance aesthetic. The diorama appliances — ribbed dark grey oven, black gas hob, black cylinder hood, black twin-drum washer-dryer — are each rendered as faithful brick-scale replicas of the Hofmann product line, maintaining brand recognition through silhouette and colour accuracy within LEGO brick constraints.
 
 [QUALITY MARKERS]
-Tack-sharp, hyper-detailed, photorealistic, commercial-grade. Every stud on every brick individually resolved. Acrylic optical clarity with realistic refraction. Minifigure paint details crisp. Zero motion blur.
+Tack-sharp, hyper-detailed brick stud micro-texture, photorealistic acrylic material rendering, commercial-grade collectible gift photography, magazine editorial quality.
 
 [AVOID]
 no AI artifacts, no warped or smeared text, no fake words baked into the image,
@@ -38,10 +38,8 @@ no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
 no flat solid color bands, no empty rectangular areas, no dull gradient zones,
 no warped product label text, no garbled letters, no fake brand names,
 no melted typography, no doubled labels, no fictional logos,
-no snow anywhere in the scene, no Christmas decorations replacing New Year aesthetic,
+no rainbow-coloured bricks, no mixed brick colours on any single element, no multi-colour patchwork on walls or floor or furniture,
+no snow, no snowflakes, no winter precipitation, no frost,
+no open lid — the acrylic lid must be fully closed and resting on the base,
 no stale stock photography aesthetic, no synthetic stock-photo look,
-no over-staged feeling, no unrealistically clean environments,
-no clipart elements, no obviously composited backgrounds,
-no bricks rendered as smooth undifferentiated plastic slabs — every stud must be individually modelled,
-no minifigures with non-standard anatomy, no melted minifigure faces,
-no acrylic case rendered as solid opaque material — must remain optically transparent.
+no over-staged feeling, no obviously composited backgrounds.

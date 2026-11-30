@@ -1,63 +1,46 @@
 [SCENE]
-Extreme macro close-up diorama shot rendered as a cinematic brick-movie scene — a complete miniature classic studio apartment interior built entirely from interlocking plastic construction bricks. Every single brick, stud, and anti-stud is individually visible with photorealistic surface fidelity. The apartment follows a P-shaped floor plan with an open-plan kitchen-living layout. Walls are built from multicoloured classic bricks in red, yellow, blue, green, orange, and white in running-bond pattern. The floor is a warm terracotta-orange baseplate covered in a regular grid of round studs. Time of day: New Year's Eve evening interior, no windows showing exterior, no snow anywhere.
+Extreme macro close-up shot inside a LEGO-style brick diorama: a classic studio apartment rendered entirely in interlocking plastic bricks and studs, every individual stud and brick seam sharp and legible. P-shaped open-plan kitchen occupying the left two-thirds of the baseplate, living area to the right. New Year's Eve interior, no snow, no outdoor elements. The entire scene is built from solid single-colour bricks — no gradients, no mixed-colour bricks, no rainbow palette: walls in solid white bricks, floor plates in solid reddish-brown bricks, kitchen cabinets in solid dark grey bricks, countertops in solid white bricks, sofa in solid dark navy-blue bricks, bar stools in solid red bricks, decorative tree built from solid green bricks.
 
 [PRODUCT PLACEMENT]
-All kitchen appliances are brick-built miniature replicas faithful to the Hofmann product line, constructed entirely from interlocking plastic bricks and plates with stud-top surfaces:
-
-— Brick-built built-in oven integrated into the kitchen wall cabinetry: dark charcoal-grey brick body with fine horizontal ribbing suggested by layered plate offsets, a top touch-panel zone rendered in flat grey tiles, and a long horizontal chrome-coloured bar element as the door handle. The oven door is open mid-action, glowing amber-warm light from inside.
-
-— Brick-built black gas hob set into the P-shaped peninsula countertop: matte black tile surface with four circular burner elements suggested by round brick studs and cross-grill elements in dark grey.
-
-— Brick-built black cylindrical range hood suspended above the peninsula: tall matte-black cylinder form built from curved brick slopes, hanging centrally over the hob.
-
-— Brick-built tall black twin-drum washer-dryer tower positioned against the side wall: black brick column with two large circular porthole doors stacked vertically, each porthole rendered as a round brick element with a dark transparent centre stud.
-
-All appliances read unmistakably as brick constructions — no smooth injection-moulded surfaces, every face shows stud topology.
+All appliances are brick-built replicas faithful to their real silhouettes: a dark grey ribbed-glass-door oven (replicating the Hofmann built-in oven — dark grey ribbed front panel, horizontal silver bar handle, stud-built control strip across the top) sits flush in the dark grey cabinet run; a flat black hob (replicating the Hofmann black gas-and-ceramic hob — black flat surface with stud-represented burner circles and knobs) sits in the white peninsula countertop; a tall black cylinder hood (replicating the Hofmann black cylindrical island extractor — tall rounded black brick column) hangs above the peninsula; a tall black twin-drum washer-dryer column (replicating the Hofmann black twin-drum unit — tall black brick tower with two large circular porthole details stacked vertically) stands at the far right of the kitchen wall. All four appliances are the focal anchor of the kitchen zone, clearly readable as brick-built versions of their real-world counterparts.
 
 [HUMAN ELEMENT]
-Three classic yellow-faced minifigures with printed torsos and poseable arms:
-
-— Mother minifigure: standing directly in front of the open brick oven, both arms extended forward gripping a flat brick-built baking tray, pulling it out of the oven. On the tray: a brick-built representation of beshbarmak — wide flat brick-plate noodles in cream/tan, topped with layered brick slices of meat in brown and scattered transparent-white ring elements as onion rings. Visible curling white steam wisps rise from the tray rendered as translucent white brick-smoke elements.
-
-— Father minifigure: standing beside a small brick-built New Year tree in the corner of the living area, one arm raised, hanging a colourful garland strand (rendered as a string of 1×1 round coloured studs in red, gold, green) on the tree branches. The tree is built from green stacked wedge bricks with tiny 1×1 round stud lights in yellow and gold dotting its surface.
-
-— Kid minifigure: seated on a brick-built stool at the peninsula counter, both arms resting on the countertop surface, two brick-built plates positioned in front, posture suggesting eager anticipation.
+Three classic LEGO-style minifigures with printed torsos, cylindrical heads, yellow faces, and claw hands. Mother minifigure: positioned at the open oven door, both claw hands gripping a large round white brick-built platter, leaning slightly forward in a pulling-out pose; on the platter sit brick-represented big flat square sheets of boiled dough layered with brick-represented slices of boiled meat on top and brick-represented onion rings, with small transparent light-blue stud clusters indicating rising steam — this is beshbarmak. Father minifigure: standing beside the solid green brick tree in the living area, one arm raised, claw hand holding a string of tiny coloured stud garland, in the act of draping it over the tree's upper branches. Kid minifigure: seated on a red brick bar stool at the peninsula counter, facing inward, with small brick-built plates arranged in front on the white countertop.
 
 [ENVIRONMENT DETAILS]
-P-shaped peninsula with brick-built countertop in light grey tiles. Brick-built upper cabinets in white and cream bricks above the oven. Brick-built small dining table with two brick chairs in the background. Brick-built sofa partially visible at frame edge. The New Year tree stands approximately 8 brick-heights tall, decorated with 1×1 round stud ornaments in red, gold, and green, topped with a yellow star tile. No snow, no exterior elements, no text anywhere in the scene. Warm practical glow emanates from the open oven interior and from the tiny stud lights on the New Year tree.
+White brick walls with every horizontal stud course visible. Reddish-brown floor plates covering the entire baseplate, each plate seam distinct. Dark grey brick kitchen cabinets with stud-panel doors lining the back wall and peninsula sides. White brick countertops. Dark navy-blue brick sofa with stud-textured cushion surface against the right wall. Two red brick bar stools at the peninsula. Solid green brick conical New Year tree with stud-built branches, no decorations yet except the father's garland in progress. Small brick-built accessories on countertop: stud-plate dishes, a tiny brick pot. No snow anywhere. No text anywhere in scene.
 
 [LIGHTING]
-45° camera-left motivated practical light at 3200K tungsten warmth simulating the glow of the open oven and the tree stud lights. Secondary ambient fill from a large softbox diffusion source at 4000K mixed warm, bounced off the multicoloured brick walls to create gentle wraparound colour-cast reflections — reds, yellows, blues from wall bricks reflecting softly onto minifigure faces and countertop. Deep shadow side with selective fill on the far right wall. Contact shadow only at base of all brick constructions and minifigure feet. The overall scene reads as cosy, amber-golden, festive evening interior at 3200–3500K dominant colour temperature.
+Motivated practical light: warm under-cabinet brick-built light strips along the kitchen cabinet base cast 3200K tungsten-warm amber glow across the white countertop and the beshbarmak platter, creating contact shadow only at base of all brick elements. Secondary ambient fill from a 45° camera-left large softbox diffusion source at 4000K mixed warm, raking gently across the white brick wall to reveal every stud in relief. Shadow behaviour: soft falloff with gradient transition across the living area, deep shadow side on the right-rear corner, selective fill keeping minifigure faces readable. Overall scene temperature: 3400K tungsten warmth dominant, cosy and intimate.
 
 [LENS & CAMERA]
-Shot on 100mm macro, aperture f/5.6, shallow depth of field with focus plane centred on the mother minifigure and the steaming beshbarmak tray, the oven bricks and tray surface in sharp hyper-detail, the father minifigure and tree rendered in soft mid-ground bokeh, the kid minifigure at peninsula in acceptable mid-sharpness. Camera angle: 35° elevated three-quarter isometric view tilted slightly downward to reveal the full P-shaped kitchen layout and all three minifigures simultaneously. Slight tilt-shift miniaturisation effect reinforcing the diorama scale illusion.
+Shot on 100mm macro, aperture f/5.6, shallow depth of field with focus plane locked on the mother minifigure and the beshbarmak platter in the foreground; the father and kid minifigures fall into gentle mid-ground focus; the washer-dryer and sofa recede into soft bokeh. Camera angle: 35° elevated three-quarter front view, slightly to camera-right of the kitchen corner, replicating the diorama reveal angle of the reference image but tighter and closer — filling the frame with the interior rather than showing the diorama box exterior.
 
 [ATMOSPHERE]
-Intimate, warm, joyful, festive without snow. Air quality: hazy with gentle steam rising from the beshbarmak tray. The scene radiates domestic New Year's Eve celebration energy — a family moment frozen in brick. Cosy and golden.
+Cosy, intimate, celebratory domestic warmth. Air feels still and warm. The scene reads as a frozen New Year's Eve family moment: meal being served, tree being decorated, child waiting eagerly. No tension, no drama — pure hearth-and-home narrative told entirely in plastic brick language.
 
 [COLOR PALETTE]
-Dominant: warm amber-gold 3200K glow, multicolour brick primaries (red, yellow, blue, green, orange). Accent: matte charcoal-black of the Hofmann appliance bricks, chrome-silver of the oven handle element, cream-tan of the beshbarmak noodle plates. Contrast: high saturation on brick walls, warm low-key on the minifigure action zone.
+Dominant: warm amber-cream (3400K practical light bounce off white bricks). Accent: reddish-brown floor, dark navy sofa, solid green tree. Contrast: low-to-medium, soft and enveloping, no harsh highlights. Each element reads as its single designated solid brick colour — white, reddish-brown, dark grey, white countertop, dark blue, red, green, black — with no colour mixing within any single element.
 
 
 [QUALITY MARKERS]
-Hyper-realistic brick and stud surface micro-texture on every element. Photorealistic ABS plastic material quality on bricks — subtle sheen without waxy look. Minifigure printed torso detail crisp and legible. Steam wisps from tray rendered as translucent volumetric brick-form smoke elements. Every stud on every surface individually resolved. Cinematic depth from macro focal plane falloff. No smooth non-brick surfaces anywhere in the scene.
+Hyper-realistic plastic brick surface texture — ABS plastic sheen on every stud dome, sharp mould-line detail on every brick edge, micro-scratches on well-handled bricks. Minifigure faces printed with clean offset-print precision. Steam from beshbarmak rendered as translucent light-blue transparent stud clusters. Garland rendered as a string of 1×1 round coloured studs. Cinematic depth despite macro scale. No blur on the oven, hob, hood, or washer-dryer — all four appliances must be fully legible as brick-built Hofmann product replicas.
 
 [AVOID]
 no AI artifacts, no warped or smeared text, no fake words baked into the image,
-no plastic waxy look on non-brick surfaces, no cartoonish rendering,
+no plastic look on minifigure skin — embrace the intentional ABS plastic of LEGO aesthetic,
+no cartoonish rendering beyond the deliberate LEGO minifigure style,
 no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
 no oversaturated HDR, no HDR halos, no oversharpened look,
 no flat fluorescent lighting, no harsh on-camera flash,
 no generic stock photography poses, no cliché compositions,
 no random unrelated brand logos, no watermarks, no signatures,
-no AI sheen on minifigure faces, no doll-like rendering, no airbrush look,
-no flat solid color bands, no empty rectangular areas, no dull gradient zones,
-no AI uncanny faces, no warped facial geometry, no asymmetric eyes,
-no extra teeth, no melted facial features, no warped fingers or hands,
+no rainbow multi-colour bricks — every element must be ONE solid colour only,
+no mixed-colour bricks within a single object,
+no snow, no snowflakes, no winter outdoor elements,
+no text, no numbers, no letters anywhere in the scene,
 no stale stock photography aesthetic, no synthetic stock-photo look,
-no over-staged feeling, no unrealistically clean environments,
-no snow anywhere in the scene, no exterior windows showing snow,
-no smooth injection-moulded appliance surfaces — all appliances must read as brick constructions,
-no missing studs on brick surfaces, no blurred-out stud topology,
-no non-brick materials on walls floors or furniture,
-no text or typography of any kind visible anywhere in the image.
+no over-staged feeling,
+no clipart elements, no obviously composited backgrounds,
+no visible diorama box exterior walls or acrylic lid — frame only the interior,
+no warped minifigure proportions, no melted stud geometry, no fused brick seams.
