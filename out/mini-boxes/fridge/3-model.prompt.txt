@@ -1,27 +1,4 @@
-[SUBJECT]
-Hero shot of a minifigure-scale LEGO-compatible brick model approximately 5 cm tall, hand-built replica of the Hofmann built-in combination fridge-freezer: tall rectangular body constructed entirely from standard white 1×2, 1×4, and 2×4 classic ABS bricks with every stud and anti-stud visibly rendered, upper two-thirds representing the refrigerator door section built from white bricks with two horizontal light grey smooth tiles inset as recessed bar handles, lower one-third representing the freezer compartment door built from white bricks with a single light grey tile handle, dark charcoal grey 2×4 base plate beneath the model, entire assembly standing upright on a small black LEGO base plate, no printed elements, no stickers, no decals, no custom moulded pieces, pure classic brick construction only.
-
-[COMPOSITION]
-35mm natural perspective, slight 15° above-eye-level angle looking slightly down onto the model, model placed left-of-center at one-third mark, a small cream-white matte card approximately 4×5 cm propped gently against dark slate to the right of the model bearing a small printed photograph of the real Hofmann built-in fridge (no readable text visible, image only), dark slate surface extends into moody shadow background, shallow atmospheric depth.
-
-[LIGHTING]
-45° camera-left soft side raking key light, large softbox diffusion, casting gentle directional warmth across the white brick faces and revealing every stud texture in sharp micro-relief. 3200K tungsten-adjacent warm tone. Secondary bounced fill from camera-right at reduced intensity, ratio 4:1 key-to-fill. Contact shadow only at base of model where it meets slate, deep shadow side on right with selective fill keeping cream card legible. Dappled broken shadow from gobo on background slate.
-
-[LENS & CAMERA]
-Shot on 100mm macro, aperture f/5.6, shallow depth of field with sharp focus locked on the brick model face and stud details, cream card in soft mid-ground focus, background slate falling into smooth bokeh.
-
-[MATERIALS & TEXTURE]
-Honed dark charcoal slate surface with fine grain visible, matte white ABS plastic brick surfaces catching warm sidelight, light grey smooth tile handles with subtle specular highlight, black base plate with stud grid casting micro-shadows, cream card with slight paper tooth texture.
-
-[COLOR PALETTE]
-Dominant tones: warm white (brick body), deep charcoal near-black (slate and base), cream ivory (card). Accent: light cool grey (tile handles). Low saturation palette with contrast driven by light-to-shadow ratio.
-
-
-[BRAND INTEGRATION]
-No brand colors imposed; neutral dark moody palette allows white brick model to read as premium collectible object against atmospheric background.
-
-[QUALITY MARKERS]
-Tack-sharp on brick stud micro-detail, hyper-detailed ABS plastic surface rendering, photorealistic material differentiation between matte brick, smooth tile, slate stone, and paper card, commercial-grade studio still-life.
-
-[AVOID]
-no AI artifacts, no warped or smeared text, no fake words baked into the image, no plastic look, no waxy surface, no cartoonish rendering, no extra fingers, no extra limbs, no melted geometry, no doubled subjects, no oversaturated HDR, no HDR halos, no oversharpened look, no flat fluorescent lighting, no harsh on-camera flash, no generic stock photography poses, no cliché compositions, no random unrelated brand logos, no watermarks, no signatures, no AI sheen, no doll-like rendering, no airbrush look, no flat solid color bands, no empty rectangular areas, no dull gradient zones, no custom LEGO pieces, no printed tiles, no stickers on bricks, no non-standard moulded elements, no Technic parts, no Duplo scale, no smooth surfaces where studs should be visible, no text readable on the cream card beyond the printed photo image, no legible typography anywhere in scene except implied photo on card.
+Studio product photo of a small minifigure-scale brick-built model of the refrigerator in the reference image (Hofmann RF336CDBS, freestanding bottom-freezer fridge), built only from standard LEGO Classic bricks, plates and tiles. Light bluish grey matte bricks for the body, imitating the brushed-silver finish; a thin black plate stripe between the tall upper fridge door and the shorter lower freezer door, exactly like the reference; a tiny dark 1x1 tile as the display panel near the top of the upper door. Proportions tall and slim like the reference, about 6 cm high. NO base, NO foundation, NO stand: the fridge stands directly on the seamless surface on its own feet.
+The upper fridge door is swung OPEN about 60 degrees toward camera-left on a visible brick hinge, clearly showing it is a working opening door: inside, white brick walls, two thin plate shelves with tiny brick food (a 1x1 round orange plate tangerine, a small dark red brick, a trans-clear round bottle), a warm interior glow. The lower freezer door is closed. The door's inner side shows door shelves built from plates.
+45-degree three-quarter view, slightly elevated, white seamless background, soft daylight key from the left, soft contact shadow. 85mm, f/8, everything tack-sharp, visible stud micro-texture and seams between bricks. Matte ABS plastic, one solid colour per element, calm muted palette, no rainbow colours.
+Avoid: hands, people, minifigures, text, logos, printed stickers, base plate, foundation, stand, pedestal, AI artifacts, melted geometry, waxy plastic, oversaturation.
