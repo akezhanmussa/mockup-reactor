@@ -1,0 +1,43 @@
+[SCENE]
+Cinematic brick-movie interior: a cosy miniature LEGO-brick-built kitchen on New Year's Eve, deep night, interior lit almost entirely by the amber glow of the oven window and the warm pinpoint lights of a small brick-built New Year tree in the background corner. Environment constructed entirely from interlocking plastic bricks — walls, countertop, cabinetry, floor tiles all rendered in dark grey, black, and reddish-brown LEGO bricks with visible stud texture throughout. Scale is minifigure-world: everything proportioned to classic LEGO minifigure height.
+
+[PRODUCT PLACEMENT]
+The hero object is a small black brick-built oven — centre-frame, slightly left of centre — its front door swung fully open, amber-orange light blazing from inside the chamber, glowing studs framing the opening. The oven is the brightest practical light source in the scene and the absolute focal anchor. A mother LEGO minifigure stands directly in front of it, yellow cylindrical hands gripping the sides of a large round flat brick-built platter just withdrawn from the oven: the platter holds big flat square noodle sheets (beshbarmak lagman), layered sliced meat pieces, and stacked onion rings, all rendered in warm tan, ivory, and reddish-brown brick elements, with wispy white steam-effect translucent brick pieces rising from the dish.
+
+[HUMAN ELEMENT]
+Three LEGO minifigures total. Mother minifigure: apron printed torso, facing the oven, arms extended holding the platter, head turned slightly toward the family. Father minifigure: standing 45° right of frame, arms slightly raised in a gesture of delight, classic minifigure smile. Child minifigure: smaller scale, standing beside the father, head tilted upward toward the platter, arms raised in excitement. All faces are standard LEGO printed minifigure faces — simple dot eyes, curved smile, no uncanny realism. Hands are classic LEGO C-grip cylindrical hands.
+
+[ENVIRONMENT DETAILS]
+Brick-built kitchen counter in dark grey with reddish-brown accent tiles. A small brick-built New Year tree in the far background corner: dark green stepped pyramid bricks with tiny warm amber stud-lights dotting its surface and a single yellow star-shaped brick at the apex. Brick-built wall with dark grey and black alternating courses. A brick-built shelf on the wall holds a tiny brick pot and a brick mug. The floor is a dark charcoal baseplate. All geometry is strictly rectilinear LEGO-brick logic — no smooth organic surfaces anywhere. Visible stud texture on every horizontal surface.
+
+[LIGHTING]
+Primary motivated practical light: the open oven chamber emits hard amber glow at 2400K, casting a sharp-edged warm orange light cone across the mother minifigure's front and the platter, with a hard rectangular shadow projected onto the kitchen floor behind her. Secondary: three-quarter back rim light at 45° camera-right, 3200K tungsten quality, gridded spot, tracing the edges of all three minifigures and the oven's brick sides with a thin reddish-amber rim — separating them from the dark background. Tertiary: the New Year tree's warm stud-lights emit 2800K point-source pinpricks in the deep background, soft falloff with gradient transition, not competing with the oven. Overall scene key-to-fill ratio very high — deep shadow side on left wall, selective fill only where oven glow reaches. Shadow behaviour: contact shadow only at base of minifigures on floor, sharp-edged shadow from oven door onto counter.
+
+[LENS & CAMERA]
+Shot on 50mm standard, aperture f/2.8, shallow depth of field — sharp focus locked on the open oven door and the platter emerging from it, the minifigures in mid-sharp zone, the New Year tree and back wall falling into warm bokeh. Camera angle: 35° low angle, slightly below minifigure eye level, tilted upward 8°, three-quarter front view favouring the oven face and the mother's action. Aspect ratio 4:5.
+
+[ATMOSPHERE]
+Intimate, celebratory, nostalgic, hearth-warm. The air carries a sense of steam and anticipation — New Year's Eve domestic ritual rendered in plastic brick. Dark and cosy, not bright or festive-garish. Cinematic stillness with implied movement from the mother's action.
+
+[COLOR PALETTE]
+Dominant: near-black and dark charcoal grey brick tones. Accent: reddish-brown warm brick. Hero glow: deep amber-orange 2400K from oven interior. Contrast: very high — dark shadows, bright oven glow, muted midtones everywhere else. No saturated primaries, no bright red or green holiday clichés.
+
+
+[QUALITY MARKERS]
+Hyper-realistic LEGO plastic surface texture — visible stud geometry, mould parting lines, ABS plastic sheen at correct intensity (not waxy, not matte). Minifigure proportions anatomically correct to classic LEGO standard. Steam wisps rendered as translucent white brick elements, not photorealistic vapour. Every object in frame obeys strict brick-built geometry logic. Cinematic depth from shallow DoF. Rich shadow detail in dark zones — not crushed to pure black.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look beyond correct ABS LEGO material, no waxy surface, no cartoonish rendering beyond LEGO's own visual language,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no smooth organic non-brick surfaces — every object must read as brick-built,
+no photorealistic human faces — all faces must be flat printed LEGO minifigure faces,
+no realistic food textures — all food elements must read as brick-built,
+no bright saturated Christmas red or green,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling,
+no text, no numbers, no lettering anywhere in the scene.

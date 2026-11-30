@@ -1,15 +1,16 @@
 # Mini boxes: one brick Hofmann appliance per box
 
 Plan: [`plans/2027-new-year/06-mini-boxes.md`](../../plans/2027-new-year/06-mini-boxes.md). Nano Banana Pro.
+Prompt template from the Commander: [`prompts/opening-hero.txt`](../../prompts/opening-hero.txt). Each appliance's version is in `*/2-opening-hero.prompt.txt`.
 
-## Oven: pilot (3 mockups) ✅ ([sheet](oven/contact-sheet.jpg))
-1. `0-scene.png`: a cinematic brick-movie scene. The family takes beshbarmak out of the glowing oven, with a New Year tree. Dark palette. This is the box image.
-2. `1-box.png`: a white minimal 20×20 box. The **whole lid** is a full-bleed glossy image, and the **real Hofmann logo** (letterforms from hofmann.kz `logo.svg`, applied with a Nano Banana Pro edit using the logo as reference) spans the width.
-3. `2-opening-axo.png`: an **axonometric** view of the opened box, with the brick oven in a white insert and the lid leaning behind. The logo is partly hidden by the box wall. **No hands.**
+![hero sheet](hero-sheet.jpg)
 
-Brick models for all 4 appliances (built only from LEGO Classic 10698 parts): `*/3-model.png`.
-Rejected iterations are kept in `old-*` folders.
+## Current set (oven, fridge, washer-dryer)
+| Appliance | Hero opening | Model on foundation | Notes |
+|---|---|---|---|
+| Oven / cooker | `oven/2-opening-hero.png` ✅ | `oven/3-model.png`: oven + 4 gas burners on top | Also `oven/0-scene.png` (lid scene) and `oven/1-box.png` (closed box) |
+| Fridge | `fridge/2-opening-hero.png` ✅ | `fridge/3-model.png`, white | The model in the box is simpler than the one on the lid print |
+| Washer-dryer | `washer/2-opening-hero.png` ✅ | `washer/3-model.png`, twin-drum tower | — |
 
-## Next
-Run the same 3 mockups for the hob + hood, the washer-dryer and the fridge (3 × 6 = 18 credits) after the oven pilot is approved.
-Known nit: the beshbarmak still reads as pastries. The wordmark is now the exact Hofmann logo.
+Rules: real HOFMANN logo letterforms (logo reference), white Apple-minimal box, full-bleed glossy lid print of a brick family scene, model on a brick foundation, **no hands**.
+Rejected iterations are kept in `*/old-*`. The hob + hood box is not done yet.

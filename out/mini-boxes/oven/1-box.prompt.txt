@@ -1,0 +1,46 @@
+[SUBJECT]
+Hero product shot of a closed square 20×20 cm white matte gift box with a separate shallow lid. The entire top face of the lid is covered edge-to-edge, bleed to all four corners, with a full-bleed glossy print reproduction of a warmly lit LEGO minifigure family Christmas kitchen scene: a mother minifigure removing a tray from a glowing oven, a father minifigure and a child minifigure standing beside a lit Christmas tree with a yellow star topper, all set against a dark LEGO-stud wall backdrop with amber 2400K practical oven-glow and warm Christmas-light bokeh — the print surface has a subtle convex volume, a very slight dome raise of 1–2 mm at center giving tactile depth. Across the full width of the lower portion of the lid's printed face, flush with the bottom edge of the print, the wordmark "HOFMANN" is rendered in white — letterforms are extra-wide, ultra-heavy geometric sans-serif with flat terminals, very tight letter-spacing, uniform stroke weight with no contrast, matching exactly the blocky condensed-wide geometry of the brand's identity typeface — the word spans nearly the full horizontal width of the lid. All four vertical sides of both lid and base are smooth white matte, unprinted, no text, no decoration. No hands, no people outside the printed image.
+
+[COMPOSITION]
+Three-quarter elevated angle, camera positioned 45° camera-right and approximately 30° above the box horizon, matching the third reference image's perspective exactly: the lid top is clearly visible and dominates the upper two-thirds of the frame, the front-right vertical face of the lid and the front-right vertical face of the base are both visible, the box sits slightly right of center on a seamless white surface. The box fills roughly 70% of the frame. Generous white seamless surround on all sides.
+
+[LIGHTING]
+Large softbox diffusion key light positioned 45° camera-left, 5500K daylight neutral, flooding the lid top and left face evenly. Bounced fill from camera-right at 5500K to open the shadow side to a luminosity ratio of 3:1, preserving matte white detail on box sides. Contact shadow only at base of box, soft falloff with gradient transition onto seamless paper. No specular hot-spots on the white matte sides. The glossy print on the lid receives a controlled specular reflection from the key softbox — a long, soft highlight band running diagonally across the upper-left quadrant of the print, confirming gloss finish without obscuring the image content.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/8, deep focus across entire box, tack-sharp from front bottom edge of base to back top edge of lid, zero motion blur, no selective depth-of-field softening on any part of the box.
+
+[MATERIALS & TEXTURE]
+Lid sides and base sides: smooth white matte paperboard, slight micro-texture visible at macro level, no sheen. Lid top print surface: high-gloss UV-coated laminate with very slight convex dome volume. Print image: rich, saturated, cinematic amber and dark tones of the LEGO scene with warm Christmas light glow. HOFMANN wordmark on print: clean white, fully opaque, zero transparency, extra-wide ultra-heavy geometric sans-serif, flat terminals, near-zero letter-spacing, letters spanning full lid width. Seamless backdrop: pure white paper, no texture visible.
+
+[COLOR PALETTE]
+Dominant tones: pure optical white (box body), warm amber-to-dark-charcoal (printed scene), clean white (HOFMANN letterforms). High contrast between the dark cinematic print and the pure white matte box sides.
+
+
+[BRAND INTEGRATION]
+Hofmann brand identity: white matte box body signals premium restraint; full-bleed glossy lid print is the sole visual statement; HOFMANN wordmark in white extra-wide heavy geometric sans anchors the lower band of the print, brand colors white-on-image, no additional graphic elements.
+
+[TYPOGRAPHY]
+The word HOFMANN must appear in white, ultra-bold, extra-wide geometric sans-serif typeface with flat terminals and uniform stroke weight, no contrast variation, very tight tracking, letterforms spanning the full horizontal width of the lid's lower print zone, integrated into the glossy printed surface of the lid top, flush to the bottom edge of the print panel.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, studio packshot precision, zero post-processing artifacts, accurate perspective geometry on all box edges and corners.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no hands, no people outside the printed scene on the lid,
+no partial print — image must bleed fully to all four edges of the lid top with zero white border,
+no serif typeface on HOFMANN wordmark, no condensed narrow letterforms, no thin weight,
+no text anywhere on box sides or base, no second wordmark, no repeated logo.

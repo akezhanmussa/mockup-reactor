@@ -1,27 +1,27 @@
 [SUBJECT]
-Hero shot of a minifigure-scale LEGO-compatible brick model approximately 5 cm tall, faithfully replicating the Hofmann built-in oven: constructed exclusively from standard classic bricks, plates, and smooth tiles — no printed parts, no stickers, no custom or specialty pieces. Body built from matte black 1×2 and 2×2 bricks stacked in visible courses, every cylindrical stud catching light. Oven door represented by a black LEGO window frame element holding a clear transparent flat tile pane, behind which a warm amber-orange glow emanates from the interior cavity. A single light grey 1×6 smooth tile runs horizontally across the door face as the long pull handle. The top control panel strip is rendered as a tight row of five to six tiny 1×1 round plates in dark grey and charcoal, mimicking the Hofmann's touch-control band. The entire model stands upright on a small 4×4 black baseplate. Beside it on the dark slate surface rests a small cream-white card (roughly business-card scale) bearing a printed photograph of the real Hofmann appliance — the card's corner slightly curled, its surface matte uncoated stock.
+Hero shot of a minifigure-scale freestanding cooker approximately 5 cm tall, constructed entirely from classic LEGO-compatible bricks, plates, and smooth tiles with no printed or specialty parts. The main body is built from stacked matte black standard bricks with every individual stud and brick seam clearly visible. The oven cavity door features a black brick frame surrounding a single clear transparent tile pane; warm amber-orange light glows from inside the oven interior, casting a soft 2700K candlelight-tone illumination through the clear pane. A single light grey smooth tile spans the full width of the oven door as the pull handle. A horizontal row of four small round dark grey 1x1 round plates act as control knobs along the front fascia below the handle. The top surface of the cooker is a flat black smooth tile hob with four burner positions: each burner is a dark grey 1x1 round tile surrounded by a black rubber LEGO tyre ring; four tiny translucent orange cone pieces sit upright at each burner centre as gas flames, glowing with internal amber light. The entire cooker unit sits on a solid brick foundation: a square 8x8-stud display base surfaced with dark grey smooth tiles forming a miniature kitchen floor, edged all around with a single-brick-height black brick plinth. The display base sits directly on a dark slate stone surface. Every brick layer, every stud top, every tile joint, and every round knob is rendered with photorealistic macro precision.
 
 [COMPOSITION]
-45° camera-right three-quarter front angle, slightly elevated eye-level, 35mm natural framing. Model occupies left-center of frame at rule-of-thirds intersection. The cream reference card sits at lower-right, angled 15° toward camera. Shallow depth of field draws the eye from the LEGO model's front face to the card, background dissolving into dark atmospheric blur. Negative space handled as deep moody shadow gradient — a natural continuation of the dark slate environment, not a flat color band.
+Three-quarter front angle at approximately 30° elevation, slightly below eye-level of the model to emphasise the oven door glow and hob flames simultaneously. Subject placed left-of-centre on the rule-of-thirds intersection. The 8x8 base occupies the lower two-thirds of the frame; the hob top with flame cones reaches the upper-third. Dark background recedes to near-black, allowing the orange oven glow and flame cones to read as the sole luminous accents. No text, no reference sheets, no secondary props in frame.
 
 [LIGHTING]
-Primary: 45° camera-left side raking light, large softbox diffusion, casting gentle wraparound from large diffused source that reveals every brick stud's cylindrical geometry and the slight sheen of the clear tile door pane. Secondary: motivated practical light — a faint warm amber glow leaking through the transparent door tile at 2200K, simulating oven interior heat. Fill: bounced fill from camera-right at very low intensity, deep shadow side with selective fill preserving moody contrast. Color temperature of key: 3200K tungsten. Shadow behavior: soft falloff with gradient transition on the slate surface, contact shadow only at base of the baseplate, sharp-edged micro-shadows at each brick course edge catching the raking light.
+Primary key: 45° camera-right, gridded spot, hard direct strobe at 3200K tungsten, raking across the black brick faces to reveal every stud bump and horizontal brick seam with sharp-edged shadow. Secondary fill: large softbox diffusion 45° camera-left at 5000K daylight neutral, approximately 2.5 stops under key, providing gentle wraparound from large diffused source on the shadow side without flattening the brick texture. Practical motivated light: the oven interior emits a self-contained 2200K candlelight glow through the clear tile pane, casting a warm amber rectangle of light onto the dark grey tile floor base directly in front of the door. The four translucent orange flame cones each emit a faint 2000K point-source glow. Shadow behaviour: sharp-edged shadow from key light along the left side of the cooker body; contact shadow only at base where the plinth meets the slate surface; deep shadow side on the camera-left brick faces with selective fill preserving texture.
 
 [LENS & CAMERA]
-Shot on 100mm macro, aperture f/4, shallow depth of field with tack-sharp focus on the front face of the LEGO oven model — specifically the clear door pane and the grey handle tile — with the cream reference card in soft mid-ground focus and background fully dissolved.
+Shot on 100mm macro, aperture f/8, deep depth of field ensuring every brick layer from front plinth edge to rear hob surface is tack sharp, with only the far dark background falling into soft focus. Sharp focus locked on the oven door clear pane and the front row of control knobs.
 
 [MATERIALS & TEXTURE]
-Dark slate surface: fine-grain natural stone with subtle veining, matte finish, micro-reflections of amber glow. LEGO bricks: matte ABS plastic in pure black, each stud's cylindrical lip catching a specular highlight from the raking key light. Clear door tile: transparent polycarbonate-like surface with faint internal amber refraction. Grey handle tile: smooth matte light grey ceramic-like finish. Cream card: uncoated matte paper stock, slight paper fiber texture visible at edges.
+Matte injection-moulded ABS plastic surface on all black bricks — micro-texture visible under raking light, no gloss sheen. Each cylindrical stud top catches the key strobe as a tiny specular highlight. Dark grey smooth tiles on the hob top and base floor reflect the oven glow as a faint warm puddle. The clear oven door tile shows slight surface micro-scratches consistent with real LEGO transparent elements. Black rubber tyre rings around each burner show tyre tread detail at macro scale. Translucent orange flame cones glow with internal subsurface light scatter. Dark natural slate surface beneath the base shows fine grain and cleavage lines.
 
 [COLOR PALETTE]
-Dominant tones: deep charcoal black, warm amber-orange (2200K interior glow), cool dark slate grey. Accent: cream white of the reference card. Contrast directive: high contrast between the lit brick studs and the surrounding deep shadow, with the amber glow as the sole warm accent punctuating the cool-dark palette.
+Dominant tones: matte jet black (brick body), dark charcoal grey (tile floor and hob), deep natural slate grey-brown (surface). Accent tones: warm amber-orange 2000–2200K glow from oven interior and flame cones; cool light grey of the door handle tile. Overall palette is near-monochromatic dark with the amber glow as the sole warm chromatic accent. High contrast between the lit oven pane and the surrounding black brick mass.
 
 
 [BRAND INTEGRATION]
-No brand color overlay. Mood aligned to Hofmann's premium dark appliance aesthetic: sophisticated, minimal, high-contrast, matte-black authority.
+No brand colours imposed. Palette derives entirely from the LEGO brick colours and the natural slate surface. Mood: premium collectible display object, dark and architectural.
 
 [QUALITY MARKERS]
-Tack-sharp, hyper-detailed, photorealistic, commercial-grade, macro-precise brick geometry, every stud individually resolved, amber glow physically accurate through transparent tile.
+Tack-sharp, hyper-detailed macro render, photorealistic, commercial-grade, every stud and brick joint resolved at pixel level, physically accurate plastic material response under hard raking strobe.
 
 [AVOID]
 no AI artifacts, no warped or smeared text, no fake words baked into the image,
@@ -31,12 +31,14 @@ no oversaturated HDR, no HDR halos, no oversharpened look,
 no flat fluorescent lighting, no harsh on-camera flash,
 no generic stock photography poses, no cliché compositions,
 no random unrelated brand logos, no watermarks, no signatures,
-no AI sheen, no doll-like rendering, no airbrush look,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
 no flat solid color bands, no empty rectangular areas, no dull gradient zones,
 no stale stock photography aesthetic, no synthetic stock-photo look,
 no over-staged feeling, no unrealistically clean environments,
 no clipart elements, no obviously composited backgrounds,
 no warped product label text, no garbled letters, no fake brand names,
 no melted typography, no doubled labels, no fictional logos,
-no custom LEGO specialty parts, no printed tile graphics, no sticker decals on bricks,
-no non-LEGO elements mixed into the model, no smoothed-over brick geometry.
+no smooth toy-like surfaces — every brick must show real moulded ABS micro-texture,
+no missing studs, no fused bricks without visible seams, no uniform blob geometry,
+no reference photographs or paper sheets visible in scene,
+no people, no hands, no minifigures.
