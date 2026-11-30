@@ -1,0 +1,43 @@
+[SUBJECT]
+Hero unboxing shot of a square white matte gift box, open, lid fully detached and standing upright leaning against the back-left interior edge of the box base. Lid top face displays a full-bleed glossy printed scene: LEGO-style minifigures gathered around a glowing brick oven, warm amber firelight, a Christmas tree crowned with a gold star, dark brick-stud background atmosphere; across the lower portion of the lid face runs the wide wordmark "HOFMANN" in large tracking-wide white capitals, clean sans-serif. Box base interior holds a white thermoformed plastic insert with a centred precision-cut recess cradling a small black brick-built oven model with grey cylindrical dial elements along the top front edge and a glowing amber translucent window panel on its front face. No hands, no people, no additional text anywhere in frame.
+
+[COMPOSITION]
+True axonometric isometric projection — strict orthographic rendering, zero perspective distortion, all parallel lines remain parallel, 30-degree top-down three-quarter view angle revealing the lid top face (back-left, upright), the box base interior top plane, and the right-facing exterior side of the box base simultaneously. Product centred in frame with equal breathing room on all four sides. No vanishing points. No foreshortening.
+
+[LIGHTING]
+Large softbox diffusion, frontal flat, positioned high and slightly 45° camera-left. 5500K daylight neutral. Soft falloff with gradient transition across white matte surfaces. Contact shadow only at base of box on seamless background. No specular hotspots on white matte surfaces; gentle controlled gloss reflection on the printed lid graphic panel only. Ambient skylight fill from camera-right to eliminate dead shadow zones. The amber oven window emits a motivated practical light — a subtle 2800K warm amber glow emanating from within the brick oven model interior.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/8, deep depth of field with tack-sharp focus across entire product from lid top face to oven window to box base corner edges. No bokeh. True orthographic rendering maintained throughout.
+
+[MATERIALS & TEXTURE]
+White matte smooth cardboard on box exterior and interior walls — micro-texture visible at macro level, no sheen. White thermoformed ABS insert — slight satin finish, crisp geometric cut-out edges. Glossy printed lid graphic — vivid ink saturation, specular surface reflection visible at glancing angle. Black ABS LEGO-style brick surfaces on oven model — fine stud geometry on top, interlocking brick seam lines on sides. Grey matte cylindrical dial elements. Amber transparent LEGO panel — warm glow transmission, slight plastic translucency.
+
+[COLOR PALETTE]
+Dominant tones: pure optical white (box, insert, background), deep matte black (oven model bricks), amber-gold 2800K glow (oven window). Accent: the lid graphic introduces dark charcoal brick-stud background, warm ochre minifigure tones, deep forest green Christmas tree, gold star. High contrast between white packaging and dark oven model. Background seamless: neutral white-to-light-grey gradient, no colour cast.
+
+
+[BRAND INTEGRATION]
+HOFMANN wordmark rendered in wide-tracked white capitals across the lower section of the lid graphic — fully legible, clean sans-serif, integrated into the dark printed scene as a typographic lockup. No other text. White matte packaging reinforces premium minimal brand identity.
+
+[TYPOGRAPHY]
+"HOFMANN" — wide-tracked large white capital sans-serif letters printed directly on the lower portion of the lid's glossy full-bleed graphic face, integrated into the scene as a physical printed element on the box lid surface, not a floating overlay.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, true orthographic isometric geometry with zero perspective distortion.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no perspective distortion, no vanishing points, no foreshortening, no converging parallel lines,
+no hands, no people, no human figures in the scene outside the printed lid graphic,
+no additional props, no cluttered surfaces, no coloured backgrounds.
