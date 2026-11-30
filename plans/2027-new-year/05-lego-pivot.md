@@ -25,3 +25,19 @@ Bricks are graphite and light grey with gold accents, plus printed tiles. Each b
 
 **Order:** shot 2 first. Shots 1 and 3 use it as a reference so the set stays consistent.
 **Cost:** 4 sets × 3 shots × 2 credits = **24 credits**, or 48 with 2 variants per shot.
+
+## L1 Showcase: packaging + story + QR (Commander's brief, 2026-11-30)
+- **Packaging:** an acrylic display stand with a **transparent lid**. The lid is printed **"HOFMANN · Happy New Year 2027"**. The brand spelling is HOFMANN, not "Hoffman".
+- **Inside:** the brick studio, set up like a scene from a brick movie, with **2–3 minifigures living their life**. Key scene: the **Hofmann oven with beshbarmak**. The wife takes the dish out while the husband does something else (sets the dastarkhan, hangs garland on the tree). There may also be a kid.
+- **Media:** a still picture, or a short 5 s video of the scene coming alive.
+- **QR code** on the stand base → a **landing page** about the oven (OBS6103BG). It includes a video of the real oven fitted into a real interior.
+- The client collects real elements (bricks and parts) later. The mockups show the intent.
+
+| # | Shot | Model | Cost |
+|---|---|---|---|
+| S1 | Closed acrylic case on a desk, lid text readable, studio inside | Nano Banana Pro | 2 |
+| S2 | Hands lifting the transparent lid (unboxing moment) | Nano Banana Pro | 2 |
+| S3 | Minifigure close-up: wife takes the beshbarmak from the Hofmann brick oven, husband hangs garland | Nano Banana Pro | 2 |
+| S4 | Stand base close-up with a QR plaque and "Scan: see this oven in your kitchen" | Nano Banana Pro | 2 |
+| V1 | 5 s, 720p: S3 comes alive (steam, minifigures move, tree lights blink) | Seedance 2.5 | 35 |
+| — | Landing page with the oven video | later (higgsfield-websites) | — |

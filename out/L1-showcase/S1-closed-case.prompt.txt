@@ -1,0 +1,47 @@
+[SUBJECT]
+Hero product shot of a closed transparent acrylic display case sitting on a solid graphite-coloured rectangular base. The clear acrylic lid bears white silk-screened lettering reading exactly "HOFMANN · Happy New Year 2027" along its front face. Inside the case: a fully brick-built classic-LEGO-style studio apartment diorama in P-shaped kitchen layout. Every single brick and cylindrical stud is individually visible and physically accurate. The diorama contains brick-built replicas of Hofmann appliances: (1) a dark grey glass built-in oven with fine horizontal ribbing across its door panel, a top touch-control strip, and a long horizontal chrome bar handle; (2) a black gas hob with cast-iron grate burners set into a black glass surface on the peninsula; (3) a black cylinder range hood — matte black tubular form — suspended above the peninsula cooktop; (4) a tall black twin-drum washer-dryer tower with two large stacked circular front-loading doors, the upper drum featuring a curved digital display arc. Also inside: a small brick-built New Year tree with tiny warm-coloured stud lights. Three classic minifigures — a mother, a father, and a child — stand together on a brick-built designer desk surface. No snow anywhere in the scene. The diorama walls, floor, and furniture are built from multicolour classic bricks in red, yellow, blue, green, and orange.
+
+[COMPOSITION]
+35° elevated three-quarter front angle, slight isometric-leaning view looking down into the open diorama through the transparent lid. The acrylic case is centred in frame with the graphite base occupying the lower third. The white "HOFMANN · Happy New Year 2027" text on the lid reads clearly in the foreground. The three minifigures are positioned in the right-centre of the diorama at the desk. Rule-of-thirds placement: the brick New Year tree anchors the left third, the appliance wall anchors the right third. The acrylic case edges catch subtle specular reflections.
+
+[LIGHTING]
+45° camera-right large softbox diffusion as primary key light casting gentle illumination through the transparent acrylic lid onto the diorama interior. Motivated practical light at 3200K tungsten simulating warm evening interior light emanating from within the diorama — tiny warm stud-lights on the brick tree glow at approximately 2800K candlelight. Secondary bounced fill from camera-left at 5000K daylight neutral to preserve colour accuracy of the multicolour bricks. Contact shadow only at base where graphite plinth meets the surface. Soft falloff with gradient transition on the acrylic case sides. Overall scene colour temperature balanced to 3500K mixed warm.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/5.6, moderate depth of field keeping the full acrylic case tack-sharp front to back, sharp focus on the diorama interior and the white lid typography, very slight background fall-off behind the graphite base.
+
+[MATERIALS & TEXTURE]
+Transparent optical-grade acrylic lid with crisp edge chamfers and subtle specular highlight along the top rim. Graphite matte-anodised base with brushed metal micro-texture. Inside: classic ABS plastic brick surfaces with precise cylindrical stud geometry, each stud casting a micro shadow. Brick-built oven shows fine horizontal ribbing rendered in dark grey 1×2 tile bricks; chrome bar handle rendered as a silver-grey LEGO Technic bar element. Black cylinder range hood rendered as stacked black round bricks forming a smooth cylinder. Twin-drum washer-dryer tower built from black flat tiles and two large round black plate elements as drum doors. Minifigure plastic with painted face details.
+
+[COLOR PALETTE]
+Dominant tones: multicolour brick primaries (LEGO red #C4281B, LEGO yellow #F2CD37, LEGO blue #006CB7, LEGO green #237841, LEGO orange #FE8A18) inside the diorama contrasting against the cool graphite base (#3A3A3A) and the crystal-clear acrylic. Warm amber glow from the tree lights at 2800K punctuates the interior. White lid typography pops against the transparent acrylic.
+
+
+[BRAND INTEGRATION]
+Hofmann brand palette: graphite, matte black, chrome. The white "HOFMANN · Happy New Year 2027" text on the acrylic lid is the primary brand touchpoint. Appliance replicas inside the diorama faithfully reference Hofmann product design language — horizontal ribbing on oven, cylindrical hood, twin-drum tower silhouette.
+
+[TYPOGRAPHY]
+The acrylic lid displays the exact text "HOFMANN · Happy New Year 2027" silk-screened in clean white sans-serif capitals, integrated into the transparent lid surface as a physical print, legible and undistorted, reading left to right across the front face of the lid.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade. Every stud on every brick individually resolved. Acrylic optical clarity with realistic refraction. Minifigure paint details crisp. Zero motion blur.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no snow anywhere in the scene, no Christmas decorations replacing New Year aesthetic,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no bricks rendered as smooth undifferentiated plastic slabs — every stud must be individually modelled,
+no minifigures with non-standard anatomy, no melted minifigure faces,
+no acrylic case rendered as solid opaque material — must remain optically transparent.

@@ -1,0 +1,54 @@
+[SCENE]
+Gift-unboxing moment, indoors, evening festive setting. A miniature LEGO-style studio apartment diorama sits inside a clear acrylic display case mounted on a graphite-coloured base. The scene is viewed at a slight three-quarter elevated angle — close enough to read every individual brick stud and mortar line inside the diorama. The apartment is a classic P-shaped open-plan studio: living area on one side, a peninsula kitchen forming the short leg of the P.
+
+[PRODUCT PLACEMENT]
+Two adult hands — one pair, relaxed and natural — grip the edges of a clear acrylic lid laser-etched with the text "HOFMANN · Happy New Year 2027" and lift it vertically upward, mid-reveal, so the lid is partially raised and the diorama interior is fully exposed to view. The graphite base sits centred on a dark walnut wood grain surface. The acrylic lid catches warm ambient light and refracts it across the base edge. The diorama is the absolute focal anchor of the composition.
+
+[HUMAN ELEMENT]
+Three LEGO minifigures inside the diorama: a mother minifigure in a printed apron torso near the kitchen peninsula, a father minifigure in a printed collared-shirt torso standing beside the dark blue sofa, and a child minifigure with a small printed sweater torso near the green brick-built tree. Outside the diorama, only the two lifting hands are visible — natural skin tone, relaxed fingers, no jewellery, fingertips curled gently under the acrylic lid rim.
+
+[ENVIRONMENT DETAILS]
+Inside the diorama — every surface built exclusively from LEGO-compatible rectangular bricks and plates, every stud visible, zero mixed-colour bricks per element: walls constructed entirely from uniform white 1×4 and 1×2 bricks with visible stud rows; floor laid in reddish-brown brick-pattern tiles in a running bond; P-shaped kitchen with dark grey cabinet bricks and flat white plate countertops; black brick-built gas hob flush on the peninsula countertop; dark grey brick-built built-in oven with fine horizontal ribbing detail and a single silver-grey 1×6 plate standing in as the long chrome handle, topped by a dark grey touch-panel row of printed tiles; black cylindrical brick-built range hood suspended above the peninsula from a black brick column; tall black brick tower — two stacked large round porthole doors representing the twin-drum washer-dryer; dark blue 2×4 and 2×6 brick sofa with a dark blue plate cushion; two red 1×1 round-top brick bar stools at the peninsula; a green brick-built tree with a brown 2×2 round brick trunk and layered green cone-brick canopy. Outside the diorama, the walnut surface has a small folded gift card and a partial ribbon curl as storytelling props.
+
+[LIGHTING]
+45° camera-left large softbox diffusion, 3200K tungsten-warm motivated practical glow emanating from inside the diorama itself as if tiny interior LED strip lights illuminate the scene from within, supplemented by 45° camera-right bounced fill at 4000K to lift shadow detail on the acrylic lid. Shadow behavior: soft falloff with gradient transition on the walnut surface beneath the graphite base; contact shadow only at base; gentle wraparound from large diffused source wrapping the acrylic lid edges. No snow, no cold blue tones anywhere.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/4, shallow depth of field with crisp focus on the diorama interior and the lifted acrylic lid edge, the hands rendering in sharp detail, the walnut surface falling into soft bokeh behind the base. Slight three-quarter elevated angle, approximately 35° above horizontal, looking slightly down into the open diorama.
+
+[ATMOSPHERE]
+Intimate and festive. Warm celebratory air — the feeling of a cherished gift being revealed for the first time on New Year's Eve. No cold, no frost, no snow. Quiet joy, domestic warmth, collector-grade craft pride.
+
+[COLOR PALETTE]
+Graphite base anchoring the composition; warm amber-gold 3200K interior glow from the diorama; walnut mid-brown surface. Accent colours strictly contained inside the diorama: white walls, reddish-brown floor, dark grey kitchen, dark blue sofa, red bar stools, green tree, black appliances. Outside the diorama: neutral graphite, warm walnut, clear acrylic.
+
+[TYPOGRAPHY]
+The text "HOFMANN · Happy New Year 2027" is laser-etched or frosted-print directly onto the clear acrylic lid surface, rendered as crisp sans-serif engraved lettering visible as the lid is lifted — letters catch the warm sidelight and glow faintly. Text integrated into the acrylic material, not floating or overlaid.
+
+
+[QUALITY MARKERS]
+Hyper-realistic brick texture with individually resolved studs and mortar seams inside the diorama. Optically correct acrylic refraction and edge-glow on the lifted lid. Natural hand skin texture with visible knuckle detail. Miniature-scale lighting coherence — interior diorama glow reads as self-illuminated. Cinematic depth with razor-sharp diorama focal plane.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no AI uncanny faces, no warped facial geometry, no asymmetric eyes,
+no extra teeth, no melted facial features, no warped fingers or hands,
+no plastic skin, no orange-tan skin, no over-smoothed retouching,
+no doll eyes, no misaligned facial features, no rubber-like skin texture,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no rainbow mixed-colour bricks — each element must be one single solid colour throughout,
+no snow, no cold blue light, no winter exterior references,
+no minifigure faces with uncanny proportions — maintain standard LEGO minifigure head geometry,
+no brick elements that are not rectangular standard LEGO-compatible forms except approved round elements.

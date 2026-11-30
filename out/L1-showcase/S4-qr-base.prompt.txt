@@ -1,0 +1,49 @@
+[SUBJECT]
+Hero close-up of a matte graphite acrylic display case base, shot from a slight low angle looking up through the clear acrylic lid into a fully brick-built classic-style studio apartment diorama. The base features a mounted printed QR code plaque with the exact text "Scan: see this oven in your kitchen" laser-engraved on a brushed metal card. Inside the diorama, every individual LEGO-style classic brick and cylindrical stud is rendered in photorealistic detail across multicolour walls (primary red, yellow, blue, green, orange bricks in running bond pattern), a P-shaped kitchen layout with peninsula. Brick-built appliance replicas faithfully modelled after Hofmann products: a dark grey glass built-in oven with fine horizontal ribbing across the door panel, a top touch-control panel strip with glowing icon indicators, and a long horizontal chrome bar handle; a black gas hob with cast iron grate burners on the peninsula surface; a matte black cylinder range hood suspended above the peninsula; a tall black twin-drum washer-dryer tower with two large circular porthole doors stacked vertically. A small brick-built New Year fir tree with warm pinpoint light studs stands in the corner. Three minifigures — a mother in an apron, a father in casual brick attire, and a small child — are positioned near the brick oven, which sits in sharp primary focus. The entire diorama is viewed through the polished clear acrylic panel of the display case, with the graphite base and QR plaque in the immediate foreground in crisp focus.
+
+[COMPOSITION]
+35° elevated three-quarter front angle, looking slightly upward through the acrylic lid into the diorama interior. The QR code plaque and graphite base occupy the bottom quarter of the frame in razor-sharp focus. The brick oven and three minifigures sit at the visual centre, tack-sharp. The rest of the diorama — gas hob, range hood, washer-dryer tower, brick tree — recedes into progressively soft bokeh toward the background walls. Rule-of-thirds placement: oven centred on the left-of-centre vertical axis; the washer-dryer tower anchors the right background. The acrylic panel creates a subtle refractive plane separating the foreground base from the miniature world above.
+
+[LIGHTING]
+Primary: large softbox diffusion from 45° camera-left at 5500K daylight neutral, casting gentle wraparound illumination across the brick surfaces and picking out individual stud highlights. Secondary: motivated practical light from a miniature brick-built window inside the diorama emitting 4500K mixed window-and-tungsten glow that bathes the kitchen peninsula. Accent: gridded spot from three-quarter back rim at 6000K overcast, creating subtle cool edge separation on the chrome oven handle and the acrylic panel edges. The QR plaque receives a dedicated under-camera fill bounce at 5000K to ensure legibility. Shadow behaviour: soft falloff with gradient transition across the brick walls; sharp-edged contact shadow only at base of the display case on the shooting surface; deep shadow side with selective fill in the diorama corners.
+
+[LENS & CAMERA]
+Shot on 100mm macro, aperture f/2.8, extremely shallow depth of field. Tack-sharp focus plane locked on the brick-built oven door — its horizontal ribbing, chrome handle, and touch panel glyphs rendered in pixel-level detail. The QR plaque text on the graphite base is critically sharp. Minifigures immediately flanking the oven retain sharp facial detail; background appliances and brick walls dissolve into smooth circular bokeh. The acrylic panel introduces a faint refractive lens flare at the top edge.
+
+[MATERIALS & TEXTURE]
+Graphite base: matte anodised aluminium with fine brushed grain and subtle subsurface light absorption. Acrylic lid: optically clear polished cast acrylic with faint surface reflections and refractive edge prisming. QR plaque: brushed metal card with laser-engraved black QR matrix and crisp sans-serif text. Brick surfaces: moulded ABS plastic with characteristic stud geometry, every top-stud cylinder casting a tiny shadow on the plate below, brick side-wall clutch geometry visible on exposed faces. Oven replica: dark charcoal-grey translucent brick-glass panel with horizontal ribbing simulated by alternating flat-tile layers; chrome handle built from silver metallic bar elements; touch panel rendered as a printed tile with micro-icon graphics. Washer-dryer tower: matte black brick column with two large circular Technic-ring porthole elements. Cylinder range hood: smooth black dome bricks stacked into a cylinder form. Gas hob: black flat tile with brick-built cast iron grate studs. New Year tree: dark green slope bricks with round 1×1 stud fairy lights in warm amber 2200K.
+
+[COLOR PALETTE]
+Dominant tones: multicolour primary brick palette — signal red, cadmium yellow, cobalt blue, grass green, burnt orange across walls and floor. Graphite base: neutral dark charcoal #3A3A3A. Acrylic: near-invisible with cool prismatic edge. Contrast directive: saturated diorama interior pops against the cool matte graphite foreground base; chrome oven handle provides a single specular highlight anchor at the focus plane.
+
+
+[BRAND INTEGRATION]
+Hofmann brand palette: dark graphite, matte black, chrome silver. The brick appliance replicas mirror the actual product colourways exactly. The QR plaque bridges the miniature world to the real Hofmann product experience. Overall mood: playful premium — the warmth and colour of classic brick construction paired with the precision of high-end appliance design.
+
+[QUALITY MARKERS]
+Tack-sharp on oven and QR plaque, hyper-detailed brick geometry, photorealistic acrylic refraction, commercial-grade miniature photography, every stud and brick clutch surface rendered with microscopic fidelity.
+
+[TYPOGRAPHY]
+QR code plaque integrated into the graphite base surface as a physical brushed-metal card element. Exact text rendered as laser-engraved sans-serif capitals: "Scan: see this oven in your kitchen" — single line below the QR matrix, physically part of the scene, not overlaid in post.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no AI uncanny faces, no warped facial geometry, no asymmetric eyes,
+no extra teeth, no melted facial features, no warped fingers or hands,
+no plastic skin, no orange-tan skin, no over-smoothed retouching,
+no doll eyes, no misaligned facial features, no rubber-like skin texture,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no smooth non-brick surfaces inside the diorama — every wall floor and ceiling must read as individual brick and stud geometry,
+no minifigure anatomy errors, no missing stud details on brick surfaces.
