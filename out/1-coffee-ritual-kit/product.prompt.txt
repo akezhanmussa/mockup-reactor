@@ -1,0 +1,43 @@
+[SUBJECT]
+Hero shot of a graphite matte hand coffee grinder with a gold engraved HOFMANN wordmark set in extra-wide heavy extended sans-serif capitals across the body, flanked by two double-wall glass coffee cups and a single gold measuring spoon, all arranged in a fitted graphite tray. Surfaces: matte powder-coated graphite metal grinder body, borosilicate double-wall glass cups with visible air gap, high-polish 24k gold hardware and spoon, brushed graphite tray with precision-cut foam or felt inlay.
+
+[COMPOSITION]
+35mm natural lens angle, three-quarter front view from slightly elevated 20° above product eye-line, product group centered with grinder dominant at rear-center, cups flanking left and right foreground, gold spoon resting diagonally in tray at lower-right third. Tray fills lower two-thirds of frame; upper third dissolves into deep shadow backdrop creating atmospheric depth. No flat negative space — dark atmospheric gradient continues as natural scene.
+
+[LIGHTING]
+Primary: 45° camera-right hard direct strobe with gridded spot, raking across the grinder body to reveal matte graphite texture and catch the gold engraved HOFMANN letterforms with specular highlight. Secondary: large softbox diffusion at 45° camera-left providing controlled bounced fill, ratio 4:1 key-to-fill keeping shadow side rich and present. Accent: three-quarter back rim light from camera-right rear as narrow gobo-shaped strip to separate grinder silhouette from dark backdrop. Color temperature: 3200K tungsten-balanced key with 3500K mixed warm fill, creating unified amber-to-shadow gradient across the set. Shadow behavior: sharp-edged shadow cast from grinder body onto tray surface, soft falloff with gradient transition on backdrop, contact shadow only at base of cups.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/5.6, moderate depth of field keeping full tray composition in sharp focus front to back, tack-sharp critical focus on gold HOFMANN engraving and cup rims, background recedes into soft dark atmospheric blur.
+
+[MATERIALS & TEXTURE]
+Graphite matte powder-coat shows micro-texture grain under raking light. Gold engraved wordmark catches specular highlight as bright linear flare across letterforms. Double-wall glass cups reveal concentric borosilicate air-gap ring at base and rim. Gold measuring spoon reflects distorted warm light pool. Fitted tray inlay shows precision edge detail. Subtle surface condensation or coffee residue micro-detail on cup interior.
+
+[COLOR PALETTE]
+Dominant tones: deep charcoal graphite (#2B2B2B), warm 24k gold (#C9A84C), rich near-black shadow backdrop (#111111). Contrast directive: maximum tonal separation between gold hardware and graphite surfaces; warm tungsten pooling on product against cold-to-neutral dark surround.
+
+
+[BRAND INTEGRATION]
+HOFMANN brand identity: graphite and gold colorway, precision engineering aesthetic, understated luxury. Mood: high-end European coffee ritual, gift-set presentation, masculine refined.
+
+[TYPOGRAPHY]
+The word HOFMANN must appear as physically engraved gold letterforms on the grinder body — extra-wide heavy extended sans-serif capitals, deeply cut into the matte graphite surface, catching specular highlight from the gridded spot key light. Render as integrated physical engraving, not applied decal or printed label.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, luxury campaign ready, zero lens aberration, micro-texture visible on all surfaces.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

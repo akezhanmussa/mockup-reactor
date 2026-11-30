@@ -3,11 +3,16 @@
 > **Nothing here runs without the Commander's approval.** Gates: brandkit call → each batch (shot list + `generate cost` total) → any reroll.
 > product-photoshoot's backend writes the final model prompt. We pass only a **short intent**, never a hand-written full prompt.
 
+## ⚠️ Known issue: nsfw false positives (found 2026-11-30)
+- With the full `product-photoshoot create` flow, about 4 of 5 jobs came back `status "nsfw"`. That included plain items like a table lamp, and logo-only reference images. Failed jobs are refunded.
+- `gpt_image_2` on its own renders the same subjects fine. The likely trigger is the enhancer's `[STYLE REFERENCE]` section, which names fashion photographers.
+- **Workaround:** `scripts/gen2.sh` runs the enhancer with `--enhance-only`, strips `[STYLE REFERENCE]`, then renders through `higgsfield generate create gpt_image_2` with the same references. The enhancer still writes the prompt; we only remove one section.
+- Raster logo references (`logo-on-*.png`) also tripped the filter. For now the wordmark is described in text: "HOFMANN wordmark in extra-wide heavy extended sans-serif capitals".
+
 ## Step 0: brand prep (one time)
 ```sh
 # rasterize logos for use as reference images (SVG not accepted as image ref)
-rsvg-convert -w 2000 brand/hofmann/logo.svg  -b '#161616' -o brand/hofmann/logo-on-dark.png
-rsvg-convert -w 2000 brand/hofmann/logo2.svg -b '#FFFFFF' -o brand/hofmann/logo-on-light.png
+# done via qlmanage (macOS): logo-on-dark.png / logo-on-light.png, 2000x2000, wordmark centred
 ```
 Gate 1: **one** `higgsfield-brandkit` call to lock the palette, wordmark and master gift box as a reusable reference. The output goes to `brand/hofmann/kit/`, including `master-box.png`.
 

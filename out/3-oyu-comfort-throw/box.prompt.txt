@@ -1,0 +1,47 @@
+[SCENE]
+Top-down flat-lay unboxing scene, gift-unboxing preset. Open graphite matte rigid gift box shot from directly overhead, lid propped open at upper edge of frame revealing the gold foil "HOFMANN" wordmark and triple-rule gold border on the inside face of the lid. Box interior lined with ivory silk tissue. Scene sits on a surface of dark polished marble with warm gold veining, echoing the gold accents. Evening interior ambience.
+
+[PRODUCT PLACEMENT]
+The HOFMANN graphite-and-cream knit throw — charcoal ground with cream oyu-ornек geometric border pattern and gold woven HOFMANN label at corner — folded into a neat rectangle and nestled centrally inside the open box, occupying roughly 70% of the box interior. The folded throw's oyu-ornек border faces upward, clearly legible. Resting on top of the throw at a slight diagonal, a cream cotton-paper greeting card bearing the printed text "С Новым годом! / Жаңа жылыңыз құтты болсын!" in elegant serif typography, with a small gold ornamental flourish beneath the text. The card leans naturally against the inner wall of the box, partially overlapping the throw's upper-left corner.
+
+[HUMAN ELEMENT]
+No people. Traces of presence: the lid is freshly opened, the card is casually placed as if just set down, the silk tissue slightly displaced at the corners of the throw.
+
+[ENVIRONMENT DETAILS]
+Dark polished marble surface with gold-amber veining visible at the outer corners of the frame beyond the box edges. A single dried gold-toned wheat stem rests outside the box at lower-right corner. Two small scattered gold star sequins catch the light near the upper-right corner of the box exterior. The box exterior is matte graphite bookbinding board with clean sharp corners. The gold foil on the lid catches a warm specular highlight.
+
+[LIGHTING]
+Top-down beauty dish, 5600K daylight-neutral key light modified to 3800K tungsten-warm gel, large softbox diffusion overhead centered on the box interior to illuminate the throw and card evenly. Secondary motivated practical light at 45° camera-left, 3200K tungsten quality, producing a gentle warm gradient across the marble surface and a soft-edged specular on the gold foil lettering. Shadow behavior: contact shadow only at base of box walls, soft falloff with gradient transition on the marble beyond the box edges, no harsh shadow cast by the lid.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/5.6, shallow-to-mid depth of field keeping the full box interior in sharp focus while the marble surface beyond the box edges falls into gentle softness. Focus locked on the oyu-ornек border of the throw and the greeting card text.
+
+[ATMOSPHERE]
+Indulgent, ceremonial, intimate. Air quality: still and hushed, luxury gift-reveal moment. New Year festive warmth without overt kitsch — restrained and editorial.
+
+[COLOR PALETTE]
+Graphite charcoal (#3A3A3A), warm ivory cream (#F0EAD6), antique gold (#C9A84C). Low-to-medium contrast, rich mid-tones, no blown highlights except controlled specular on gold foil.
+
+[TYPOGRAPHY]
+The cream greeting card inside the box displays the text "С Новым годом! / Жаңа жылыңыз құтты болсын!" printed in a refined serif typeface, small-caps, centered, in dark charcoal ink, with a fine gold ornamental divider line beneath, integrated naturally into the scene as a physical printed card resting inside the box.
+
+
+[QUALITY MARKERS]
+Hyper-realistic textile micro-texture on the knit throw showing individual yarn detail and oyu-ornек weave structure. Gold foil lettering on box lid rendered with accurate metallic specular and micro-embossing depth. Cream card stock shows subtle paper grain and slight shadow where it leans against the throw. Marble veining photorealistic with depth and translucency.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no garbled Cyrillic or Kazakh characters on the greeting card, no misrendered serif letterforms, no illegible card text.

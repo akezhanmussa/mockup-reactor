@@ -1,0 +1,43 @@
+[SCENE]
+Late-night winter kitchen interior, dark luxe atmosphere. A broad honed black granite island dominates the foreground under low tungsten pendant light. Beyond the island, a large steel-framed window reveals a black winter night with slow-falling snow, individual flakes visible against the darkness outside. Time: 10–11 PM. Mood: solitary, indulgent, cinematic.
+
+[PRODUCT PLACEMENT]
+Hofmann coffee kit — matte black cylindrical manual grinder with knurled brass handle and gold "HOFMANN" logotype, two double-walled glass tumblers, and gold brass coffee scoop — removed from their black gift box and arranged directly on the dark honed granite surface. One glass tumbler is filled with freshly brewed black coffee, a thin wisp of white steam rising naturally from the rim in a slow curl. The grinder stands upright at center-rear. The second glass sits slightly offset to the right, empty. The brass scoop rests diagonally at lower foreground. Kit is the undisputed focal anchor.
+
+[HUMAN ELEMENT]
+No people. Traces of presence only — a partially folded dark linen napkin tucked at the left edge of frame, suggesting someone just stepped away.
+
+[ENVIRONMENT DETAILS]
+Honed black granite island surface with fine mineral veining catching tungsten specular highlights. Recessed under-cabinet brass pendant casts a cone of 3200K light over the kit. A small open bag of whole coffee beans sits blurred at frame-left edge. The steel window frame behind is softly out of focus, snowflakes rendered as slow-motion white particles against the deep blue-black exterior sky at 7500K ambient beyond glass. Interior graphite cabinetry in deep background, barely visible. Subtle reflection of the grinder's brass hardware glinting in the polished granite surface below.
+
+[LIGHTING]
+45° camera-right motivated practical light from a single recessed brass pendant, 3200K tungsten, gridded spot quality — tight cone, hard-edged shadow falling left of the grinder across granite. Three-quarter back rim from a second low-power practical at 3000K warming the steam and the brass hardware from behind. Deep shadow side at camera-left with no fill — shadow falls off into near-black graphite. The snow outside reads as cold 7500K against the warm interior, creating strong color temperature contrast through the window glass.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/2.0, shallow depth of field with focus locked on the gold "HOFMANN" logotype and the steam rising from the filled glass. Grinder handle and background window fall into gentle bokeh. Granite foreground edge soft.
+
+[ATMOSPHERE]
+Intimate, indulgent, nocturnal. Still winter air inside. The warmth of tungsten against cold snowfall outside creates a cocooning tension — luxury solitude on a winter night.
+
+[COLOR PALETTE]
+Deep graphite-black and charcoal as dominant base. Amber-gold from brass hardware and tungsten light as accent. Desaturated blue-grey from snow and exterior night as counterpoint. High contrast, low key.
+
+
+[QUALITY MARKERS]
+Cinematic depth, hyper-realistic textures — granite mineral grain, matte black anodized aluminum, polished brass knurling, double-wall glass clarity, rising steam rendered with volumetric softness, individual snowflakes visible through window glass.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

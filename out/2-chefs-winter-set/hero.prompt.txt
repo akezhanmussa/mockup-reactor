@@ -1,0 +1,46 @@
+[SCENE]
+Bright Scandinavian kitchen, mid-morning in early winter. Light oak cabinetry with flush panel fronts, a built-in stainless oven set into the wall at right frame edge, pale bleached oak flooring. The atmosphere is calm, unhurried, hygge-adjacent — a kitchen that has just finished its most important work of the morning.
+
+[PRODUCT PLACEMENT]
+Graphite linen apron with gold block-letter "HOFMANN" embroidery on the chest pocket hangs from a raw oak hook mounted on the wall to the left of the built-in oven, apron straps draped naturally, fabric falling with relaxed weight and visible linen texture. The gold embroidery catches the incoming window light directly, legible and prominent. A matching graphite quilted oven mitt hangs on a secondary hook just below and to the right of the apron.
+
+[HUMAN ELEMENT]
+No people. Traces of presence: a wire cooling rack on the counter below the apron holds a dozen golden-brown gingerbread stars and rounds, steam barely visible. A small ceramic mug sits just off-frame left. The apron reads as just-removed after baking.
+
+[ENVIRONMENT DETAILS]
+Light oak wood grain counter surface with faint natural knots; a loose cluster of fresh pine branches with small pinecones rests on the counter beside the cooling rack, needles slightly dusted with powdered sugar; a small white ceramic ramekin of cinnamon sticks sits at the back corner; the built-in oven door is slightly ajar, warm interior light spilling out in a thin strip; pale linen curtain at a window just out of frame diffuses incoming light.
+
+[LIGHTING]
+45° camera-left, large softbox diffusion mimicking north-facing window at 6200K overcast winter daylight. Gentle wraparound from large diffused source, soft falloff with gradient transition across the graphite apron face. The gold embroidery receives a secondary motivated practical light from the oven's interior glow at 3000K tungsten, creating a warm accent catch on the metallic thread without overpowering the scene. Contact shadow only at base of hanging apron against the oak wall panel.
+
+[LENS & CAMERA]
+Shot on 50mm standard, aperture f/2.8, shallow-to-mid depth of field, focus on the gold HOFMANN embroidery and upper apron bib. Oven and pine branches fall into gentle bokeh at rear. Aspect ratio 4:5.
+
+[ATMOSPHERE]
+Serene, intimate, quietly festive. Cold winter air implied outside; warmth contained inside. The scene feels lived-in and unhurried — a private domestic ritual rather than a staged set.
+
+[COLOR PALETTE]
+Graphite charcoal linen anchoring the frame; warm honey gold of the embroidery as the single accent; pale ash and blonde oak tones throughout the environment. Low-to-medium contrast, no crushed blacks. Muted pine green from the branches as a tertiary seasonal note.
+
+
+[TYPOGRAPHY]
+"HOFMANN" rendered as gold block-letter embroidery stitched directly into the graphite apron chest pocket — integrated into scene as physical textile embroidery, not overlaid text. Letters must be sharp, correctly spelled H-O-F-M-A-N-N, with visible thread texture and stitch detail.
+
+[QUALITY MARKERS]
+Cinematic depth, hyper-realistic linen textile texture with visible weave and slight fabric drape creasing, natural oak grain with authentic knot detail, true-to-life embroidery thread sheen, no digital compositing feel.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

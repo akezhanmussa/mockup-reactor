@@ -1,0 +1,37 @@
+[SUBJECT]
+Hero shot of a neatly folded knitted throw blanket in graphite and cream, featuring a traditional Kazakh oyu-ornek jacquard border pattern along the edges, with a small gold woven label bearing the HOFMANN wordmark in extra-wide heavy extended sans-serif capitals stitched into the lower corner. Blanket folded into a precise rectangular stack revealing layered textile edges and jacquard patterning on the visible face.
+
+[COMPOSITION]
+35mm natural lens perspective, three-quarter elevated angle at approximately 30° above horizontal, product centered with slight right-of-center placement following rule-of-thirds, blanket fill occupying 70% of frame, grey felt surface visible as foreground texture extending into soft background.
+
+[LIGHTING]
+45° camera-right large softbox diffusion as primary key light, bounced fill from camera-left via white reflector card. 3800K mixed warm tungsten-and-window light. Soft falloff with gradient transition across blanket surface, contact shadow only at base where blanket meets felt, gentle wraparound from large diffused source preserving textile micro-texture across knit and jacquard weave.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/5.6, moderate depth of field keeping full blanket stack in crisp focus, sharp focus on the oyu-ornek jacquard border and the gold woven HOFMANN label, background felt surface rendered with slight natural softening.
+
+[MATERIALS & TEXTURE]
+Grey wool felt surface with visible fine pile texture. Knitted throw in graphite and cream showing individual stitch definition, raised jacquard border pattern with geometric oyu-ornek motifs in cream-on-graphite and graphite-on-cream. Gold woven label with tight satin-weave sheen. Textile edge ribbing visible in folded layers.
+
+[COLOR PALETTE]
+Dominant tones: deep graphite charcoal, warm off-white cream, muted mid-grey felt. Gold accent from woven label. Low-saturation palette with warm 3800K cast unifying all tones. Contrast directive: soft tonal separation between graphite and cream patterning, no harsh value jumps.
+
+
+[BRAND INTEGRATION]
+HOFMANN label gold woven wordmark must read as legible, premium, and integrated into the textile — not applied externally. Overall mood: Scandinavian-meets-Central-Asian craft heritage, quiet luxury, muted warmth.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade. Individual knit stitches and jacquard pattern threads resolved with full clarity. Felt surface grain visible. Label text crisp and readable.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos.

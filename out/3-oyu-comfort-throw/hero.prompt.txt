@@ -1,0 +1,43 @@
+[SCENE]
+Winter evening interior, a low traditional Kazakh dastarkhan gathering — a spread table set close to the floor, richly dressed with embroidered cloth, porcelain piala bowls of steaming tea, small plates of dried fruit and confections. The room carries the hush of a family evening indoors, frost implied beyond the curtained window.
+
+[PRODUCT PLACEMENT]
+The Hofmann charcoal-and-ecru knit throw — with its bold geometric oyu-ornek border pattern clearly visible — draped naturally and generously over a low felt-upholstered seat or toshak beside the dastarkhan table, one folded corner falling forward to reveal the woven pattern and the gold HOFMANN label. The throw is the visual anchor of the left foreground, its dark charcoal grounding the warm scene.
+
+[HUMAN ELEMENT]
+No people in frame — traces of presence only: a piala of tea set close to the seat's edge, a slight depression in the throw suggesting someone just rose, an embroidered cushion pressed against the seat back.
+
+[ENVIRONMENT DETAILS]
+Low lacquered wooden dastarkhan table with hand-embroidered tablecloth in deep burgundy and ivory; white porcelain piala bowls with gold rim detail reflecting lamplight; a small brass tray holding a teapot; scattered dried apricots and sugar cubes on a ceramic dish; a folded embroidered suzane textile visible at the far edge; subtle gold oyu-ornek motif accents on the tablecloth echoing the throw's geometric border pattern.
+
+[LIGHTING]
+45° camera-right motivated practical light from a low brass table lamp at 2800K tungsten warmth. Bounced fill from off-white felt walls at 3200K. Soft falloff with gradient transition across the throw's surface, deep shadow side on the left with selective fill. Lamplight catches the gold label on the throw and the gilded rim of the pialas. No overhead source — all light pools low and intimate, consistent with a winter evening interior.
+
+[LENS & CAMERA]
+Shot on 50mm standard, aperture f/2.8, shallow depth of field with focus on the throw's geometric border and HOFMANN label in the near foreground, dastarkhan table elements softly resolved in midground, background fading into warm amber bokeh.
+
+[ATMOSPHERE]
+Intimate, festive, quietly ceremonial. Still winter air with warmth held inside. The feeling of togetherness just before or after guests are seated — unhurried, generous, rooted in tradition.
+
+[COLOR PALETTE]
+Charcoal and ecru from the throw as anchors; deep burgundy and ivory from the tablecloth; aged brass and warm amber from lamplight and tea. Low contrast within shadows, luminous highlights on ceramic and gold details.
+
+
+[QUALITY MARKERS]
+Cinematic depth, hyper-realistic knit texture on the throw with individual yarn strands visible, natural ceramic glaze sheen on pialas, authentic embroidery texture on tablecloth, no artificial studio cleanliness — surfaces carry lived warmth.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

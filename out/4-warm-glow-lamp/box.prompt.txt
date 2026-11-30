@@ -1,0 +1,55 @@
+[SCENE]
+Gift-unboxing moment, indoors, evening. A large open graphite-black rigid gift box sits on a dark veined marble surface — the same black-and-gold marble seen in the reference. The magnetic-clasp lid stands open at roughly 110°, its interior face stamped with the gold foil HOFMANN logotype inside a fine double-rule gold border on graphite matte board. The box interior is lined with ivory-champagne silk satin, softly pooled. The scene reads as a luxury New Year gift reveal, night-time, intimate.
+
+[PRODUCT PLACEMENT]
+The HOFMANN mushroom-form portable table lamp — matte graphite conical base with embossed HOFMANN lettering and a thin brass ring accent, frosted amber dome glowing warm — is nestled upright and centered inside the open box, cradled by the satin lining. The lamp is actively emitting 2700K candlelight-amber glow from within the dome, casting a warm halo upward onto the underside of the open lid and illuminating the gold foil lettering from below. A cream cotton-stock greeting card leans against the front interior wall of the box, slightly angled, legibly printed in elegant serif typeface.
+
+[TYPOGRAPHY]
+The cream greeting card bears two lines of text, precisely rendered, no warped letters:
+Line 1: «С Новым годом!» in Russian Cyrillic, elegant serif, dark charcoal ink.
+Line 2: «Жаңа жылыңыз құтты болсын!» in Kazakh Cyrillic, same serif, slightly smaller, below a fine hairline rule.
+Card is integrated into the scene as a physical object with natural paper texture, slight shadow from the lamp on its surface. Card text is crisp and legible, not floating, not composited — printed directly on aged paper stock.
+
+[HUMAN ELEMENT]
+No people. Traces of presence only — the box lid has just been opened, the satin lining is softly disturbed, suggesting hands just withdrew.
+
+[ENVIRONMENT DETAILS]
+1. Black-and-gold veined marble surface beneath the box, same slab as reference — deep charcoal with branching amber-gold mineral veins catching the lamp's glow.
+2. The open box lid casting a long, soft shadow across the marble to camera-left.
+3. Faint ambient bokeh in the deep background — out-of-focus warm point lights suggesting a darkened room with distant candles or city lights, entirely defocused.
+4. The satin lining pools in soft organic folds around the lamp base.
+5. A thin gold satin ribbon, untied, draped loosely over the front edge of the box exterior.
+
+[LIGHTING]
+Primary source: the lamp itself acting as a motivated practical light, emitting 2700K candlelight amber from the frosted dome, casting a warm upward wash onto the open lid's gold foil and a soft downward fill onto the satin interior. Secondary source: a single gridded spot at 45° camera-right, 3200K tungsten, low intensity, raking across the marble surface to reveal its veining and catch the brass ring accent on the lamp base. No fill from camera-left — deep shadow side with selective fill only from the lamp's own glow. Shadow behavior: soft falloff with gradient transition inside the box interior; sharp-edged shadow cast by the box onto the marble surface behind it. Overall exposure: intentionally dark and dramatic — the lamp glow is the hero light source.
+
+[LENS & CAMERA]
+Shot on 85mm portrait lens, aperture f/2.8, shallow depth of field with focus on the lamp dome and greeting card text, the rear of the box interior and background falling into soft bokeh. Camera angle: 35° above horizontal, slight three-quarter view showing the open lid, the interior contents, and the marble surface — classic unboxing reveal angle.
+
+[ATMOSPHERE]
+Indulgent, intimate, ceremonial. Dark luxe. The air feels still and hushed — a private New Year gift reveal moment. Rich and restrained, not festive-kitsch.
+
+[COLOR PALETTE]
+Graphite-black and deep charcoal as dominant field. Warm amber-gold (2700K lamp glow, gold foil accents, marble veining) as the hero accent tone. Ivory-champagne (satin lining, greeting card) as the soft neutral counterpoint. Contrast: high — near-black shadows against glowing warm amber.
+
+
+[QUALITY MARKERS]
+Cinematic depth, hyper-realistic material textures — matte graphite board, polished gold foil stamp, frosted glass dome, silk satin folds, veined marble. Legible Cyrillic typography on card stock. Motivated practical lamp glow physically interacting with surrounding surfaces.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no warped Cyrillic characters, no illegible greeting card text, no garbled bilingual copy,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds,
+no festive kitsch, no tinsel, no confetti, no cartoon stars, no gradient Christmas overlays.

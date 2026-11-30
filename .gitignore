@@ -1,0 +1,4 @@
+# raw generation logs
+out/**/*.json
+out/**/*.err
+.DS_Store

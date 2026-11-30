@@ -1,0 +1,46 @@
+[SCENE]
+Top-down flat-lay unboxing scene, gift-box open and fully revealed, shot directly overhead at 90°. Night-adjacent dark luxe atmosphere — no ambient daylight, only controlled artificial sources suggesting intimate winter celebration.
+
+[PRODUCT PLACEMENT]
+The complete HOFMANN coffee kit — matte black cylindrical manual grinder with gold "HOFMANN" logotype, two double-wall glass espresso cups nested in die-cut graphite foam cavities, and a brushed gold coffee measuring spoon — arranged precisely within the open graphite gift box interior, each piece settled in its molded foam slot. The graphite gift box lid is propped fully open to the upper-left of frame, its interior face displaying the embossed gold-foil "HOFMANN" wordmark centered within a fine gold-foil rectangular border ornament, clearly legible. A cream-white cotton-stock greeting card, slightly angled across the lower-right corner of the foam tray, bears printed text reading exactly: 'С Новым годом! / Жаңа жылыңыз құтты болсын!' in elegant serif typography with a fine gold ornamental divider beneath — card surface has natural slight paper tooth visible.
+
+[HUMAN ELEMENT]
+No people. Traces of presence only — the lid rested open as if just lifted, the card placed with care.
+
+[ENVIRONMENT DETAILS]
+The box rests on a polished dark emperador marble surface with fine gold veining catching specular light. A scatter of three small dried star anise and two cinnamon sticks rest just outside the box at the lower-left corner, slightly out of focus. A thin ribbon of graphite matte gift wrapping paper, partially unfurled, trails off the right edge of frame. The foam interior lining is graphite-black with precision die-cut recesses holding each item with jeweler-case exactness.
+
+[LIGHTING]
+45° camera-right gridded spot, 2800K tungsten-warm, casting hard-edged directional light across the gold foil lid text producing a hot specular flare on the embossed "HOFMANN" lettering. Secondary bounced fill from 45° camera-left using a small silver reflector card, 3000K, ratio 4:1 main-to-fill — preserving deep shadow in the box interior corners. Contact shadow only at base of box against marble. The gold measuring spoon and grinder gold logotype catch the main spot as secondary focal flares. Overall scene brightness low-key: shadows dominate 60% of frame.
+
+[LENS & CAMERA]
+Shot on 50mm standard lens, aperture f/8, deep focus plane keeping all kit elements and card text critically sharp from box edge to box edge. Top-down 90° overhead axis. No tilt — perfectly parallel to the box plane.
+
+[ATMOSPHERE]
+Intimate, indulgent, ceremonial. The quiet gravity of an expensive gift about to be discovered. Dense, still air — no movement implied.
+
+[COLOR PALETTE]
+Graphite charcoal (#2B2B2B), antique gold (#C9A84C), cream parchment (#F5EFE0). Near-zero saturation in shadows. Gold elements are the only warm chromatic accent. Contrast: high — luminance range from near-black foam to specular gold flare.
+
+
+[QUALITY MARKERS]
+Hyper-realistic material textures — matte foam grain, cold glass double-wall refraction, hot specular gold foil emboss, marble vein micro-detail, paper tooth on cream card. Cinematic depth with controlled tonal range. Typography on card and lid rendered with complete fidelity — no interpolation artifacts.
+
+[TYPOGRAPHY]
+Card text integrated into scene as physical printed element on cream cotton-stock card surface: 'С Новым годом! / Жаңа жылыңыз құтты болсын!' — rendered in crisp dark charcoal serif typeface, legible at final resolution, with a fine single gold ornamental rule beneath the first line. Lid gold-foil text: 'HOFMANN' — embossed, catching specular highlight from gridded spot.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.

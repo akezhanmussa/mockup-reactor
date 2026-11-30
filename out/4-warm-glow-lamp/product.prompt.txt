@@ -1,0 +1,39 @@
+[SUBJECT]
+Hero shot of a cordless rechargeable mushroom-form table lamp, matte graphite body with a thin precision gold ring accent at the base, laser-engraved HOFMANN wordmark in extra-wide heavy extended sans-serif capitals on the base, lamp emitting a warm internal glow from the diffused mushroom shade.
+
+[COMPOSITION]
+35° elevated three-quarter front angle, product centered with slight rule-of-thirds offset to the left, lamp occupying 65% of frame height, shallow atmospheric dark surround allowing the gold ring and engraved wordmark to anchor the lower third, no hard crop on any edge.
+
+[LIGHTING]
+Primary: single gridded spot at 45° camera-right, hard direct strobe raking across the matte graphite surface to reveal micro-texture and the laser-engraved letterforms. Secondary: motivated practical light from the lamp's own warm internal glow casting a soft 2700K halo upward into the mushroom shade. Tertiary: three-quarter back rim at camera-left, gobo-shaped, defining the silhouette of the lamp body against the dark backdrop. Color temperature of strobe: 5200K daylight neutral balanced against the 2700K practical warm glow for deliberate contrast. Shadows: deep shadow side with selective fill — rich dark falloff on camera-left body, contact shadow only at base on the surface below, sharp-edged shadow from gold ring catching rim light.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/5.6, medium-shallow depth of field keeping full lamp body tack-sharp from gold base ring to apex of mushroom shade, sharp focus on laser-engraved HOFMANN wordmark and gold ring detail.
+
+[MATERIALS & TEXTURE]
+Matte graphite powder-coat surface with visible fine micro-grain texture under raking strobe. Thin gold ring at base showing specular highlight streak from rim light. Polished marble surface beneath lamp — deep charcoal-veined black marble reflecting a faint ghost of the lamp silhouette. Laser-engraved letterforms catching directional light to reveal embossed depth in the graphite. Mushroom shade in frosted opal diffuser material glowing amber-warm from within.
+
+[COLOR PALETTE]
+Dominant tones: deep matte graphite (#2C2C2C), warm amber-gold (#C9A84C), rich near-black backdrop (#141414). Contrast directive: high-contrast chiaroscuro between illuminated gold ring and dark graphite body, warm glow tone isolated against cool dark surround.
+
+
+[BRAND INTEGRATION]
+Full graphite-and-gold brand palette honored throughout — no extraneous color. Mood: understated European luxury, architectural restraint, premium material integrity. The HOFMANN wordmark on the base must read as the brand signature, not decoration.
+
+[QUALITY MARKERS]
+Tack-sharp, hyper-detailed, photorealistic, commercial-grade, zero chromatic aberration, clean specular highlights on gold ring, visible laser-engraved letterform depth.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments.

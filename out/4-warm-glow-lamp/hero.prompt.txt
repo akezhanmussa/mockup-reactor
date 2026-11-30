@@ -1,0 +1,43 @@
+[SCENE]
+Interior designer's private studio desk, dark winter evening. A large window behind the desk reveals a black night sky with slow-falling snow pressed against the glass, faint streetlight catching individual flakes. The room is otherwise unlit — the lamp is the sole practical light source carving warmth out of deep shadow.
+
+[PRODUCT PLACEMENT]
+The graphite matte mushroom-dome table lamp with its precision-machined gold ring at the base sits left-of-center on the desk, upright and prominent. Its frosted amber dome glows at 2700K, casting a pool of warm motivated light across the immediate desk surface. The brushed graphite body and gold ring are sharply in focus; surrounding objects fall into soft bokeh.
+
+[HUMAN ELEMENT]
+No people. Traces of presence: a mechanical pencil resting diagonally across an unrolled architectural floor plan, a half-full glass of water catching the lamp's glow at the far right edge of frame.
+
+[ENVIRONMENT DETAILS]
+Large-format kitchen layout blueprints partially unrolled and weighted at corners by a polished obsidian stone and a brass scale ruler. Three material sample swatches fanned out — honed charcoal slate, warm oak veneer, brushed brass tile — scattered casually near the lamp's base. A slim matte-black notebook, spine cracked open, sits in the background. The desk surface is raw dark walnut wood grain, deeply grained and slightly worn at the edges. Snow-dusted window pane occupies the upper-left background, night beyond it an absolute deep charcoal.
+
+[LIGHTING]
+Motivated practical light from the lamp itself: 2700K candlelight-adjacent glow emanating downward and outward from the frosted dome, creating a tight warm halo on the walnut desk surface. 45° camera-right gridded spot at 3200K adds a barely perceptible rim on the lamp's graphite body to separate it from the dark background. Deep shadow side with selective fill — the right two-thirds of the frame falls into near-black graphite shadow. Contact shadow only at base of lamp, soft falloff with gradient transition across the blueprint paper. No ambient fill. Snow outside window contributes a faint 7000K blue-hour rim along the top window edge, adding depth contrast against the 2700K interior warmth.
+
+[LENS & CAMERA]
+Shot on 85mm portrait, aperture f/2.0, shallow depth of field with focus locked on the gold base ring and lamp body. Blueprint foreground falls into gentle near-side bokeh; window and background dissolve into deep shadow and soft snow blur.
+
+[ATMOSPHERE]
+Intimate, focused, indulgent. The silence of a late working night. Cold outside, precisely warm inside. Air feels still and concentrated — the kind of productive solitude that produces great work.
+
+[COLOR PALETTE]
+Deep graphite near-black (#1a1a1a), burnished antique gold (#b8922a), and a narrow band of 2700K amber warmth pooling on walnut grain. Zero saturated color — the entire palette is tonal, luxurious, restrained.
+
+
+[QUALITY MARKERS]
+Cinematic depth, hyper-realistic material textures — matte graphite powder coat, machined gold ring with visible lathing marks, blueprint paper with fine line detail catching raking lamp light, walnut grain with authentic micro-scratches. No fill light flattening the drama.
+
+[AVOID]
+no AI artifacts, no warped or smeared text, no fake words baked into the image,
+no plastic look, no waxy surface, no cartoonish rendering,
+no extra fingers, no extra limbs, no melted geometry, no doubled subjects,
+no oversaturated HDR, no HDR halos, no oversharpened look,
+no flat fluorescent lighting, no harsh on-camera flash,
+no generic stock photography poses, no cliché compositions,
+no random unrelated brand logos, no watermarks, no signatures,
+no AI sheen on hair or skin, no doll-like rendering, no airbrush look,
+no flat solid color bands, no empty rectangular areas, no dull gradient zones,
+no warped product label text, no garbled letters, no fake brand names,
+no melted typography, no doubled labels, no fictional logos,
+no stale stock photography aesthetic, no synthetic stock-photo look,
+no over-staged feeling, no unrealistically clean environments,
+no clipart elements, no obviously composited backgrounds.
