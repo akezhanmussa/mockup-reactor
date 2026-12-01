@@ -1,0 +1,388 @@
+{
+ "name": "vacuum",
+ "title": "Hofmann VC0504STB cordless stick vacuum with docking tower",
+ "source_set": "LEGO Classic 10698",
+ "steps": [
+  {
+   "note": "Tower base: two solid layers, then the first side walls",
+   "parts": [
+    {
+     "part": "3002",
+     "desc": "Brick 2 x 3",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3002",
+     "desc": "Brick 2 x 3",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 3,
+     "w": 3,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 6,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 2,
+     "y": 2,
+     "z": 6,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3005",
+     "desc": "Brick 1 x 1",
+     "color": "black",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 6,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Walls rise; the front centre column stays open as the dock slot",
+   "parts": [
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 9,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 2,
+     "y": 2,
+     "z": 9,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3005",
+     "desc": "Brick 1 x 1",
+     "color": "black",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 9,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 12,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 2,
+     "y": 2,
+     "z": 12,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3005",
+     "desc": "Brick 1 x 1",
+     "color": "black",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 12,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Bridge the slot, add the flat tiled top",
+   "parts": [
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 15,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2",
+     "color": "black",
+     "shape": "box",
+     "x": 2,
+     "y": 2,
+     "z": 15,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3005",
+     "desc": "Brick 1 x 1",
+     "color": "black",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 15,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3002",
+     "desc": "Brick 2 x 3",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 18,
+     "w": 3,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "26603",
+     "desc": "Tile 2 x 3",
+     "color": "black",
+     "shape": "tile",
+     "x": 0,
+     "y": 2,
+     "z": 21,
+     "w": 3,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    }
+   ]
+  },
+  {
+   "note": "Floor nozzle: black plate, grey tiles, wand socket (sits in front of tower)",
+   "parts": [
+    {
+     "part": "3021",
+     "desc": "Plate 2 x 3",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 3,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3069b",
+     "desc": "Tile 1 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 0,
+     "y": 0,
+     "z": 1,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "3069b",
+     "desc": "Tile 1 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 2,
+     "y": 0,
+     "z": 1,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "3070b",
+     "desc": "Tile 1 x 1",
+     "color": "black",
+     "shape": "tile",
+     "x": 1,
+     "y": 0,
+     "z": 1,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Wand: stack four black round bricks on the nozzle",
+   "parts": [
+    {
+     "part": "3062b",
+     "desc": "Round brick 1 x 1",
+     "color": "black",
+     "shape": "round",
+     "x": 1,
+     "y": 1,
+     "z": 1,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3062b",
+     "desc": "Round brick 1 x 1",
+     "color": "black",
+     "shape": "round",
+     "x": 1,
+     "y": 1,
+     "z": 4,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3062b",
+     "desc": "Round brick 1 x 1",
+     "color": "black",
+     "shape": "round",
+     "x": 1,
+     "y": 1,
+     "z": 7,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3062b",
+     "desc": "Round brick 1 x 1",
+     "color": "black",
+     "shape": "round",
+     "x": 1,
+     "y": 1,
+     "z": 10,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": false
+    }
+   ]
+  },
+  {
+   "note": "Motor body, round dust cup and red button",
+   "parts": [
+    {
+     "part": "3003",
+     "desc": "Brick 2 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 13,
+     "w": 2,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3941",
+     "desc": "Round brick 2 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "round",
+     "x": 0,
+     "y": 0,
+     "z": 16,
+     "w": 2,
+     "d": 2,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "4073",
+     "desc": "Round plate 1 x 1",
+     "color": "dark_red",
+     "shape": "round",
+     "x": 0,
+     "y": 0,
+     "z": 19,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  }
+ ]
+}

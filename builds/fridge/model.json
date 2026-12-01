@@ -1,0 +1,761 @@
+{
+ "name": "fridge",
+ "title": "Hofmann RF336CDBS bottom-freezer fridge",
+ "source_set": "LEGO Classic 10698",
+ "steps": [
+  {
+   "note": "Freezer, first layer",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4 freezer door",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 4,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3001",
+     "desc": "Brick 2 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 1,
+     "z": 0,
+     "w": 4,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 3,
+     "z": 0,
+     "w": 4,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Freezer, second layer",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4 freezer door",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 3,
+     "w": 4,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3001",
+     "desc": "Brick 2 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 1,
+     "z": 3,
+     "w": 4,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 3,
+     "z": 3,
+     "w": 4,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Black stripe and fridge floor",
+   "parts": [
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4 black door stripe",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 6,
+     "w": 4,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 1,
+     "z": 6,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 3,
+     "z": 6,
+     "w": 4,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Bottom bay walls and lower hinge base",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4 left wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 7,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3937",
+     "desc": "Hinge brick 1 x 2 base (lower)",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 0,
+     "z": 7,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2 right wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 2,
+     "z": 7,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2 white back wall",
+     "color": "white",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 7,
+     "w": 2,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Bottle and first shelf",
+   "parts": [
+    {
+     "part": "3062b",
+     "desc": "Round brick 1 x 1 trans-clear bottle",
+     "color": "trans_clear",
+     "shape": "round",
+     "x": 1,
+     "y": 1,
+     "z": 7,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4 shelf",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 10,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4 shelf",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 10,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Middle bay walls and upper hinge base",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4 left wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 11,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3937",
+     "desc": "Hinge brick 1 x 2 base (upper)",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 0,
+     "z": 11,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2 right wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 2,
+     "z": 11,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2 white back wall",
+     "color": "white",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 11,
+     "w": 2,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3005",
+     "desc": "Brick 1 x 1 dark red",
+     "color": "dark_red",
+     "shape": "box",
+     "x": 2,
+     "y": 1,
+     "z": 11,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Second shelf and top bay walls",
+   "parts": [
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4 shelf",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 14,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4 shelf",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 14,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4 left wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 15,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4 right wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 0,
+     "z": 15,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3023",
+     "desc": "Plate 1 x 2 white back wall",
+     "color": "white",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 15,
+     "w": 2,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Top bay walls, tangerine and light",
+   "parts": [
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4 left wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 16,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4 right wall",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 0,
+     "z": 16,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3023",
+     "desc": "Plate 1 x 2 white back wall",
+     "color": "white",
+     "shape": "box",
+     "x": 1,
+     "y": 3,
+     "z": 16,
+     "w": 2,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Round plate 1 x 1 orange tangerine",
+     "color": "orange",
+     "shape": "round",
+     "x": 1,
+     "y": 1,
+     "z": 15,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "4073",
+     "desc": "Round plate 1 x 1 trans-yellow light",
+     "color": "trans_yellow",
+     "shape": "round",
+     "x": 2,
+     "y": 2,
+     "z": 15,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    }
+   ]
+  },
+  {
+   "note": "Display header",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4 header",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 17,
+     "w": 4,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3001",
+     "desc": "Brick 2 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 1,
+     "z": 17,
+     "w": 4,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 3,
+     "z": 17,
+     "w": 4,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Top tiles",
+   "parts": [
+    {
+     "part": "3068b",
+     "desc": "Tile 2 x 2",
+     "color": "light_bluish_grey",
+     "shape": "tile",
+     "x": 0,
+     "y": 0,
+     "z": 20,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3068b",
+     "desc": "Tile 2 x 2",
+     "color": "light_bluish_grey",
+     "shape": "tile",
+     "x": 0,
+     "y": 2,
+     "z": 20,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3068b",
+     "desc": "Tile 2 x 2",
+     "color": "light_bluish_grey",
+     "shape": "tile",
+     "x": 2,
+     "y": 0,
+     "z": 20,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3068b",
+     "desc": "Tile 2 x 2",
+     "color": "light_bluish_grey",
+     "shape": "tile",
+     "x": 2,
+     "y": 2,
+     "z": 20,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Open door: outer grey panel (door)",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "door outer brick 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 5,
+     "y": -4,
+     "z": 7,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "door outer plate 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 5,
+     "y": -4,
+     "z": 10,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3010",
+     "desc": "door outer brick 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 5,
+     "y": -4,
+     "z": 11,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "door outer plate 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 5,
+     "y": -4,
+     "z": 14,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "door outer plate 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 5,
+     "y": -4,
+     "z": 15,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3069b",
+     "desc": "door top tile 1 x 2",
+     "color": "light_bluish_grey",
+     "shape": "tile",
+     "x": 5,
+     "y": -4,
+     "z": 16,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Door: hinge tops, white liner and door shelf",
+   "parts": [
+    {
+     "part": "3938",
+     "desc": "Hinge brick 1 x 2 top (door, lower)",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": -2,
+     "z": 7,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3010",
+     "desc": "door liner brick 1 x 4",
+     "color": "white",
+     "shape": "box",
+     "x": 4,
+     "y": -4,
+     "z": 7,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3020",
+     "desc": "door shelf plate 2 x 4",
+     "color": "white",
+     "shape": "box",
+     "x": 3,
+     "y": -4,
+     "z": 10,
+     "w": 2,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3938",
+     "desc": "Hinge brick 1 x 2 top (door, upper)",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": -2,
+     "z": 11,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3010",
+     "desc": "door liner brick 1 x 4",
+     "color": "white",
+     "shape": "box",
+     "x": 4,
+     "y": -4,
+     "z": 11,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Door: top shelf, liner and display",
+   "parts": [
+    {
+     "part": "3020",
+     "desc": "door shelf plate 2 x 4",
+     "color": "white",
+     "shape": "box",
+     "x": 3,
+     "y": -4,
+     "z": 14,
+     "w": 2,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "door liner plate 1 x 4",
+     "color": "white",
+     "shape": "box",
+     "x": 4,
+     "y": -4,
+     "z": 15,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3070b",
+     "desc": "Tile 1 x 1 black display (door)",
+     "color": "black",
+     "shape": "tile",
+     "x": 4,
+     "y": -2,
+     "z": 16,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3069b",
+     "desc": "door top tile 1 x 2",
+     "color": "light_bluish_grey",
+     "shape": "tile",
+     "x": 5,
+     "y": -2,
+     "z": 16,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  }
+ ]
+}

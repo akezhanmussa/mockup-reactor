@@ -1,0 +1,541 @@
+{
+ "name": "drawer",
+ "title": "Hofmann WDP1420MGM warming drawer",
+ "source_set": "LEGO Classic 10698",
+ "steps": [
+  {
+   "note": "Cabinet floor: three black 2x8 plates side by side (8 wide, 6 deep).",
+   "parts": [
+    {
+     "part": "3034",
+     "desc": "Plate 2 x 8",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 8,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3034",
+     "desc": "Plate 2 x 8",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "w": 8,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3034",
+     "desc": "Plate 2 x 8",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 4,
+     "z": 0,
+     "w": 8,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Side walls (1x6 bricks, left and right) and back wall between them. The front stays open.",
+   "parts": [
+    {
+     "part": "3009",
+     "desc": "Brick 1 x 6",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 1,
+     "w": 1,
+     "d": 6,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3009",
+     "desc": "Brick 1 x 6",
+     "color": "black",
+     "shape": "box",
+     "x": 7,
+     "y": 0,
+     "z": 1,
+     "w": 1,
+     "d": 6,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3009",
+     "desc": "Brick 1 x 6",
+     "color": "black",
+     "shape": "box",
+     "x": 1,
+     "y": 5,
+     "z": 1,
+     "w": 6,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Glide floor: five smooth dark bluish grey 1x6 tiles across the cabinet floor. The drawer tray rests on these tiles, so it slides in and out with no studs to catch.",
+   "parts": [
+    {
+     "part": "6636",
+     "desc": "Tile 1 x 6",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 1,
+     "y": 0,
+     "z": 1,
+     "w": 6,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "6636",
+     "desc": "Tile 1 x 6",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 1,
+     "y": 1,
+     "z": 1,
+     "w": 6,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "6636",
+     "desc": "Tile 1 x 6",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 1,
+     "y": 2,
+     "z": 1,
+     "w": 6,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "6636",
+     "desc": "Tile 1 x 6",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 1,
+     "y": 3,
+     "z": 1,
+     "w": 6,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "6636",
+     "desc": "Tile 1 x 6",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 1,
+     "y": 4,
+     "z": 1,
+     "w": 6,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    }
+   ]
+  },
+  {
+   "note": "Roof: three black 2x8 plates lock the walls together. Opening left under it is 6 wide and 2 plates high.",
+   "parts": [
+    {
+     "part": "3034",
+     "desc": "Plate 2 x 8",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 4,
+     "w": 8,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3034",
+     "desc": "Plate 2 x 8",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 4,
+     "w": 8,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3034",
+     "desc": "Plate 2 x 8",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 4,
+     "z": 4,
+     "w": 8,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Smooth top: six black 2x4 tiles cover the roof studs for a clean premium look.",
+   "parts": [
+    {
+     "part": "87079",
+     "desc": "Tile 2 x 4",
+     "color": "black",
+     "shape": "tile",
+     "x": 0,
+     "y": 0,
+     "z": 5,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "87079",
+     "desc": "Tile 2 x 4",
+     "color": "black",
+     "shape": "tile",
+     "x": 0,
+     "y": 2,
+     "z": 5,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "87079",
+     "desc": "Tile 2 x 4",
+     "color": "black",
+     "shape": "tile",
+     "x": 0,
+     "y": 4,
+     "z": 5,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "87079",
+     "desc": "Tile 2 x 4",
+     "color": "black",
+     "shape": "tile",
+     "x": 4,
+     "y": 0,
+     "z": 5,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "87079",
+     "desc": "Tile 2 x 4",
+     "color": "black",
+     "shape": "tile",
+     "x": 4,
+     "y": 2,
+     "z": 5,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "87079",
+     "desc": "Tile 2 x 4",
+     "color": "black",
+     "shape": "tile",
+     "x": 4,
+     "y": 4,
+     "z": 5,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    }
+   ]
+  },
+  {
+   "note": "Drawer tray floor: a 4x6 plate plus a 1x6 plate at the back (the side walls bridge them). Set it on the glide tiles and pull it out 3 studs (toward you). Low tray walls (sides and back) and the front panel: a dark bluish grey 1x6 brick topped with a thin black 1x6 tile strip. The panel is as wide as the opening, so closed it plugs the front.",
+   "parts": [
+    {
+     "part": "3032",
+     "desc": "Plate 4 x 6",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 1,
+     "y": -3,
+     "z": 2,
+     "w": 6,
+     "d": 4,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "3666",
+     "desc": "Plate 1 x 6",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 1,
+     "y": 1,
+     "z": 2,
+     "w": 6,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 1,
+     "y": -2,
+     "z": 3,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 6,
+     "y": -2,
+     "z": 3,
+     "w": 1,
+     "d": 4,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4",
+     "color": "light_bluish_grey",
+     "shape": "box",
+     "x": 2,
+     "y": 1,
+     "z": 3,
+     "w": 4,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3009",
+     "desc": "Brick 1 x 6",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 1,
+     "y": -3,
+     "z": 3,
+     "w": 6,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "6636",
+     "desc": "Tile 1 x 6",
+     "color": "black",
+     "shape": "tile",
+     "x": 1,
+     "y": -3,
+     "z": 6,
+     "w": 6,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    }
+   ]
+  },
+  {
+   "note": "Dishes: three little stacks of white 1x1 round plates.",
+   "parts": [
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 2,
+     "y": -1,
+     "z": 3,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 2,
+     "y": -1,
+     "z": 4,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 2,
+     "y": -1,
+     "z": 5,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 3,
+     "y": -1,
+     "z": 3,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 3,
+     "y": -1,
+     "z": 4,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 3,
+     "y": -1,
+     "z": 5,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 2,
+     "y": -2,
+     "z": 3,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 2,
+     "y": -2,
+     "z": 4,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Two white 1x1 round bricks as cups and one trans orange 1x1 round plate at the back as the warm glow light.",
+   "parts": [
+    {
+     "part": "3062b",
+     "desc": "Brick round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 5,
+     "y": -1,
+     "z": 3,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3062b",
+     "desc": "Brick round 1 x 1",
+     "color": "white",
+     "shape": "round",
+     "x": 4,
+     "y": -2,
+     "z": 3,
+     "w": 1,
+     "d": 1,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1",
+     "color": "trans_orange",
+     "shape": "round",
+     "x": 3,
+     "y": 0,
+     "z": 3,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    }
+   ]
+  }
+ ]
+}

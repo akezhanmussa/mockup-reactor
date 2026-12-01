@@ -1,0 +1,25 @@
+{
+  "name": "sample",
+  "title": "Sample cabinet with open drawer",
+  "source_set": "LEGO Classic 10698",
+  "steps": [
+    {"note": "Press the bricks together firmly.",
+     "parts": [
+      {"part": "3001", "desc": "Brick 2 x 4", "color": "black", "shape": "box", "x": 0, "y": 0, "z": 0, "w": 4, "d": 2, "h": 3, "in_10698": true},
+      {"part": "3020", "desc": "Plate 2 x 4", "color": "dark_bluish_grey", "shape": "box", "x": 0, "y": -2, "z": 0, "w": 4, "d": 2, "h": 1, "in_10698": true}
+     ]},
+    {"note": "Slide the drawer tray out to the front.",
+     "parts": [
+      {"part": "3001", "desc": "Brick 2 x 4", "color": "dark_bluish_grey", "shape": "box", "x": 0, "y": 0, "z": 3, "w": 4, "d": 2, "h": 3, "in_10698": true},
+      {"part": "3010", "desc": "Brick 1 x 4", "color": "black", "shape": "box", "x": 0, "y": -2, "z": 1, "w": 4, "d": 1, "h": 3, "in_10698": true},
+      {"part": "3010", "desc": "Brick 1 x 4", "color": "black", "shape": "box", "x": 0, "y": -1, "z": 1, "w": 4, "d": 1, "h": 3, "in_10698": true}
+     ]},
+    {"parts": [
+      {"part": "2431", "desc": "Tile 1 x 4", "color": "light_bluish_grey", "shape": "tile", "x": 0, "y": 0, "z": 6, "w": 4, "d": 1, "h": 1, "in_10698": true},
+      {"part": "3062b", "desc": "Round brick 1 x 1", "color": "dark_red", "shape": "round", "x": 0, "y": 1, "z": 6, "w": 1, "d": 1, "h": 3, "in_10698": true},
+      {"part": "4589", "desc": "Cone 1 x 1", "color": "orange", "shape": "cone", "x": 1, "y": 1, "z": 6, "w": 1, "d": 1, "h": 3, "in_10698": true},
+      {"part": "3941", "desc": "Round brick 2 x 2", "color": "white", "shape": "round", "x": 2, "y": 0, "z": 7, "w": 2, "d": 2, "h": 3, "in_10698": true},
+      {"part": "2429c01", "desc": "Hinge plate 1 x 4", "color": "tan", "shape": "box", "x": 0, "y": 2, "z": 3, "w": 4, "d": 1, "h": 1, "in_10698": false}
+     ]}
+  ]
+}

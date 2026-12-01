@@ -1,0 +1,31 @@
+part,desc,color,count,in_10698
+3010,Brick 1 x 4 freezer door,light_bluish_grey,2,true
+3001,Brick 2 x 4,light_bluish_grey,3,true
+3010,Brick 1 x 4,light_bluish_grey,3,true
+3710,Plate 1 x 4 black door stripe,black,1,true
+3020,Plate 2 x 4,light_bluish_grey,1,true
+3710,Plate 1 x 4,light_bluish_grey,1,true
+3010,Brick 1 x 4 left wall,light_bluish_grey,2,true
+3937,Hinge brick 1 x 2 base (lower),light_bluish_grey,1,false
+3004,Brick 1 x 2 right wall,light_bluish_grey,2,true
+3004,Brick 1 x 2 white back wall,white,2,true
+3062b,Round brick 1 x 1 trans-clear bottle,trans_clear,1,true
+3020,Plate 2 x 4 shelf,light_bluish_grey,4,true
+3937,Hinge brick 1 x 2 base (upper),light_bluish_grey,1,false
+3005,Brick 1 x 1 dark red,dark_red,1,true
+3710,Plate 1 x 4 left wall,light_bluish_grey,2,true
+3710,Plate 1 x 4 right wall,light_bluish_grey,2,true
+3023,Plate 1 x 2 white back wall,white,2,true
+4073,Round plate 1 x 1 orange tangerine,orange,1,false
+4073,Round plate 1 x 1 trans-yellow light,trans_yellow,1,false
+3010,Brick 1 x 4 header,light_bluish_grey,1,true
+3068b,Tile 2 x 2,light_bluish_grey,4,true
+3010,door outer brick 1 x 4,light_bluish_grey,2,true
+3710,door outer plate 1 x 4,light_bluish_grey,3,true
+3069b,door top tile 1 x 2,light_bluish_grey,2,true
+3938,"Hinge brick 1 x 2 top (door, lower)",light_bluish_grey,1,false
+3010,door liner brick 1 x 4,white,2,true
+3020,door shelf plate 2 x 4,white,2,true
+3938,"Hinge brick 1 x 2 top (door, upper)",light_bluish_grey,1,false
+3710,door liner plate 1 x 4,white,1,true
+3070b,Tile 1 x 1 black display (door),black,1,true
