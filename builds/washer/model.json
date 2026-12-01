@@ -1,0 +1,450 @@
+{
+ "name": "washer",
+ "title": "Hofmann WM1514D7DI washer-dryer",
+ "source_set": "LEGO Classic 10698",
+ "steps": [
+  {
+   "note": "Body base: two black 2x4 bricks side by side (4 wide, 4 deep).",
+   "parts": [
+    {
+     "part": "3001",
+     "desc": "Brick 2 x 4",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 4,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3001",
+     "desc": "Brick 2 x 4",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "w": 4,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Door opening, lower half: dark grey side walls and a 2x2 back block, with a dark red towel plate on the sill.",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 3,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 0,
+     "z": 3,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3003",
+     "desc": "Brick 2 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 1,
+     "y": 2,
+     "z": 3,
+     "w": 2,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3022",
+     "desc": "Plate 2 x 2 (folded towel)",
+     "color": "dark_red",
+     "shape": "box",
+     "x": 1,
+     "y": 0,
+     "z": 3,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Opening, upper half: repeat the walls and back block (the round drum goes in the gap).",
+   "parts": [
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 6,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3010",
+     "desc": "Brick 1 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 3,
+     "y": 0,
+     "z": 6,
+     "w": 1,
+     "d": 4,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3003",
+     "desc": "Brick 2 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 1,
+     "y": 2,
+     "z": 6,
+     "w": 2,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Drum: a light grey round 2x2 brick sits on the towel, topped by two round 2x2 plates; then two dark grey 2x4 bricks close the body.",
+   "parts": [
+    {
+     "part": "3941",
+     "desc": "Brick round 2 x 2 (drum)",
+     "color": "light_bluish_grey",
+     "shape": "round",
+     "x": 1,
+     "y": 0,
+     "z": 4,
+     "w": 2,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "4032",
+     "desc": "Plate round 2 x 2 (drum)",
+     "color": "light_bluish_grey",
+     "shape": "round",
+     "x": 1,
+     "y": 0,
+     "z": 7,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "4032",
+     "desc": "Plate round 2 x 2 (drum)",
+     "color": "light_bluish_grey",
+     "shape": "round",
+     "x": 1,
+     "y": 0,
+     "z": 8,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3001",
+     "desc": "Brick 2 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 9,
+     "w": 4,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    },
+    {
+     "part": "3001",
+     "desc": "Brick 2 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 9,
+     "w": 4,
+     "d": 2,
+     "h": 3,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Open round door on the left, swung 90 degrees on two hinges: black frame, clear window.",
+   "parts": [
+    {
+     "part": "3937",
+     "desc": "Hinge brick 1 x 2 base (door hinge)",
+     "color": "black",
+     "shape": "box",
+     "x": -1,
+     "y": 0,
+     "z": 4,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "3937",
+     "desc": "Hinge brick 1 x 2 base (door hinge)",
+     "color": "black",
+     "shape": "box",
+     "x": -1,
+     "y": 0,
+     "z": 7,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "3023",
+     "desc": "Plate 1 x 2 (door frame bottom)",
+     "color": "black",
+     "shape": "box",
+     "x": -1,
+     "y": -2,
+     "z": 3,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3004",
+     "desc": "Brick 1 x 2 (door window)",
+     "color": "trans_clear",
+     "shape": "box",
+     "x": -1,
+     "y": -2,
+     "z": 4,
+     "w": 1,
+     "d": 2,
+     "h": 3,
+     "in_10698": false
+    },
+    {
+     "part": "3023",
+     "desc": "Plate 1 x 2 (door frame top)",
+     "color": "black",
+     "shape": "box",
+     "x": -1,
+     "y": -2,
+     "z": 7,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3023",
+     "desc": "Plate 1 x 2 (door frame top)",
+     "color": "black",
+     "shape": "box",
+     "x": -1,
+     "y": -2,
+     "z": 8,
+     "w": 1,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Top deck: two dark grey 2x4 plates, then a back plate, a middle plate and a black control strip plate.",
+   "parts": [
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 12,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 12,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3020",
+     "desc": "Plate 2 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 13,
+     "w": 4,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "box",
+     "x": 0,
+     "y": 1,
+     "z": 13,
+     "w": 4,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3710",
+     "desc": "Plate 1 x 4",
+     "color": "black",
+     "shape": "box",
+     "x": 0,
+     "y": 0,
+     "z": 13,
+     "w": 4,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Smooth top: two 2x2 tiles at the back and a 1x4 tile.",
+   "parts": [
+    {
+     "part": "3068b",
+     "desc": "Tile 2 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 0,
+     "y": 2,
+     "z": 14,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "3068b",
+     "desc": "Tile 2 x 2",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 2,
+     "y": 2,
+     "z": 14,
+     "w": 2,
+     "d": 2,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "2431",
+     "desc": "Tile 1 x 4",
+     "color": "dark_bluish_grey",
+     "shape": "tile",
+     "x": 0,
+     "y": 1,
+     "z": 14,
+     "w": 4,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  },
+  {
+   "note": "Front: detergent drawer tile top-left, tiny clear display and a black knob on the control strip.",
+   "parts": [
+    {
+     "part": "3069b",
+     "desc": "Tile 1 x 2 (detergent drawer)",
+     "color": "light_bluish_grey",
+     "shape": "tile",
+     "x": 0,
+     "y": 0,
+     "z": 14,
+     "w": 2,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    },
+    {
+     "part": "98138",
+     "desc": "Tile round 1 x 1 (display)",
+     "color": "trans_clear",
+     "shape": "round_tile",
+     "x": 2,
+     "y": 0,
+     "z": 14,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": false
+    },
+    {
+     "part": "4073",
+     "desc": "Plate round 1 x 1 (knob)",
+     "color": "black",
+     "shape": "round",
+     "x": 3,
+     "y": 0,
+     "z": 14,
+     "w": 1,
+     "d": 1,
+     "h": 1,
+     "in_10698": true
+    }
+   ]
+  }
+ ]
+}

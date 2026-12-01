@@ -1,0 +1,20 @@
+part,desc,color,count,in_10698
+3001,Brick 2 x 4,black,2,true
+3010,Brick 1 x 4,dark_bluish_grey,4,true
+3003,Brick 2 x 2,dark_bluish_grey,2,true
+3022,Plate 2 x 2 (folded towel),dark_red,1,true
+3941,Brick round 2 x 2 (drum),light_bluish_grey,1,true
+4032,Plate round 2 x 2 (drum),light_bluish_grey,2,true
+3001,Brick 2 x 4,dark_bluish_grey,2,true
+3937,Hinge brick 1 x 2 base (door hinge),black,2,false
+3023,Plate 1 x 2 (door frame bottom),black,1,true
+3004,Brick 1 x 2 (door window),trans_clear,1,false
+3023,Plate 1 x 2 (door frame top),black,2,true
+3020,Plate 2 x 4,dark_bluish_grey,3,true
+3710,Plate 1 x 4,dark_bluish_grey,1,true
+3710,Plate 1 x 4,black,1,true
+3068b,Tile 2 x 2,dark_bluish_grey,2,true
+2431,Tile 1 x 4,dark_bluish_grey,1,true
+3069b,Tile 1 x 2 (detergent drawer),light_bluish_grey,1,true
+98138,Tile round 1 x 1 (display),trans_clear,1,false
+4073,Plate round 1 x 1 (knob),black,1,true
